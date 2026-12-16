@@ -11,7 +11,7 @@ export default function SinClases() {
       <section className="t7-pasos">
         <div className="t7-pasos__t">
           <A href="/reservar/materia" className="t7-pasos__volver">← Volver</A>
-          <p className="t7-pasos__paso-3-de-4-horario">PASO 3 DE 4</p>
+          <p className="t7-pasos__paso-3-de-4-horario">Paso 3 de 4</p>
         </div>
         <div className="t7-pasos__progreso">
           <div className="t7-pasos__rectangle" />
@@ -22,26 +22,26 @@ export default function SinClases() {
       </section>
       <section className="t7-cuerpo">
         <p className="t7-cuerpo__elegi-un-horario">Elegí un horario</p>
-        <p className="t7-cuerpo__matematica-presencial-en-g">Matemática · presencial · en grupo.</p>
+        <p className="t7-cuerpo__matematica-presencial-en-g">Matemática, presencial, en grupo.</p>
         <div className="t7-cuerpo__semana">
           <div className="t7-cuerpo__lun">
-            <p className="t7-cuerpo__lun-2">LUN</p>
+            <p className="t7-cuerpo__lun-2">Lun</p>
             <p className="t7-cuerpo__n13">13</p>
           </div>
           <div className="t7-cuerpo__mar">
-            <p className="t7-cuerpo__mar-2">MAR</p>
+            <p className="t7-cuerpo__mar-2">Mar</p>
             <p className="t7-cuerpo__n14">14</p>
           </div>
           <div className="t7-cuerpo__mie">
-            <p className="t7-cuerpo__mie-2">MIÉ</p>
+            <p className="t7-cuerpo__mie-2">Mié</p>
             <p className="t7-cuerpo__n15">15</p>
           </div>
           <div className="t7-cuerpo__jue">
-            <p className="t7-cuerpo__jue-2">JUE</p>
+            <p className="t7-cuerpo__jue-2">Jue</p>
             <p className="t7-cuerpo__n16">16</p>
           </div>
           <div className="t7-cuerpo__vie">
-            <p className="t7-cuerpo__vie-2">VIE</p>
+            <p className="t7-cuerpo__vie-2">Vie</p>
             <p className="t7-cuerpo__n17">17</p>
           </div>
         </div>

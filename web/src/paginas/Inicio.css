@@ -4,7 +4,7 @@
   width: 100%;
   display: flex;
   gap: 40px;
-  padding: 39px 72px 96px 128px;
+  padding: 40px 72px 96px 128px;
   justify-content: space-between;
   align-items: center;
   box-sizing: border-box;
@@ -39,7 +39,7 @@
   display: flex;
   flex-direction: column;
   gap: 28px;
-  padding: 3px 0px 0px 0px;
+  padding: 4px 0px 0px 0px;
   align-items: flex-start;
   box-sizing: border-box;
   position: relative;
@@ -48,13 +48,12 @@
 .home-hero__apoyo-escolar-en-tandil-desd {
   width: 337px;
   max-width: 100%;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 32px;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
   white-space: nowrap;
 }
@@ -71,7 +70,7 @@
 
 .home-hero__linea-1 {
   display: flex;
-  gap: 14px;
+  gap: 16px;
   align-items: center;
   box-sizing: border-box;
 }
@@ -89,7 +88,7 @@
 
 .home-hero__linea-2 {
   display: flex;
-  gap: 14px;
+  gap: 16px;
   align-items: center;
   box-sizing: border-box;
 }
@@ -107,7 +106,7 @@
 
 .home-hero__resaltador {
   display: flex;
-  padding: 0px 10px 0px 10px;
+  padding: 0px 8px 0px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-image: linear-gradient(93deg, rgb(204 255 0 / 0) 0%, rgb(204 255 0 / 0.62) 3%, rgb(204 255 0 / 0.5) 6%, rgb(204 255 0 / 0.5) 93%, rgb(204 255 0 / 0.62) 96%, rgb(204 255 0 / 0) 99%);
@@ -130,7 +129,7 @@
 
 .home-hero__linea-3 {
   display: flex;
-  gap: 14px;
+  gap: 16px;
   align-items: center;
   box-sizing: border-box;
 }
@@ -203,7 +202,7 @@
 
 .home-hero__n {
   display: flex;
-  gap: 6px;
+  gap: 8px;
   align-items: center;
   box-sizing: border-box;
 }
@@ -256,7 +255,7 @@
   width: 189px;
   max-width: 100%;
   display: flex;
-  gap: 6px;
+  gap: 8px;
   padding: 0px 60px 0px 60px;
   align-items: center;
   box-sizing: border-box;
@@ -309,8 +308,8 @@
 
 .home-hero__n-3 {
   display: flex;
-  gap: 6px;
-  padding: 0px 25px 0px 25px;
+  gap: 8px;
+  padding: 0px 24px 0px 24px;
   align-items: center;
   box-sizing: border-box;
 }
@@ -526,8 +525,8 @@
   height: 121.79px;
   display: flex;
   flex-direction: column;
-  gap: 6.6px;
-  padding: 10.56px 14.52px 14.52px 14.52px;
+  gap: 8px;
+  padding: 12px 16px 16px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--hoja-cartulina);
@@ -591,7 +590,7 @@
 .home-hero__nivel {
   align-self: stretch;
   display: flex;
-  gap: 5.28px;
+  gap: 4px;
   align-items: flex-end;
   box-sizing: border-box;
   position: relative;
@@ -620,7 +619,7 @@
 .home-hero__dia {
   align-self: stretch;
   display: flex;
-  gap: 5.28px;
+  gap: 4px;
   align-items: flex-end;
   box-sizing: border-box;
   position: relative;
@@ -649,7 +648,7 @@
 .home-hero__modalidad {
   align-self: stretch;
   display: flex;
-  gap: 5.28px;
+  gap: 4px;
   align-items: flex-end;
   box-sizing: border-box;
   position: relative;
@@ -683,8 +682,8 @@
   height: 121.79px;
   display: flex;
   flex-direction: column;
-  gap: 6.6px;
-  padding: 10.56px 14.52px 14.52px 14.52px;
+  gap: 8px;
+  padding: 12px 16px 16px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--hoja-cartulina);
@@ -748,7 +747,7 @@
 .home-hero__nivel-4 {
   align-self: stretch;
   display: flex;
-  gap: 5.28px;
+  gap: 4px;
   align-items: flex-end;
   box-sizing: border-box;
   position: relative;
@@ -777,7 +776,7 @@
 .home-hero__dia-4 {
   align-self: stretch;
   display: flex;
-  gap: 5.28px;
+  gap: 4px;
   align-items: flex-end;
   box-sizing: border-box;
   position: relative;
@@ -806,7 +805,7 @@
 .home-hero__modalidad-4 {
   align-self: stretch;
   display: flex;
-  gap: 5.28px;
+  gap: 4px;
   align-items: flex-end;
   box-sizing: border-box;
   position: relative;
@@ -840,8 +839,8 @@
   height: 121.79px;
   display: flex;
   flex-direction: column;
-  gap: 6.6px;
-  padding: 10.56px 14.52px 14.52px 14.52px;
+  gap: 8px;
+  padding: 12px 16px 16px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--hoja-cartulina);
@@ -905,7 +904,7 @@
 .home-hero__nivel-7 {
   align-self: stretch;
   display: flex;
-  gap: 5.28px;
+  gap: 4px;
   align-items: flex-end;
   box-sizing: border-box;
   position: relative;
@@ -934,7 +933,7 @@
 .home-hero__dia-7 {
   align-self: stretch;
   display: flex;
-  gap: 5.28px;
+  gap: 4px;
   align-items: flex-end;
   box-sizing: border-box;
   position: relative;
@@ -963,7 +962,7 @@
 .home-hero__modalidad-7 {
   align-self: stretch;
   display: flex;
-  gap: 5.28px;
+  gap: 4px;
   align-items: flex-end;
   box-sizing: border-box;
   position: relative;
@@ -1020,13 +1019,12 @@
   top: 547.77px;
   width: 240px;
   opacity: 0.35;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 32px;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--base-tinta);
-  text-transform: uppercase;
   margin: 0;
   white-space: nowrap;
 }
@@ -1400,7 +1398,7 @@
 @media (max-width: 1023px) {
   .home-hero {
     gap: 24px;
-    padding: 43px 20px 40px 32px;
+    padding: 44px 20px 40px 32px;
     justify-content: unset;
     align-items: flex-start;
     flex-direction: column;
@@ -1792,13 +1790,12 @@
     display: block;
     width: 337px;
     max-width: 100%;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 32px;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
     white-space: nowrap;
     position: relative;
@@ -1827,7 +1824,7 @@
 
   .home-hero__l2 {
     display: flex;
-    gap: 10px;
+    gap: 8px;
     align-items: center;
     box-sizing: border-box;
   }
@@ -1846,7 +1843,7 @@
 
   .home-hero__resaltador-2 {
     display: flex;
-    padding: 0px 7px 0px 7px;
+    padding: 0px 8px 0px 8px;
     align-items: flex-start;
     box-sizing: border-box;
     background-image: linear-gradient(93deg, rgb(204 255 0 / 0) 0%, rgb(204 255 0 / 0.62) 3%, rgb(204 255 0 / 0.5) 6%, rgb(204 255 0 / 0.5) 93%, rgb(204 255 0 / 0.62) 96%, rgb(204 255 0 / 0) 99%);
@@ -1900,7 +1897,7 @@
     display: flex;
     align-self: stretch;
     flex-direction: column;
-    gap: 10px;
+    gap: 8px;
     align-items: flex-start;
     box-sizing: border-box;
     position: relative;
@@ -1919,7 +1916,7 @@
   .home-hero__datos-2 {
     display: flex;
     align-self: stretch;
-    gap: 18px;
+    gap: 16px;
     justify-content: space-between;
     align-items: flex-start;
     box-sizing: border-box;
@@ -2283,8 +2280,8 @@
     width: 126.72px;
     height: 73.27px;
     flex-direction: column;
-    gap: 3.96px;
-    padding: 6.34px 8.71px 8.71px 8.71px;
+    gap: 4px;
+    padding: 8px 8px 8px 8px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--hoja-cartulina);
@@ -2352,7 +2349,7 @@
   .home-hero__nivel-10 {
     display: flex;
     align-self: stretch;
-    gap: 3.17px;
+    gap: 4px;
     align-items: flex-end;
     box-sizing: border-box;
     position: relative;
@@ -2383,7 +2380,7 @@
   .home-hero__dia-10 {
     display: flex;
     align-self: stretch;
-    gap: 3.17px;
+    gap: 4px;
     align-items: flex-end;
     box-sizing: border-box;
     position: relative;
@@ -2414,7 +2411,7 @@
   .home-hero__modalidad-10 {
     display: flex;
     align-self: stretch;
-    gap: 3.17px;
+    gap: 4px;
     align-items: flex-end;
     box-sizing: border-box;
     position: relative;
@@ -2450,8 +2447,8 @@
     width: 126.72px;
     height: 73.27px;
     flex-direction: column;
-    gap: 3.96px;
-    padding: 6.34px 8.71px 8.71px 8.71px;
+    gap: 4px;
+    padding: 8px 8px 8px 8px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--hoja-cartulina);
@@ -2519,7 +2516,7 @@
   .home-hero__nivel-13 {
     display: flex;
     align-self: stretch;
-    gap: 3.17px;
+    gap: 4px;
     align-items: flex-end;
     box-sizing: border-box;
     position: relative;
@@ -2550,7 +2547,7 @@
   .home-hero__dia-13 {
     display: flex;
     align-self: stretch;
-    gap: 3.17px;
+    gap: 4px;
     align-items: flex-end;
     box-sizing: border-box;
     position: relative;
@@ -2581,7 +2578,7 @@
   .home-hero__modalidad-13 {
     display: flex;
     align-self: stretch;
-    gap: 3.17px;
+    gap: 4px;
     align-items: flex-end;
     box-sizing: border-box;
     position: relative;
@@ -2617,8 +2614,8 @@
     width: 126.72px;
     height: 73.27px;
     flex-direction: column;
-    gap: 3.96px;
-    padding: 6.34px 8.71px 8.71px 8.71px;
+    gap: 4px;
+    padding: 8px 8px 8px 8px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--hoja-cartulina);
@@ -2686,7 +2683,7 @@
   .home-hero__nivel-16 {
     display: flex;
     align-self: stretch;
-    gap: 3.17px;
+    gap: 4px;
     align-items: flex-end;
     box-sizing: border-box;
     position: relative;
@@ -2717,7 +2714,7 @@
   .home-hero__dia-16 {
     display: flex;
     align-self: stretch;
-    gap: 3.17px;
+    gap: 4px;
     align-items: flex-end;
     box-sizing: border-box;
     position: relative;
@@ -2748,7 +2745,7 @@
   .home-hero__modalidad-16 {
     display: flex;
     align-self: stretch;
-    gap: 3.17px;
+    gap: 4px;
     align-items: flex-end;
     box-sizing: border-box;
     position: relative;
@@ -2810,13 +2807,12 @@
     top: 323.55px;
     width: 144px;
     opacity: 0.35;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
     font-size: 6.6px;
     line-height: 32px;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--base-tinta);
-    text-transform: uppercase;
     margin: 0;
     white-space: nowrap;
   }
@@ -2829,7 +2825,7 @@
   width: 100%;
   display: flex;
   flex-direction: column;
-  gap: 22px;
+  gap: 24px;
   padding: 40px 0px 44px 0px;
   align-items: center;
   box-sizing: border-box;
@@ -2839,13 +2835,12 @@
 
 .home-materias-en-movimiento__materias-que-acompanamos {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
   position: relative;
 }
@@ -3029,7 +3024,7 @@
 @media (max-width: 1023px) {
   .home-materias-en-movimiento {
     gap: 16px;
-    padding: 28px 0px 30px 0px;
+    padding: 28px 0px 32px 0px;
     order: 1;
   }
 
@@ -3102,7 +3097,7 @@
   display: flex;
   flex-direction: column;
   gap: 56px;
-  padding: 48px 128px 21px 128px;
+  padding: 48px 128px 20px 128px;
   align-items: flex-start;
   box-sizing: border-box;
 }
@@ -3120,20 +3115,19 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 22px;
+  gap: 24px;
   align-items: flex-start;
   box-sizing: border-box;
 }
 
 .home-sobre-el-tintero__sobre-el-tintero {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -3578,8 +3572,8 @@
   width: 395.45px;
   height: 84.26px;
   display: flex;
-  gap: 18px;
-  padding: 14px 0px 14px 0px;
+  gap: 16px;
+  padding: 16px 0px 16px 0px;
   align-items: flex-start;
   box-sizing: border-box;
 }
@@ -3813,7 +3807,7 @@
 .home-sobre-el-tintero__principios {
   align-self: stretch;
   display: flex;
-  gap: 18px;
+  gap: 16px;
   align-items: flex-start;
   box-sizing: border-box;
 }
@@ -3824,7 +3818,7 @@
   display: flex;
   flex-direction: column;
   gap: 8px;
-  padding: 26px 24px 26px 24px;
+  padding: 24px 24px 24px 24px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -3869,7 +3863,7 @@
   display: flex;
   flex-direction: column;
   gap: 8px;
-  padding: 26px 24px 26px 24px;
+  padding: 24px 24px 24px 24px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -3914,7 +3908,7 @@
   display: flex;
   flex-direction: column;
   gap: 8px;
-  padding: 26px 24px 26px 24px;
+  padding: 24px 24px 24px 24px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -3955,7 +3949,7 @@
 
 @media (max-width: 1023px) {
   .home-sobre-el-tintero {
-    gap: 22px;
+    gap: 24px;
     padding: 64px 20px 64px 20px;
     order: 2;
   }
@@ -4131,13 +4125,12 @@
   .home-sobre-el-tintero__sobre-el-tintero-2 {
     display: block;
     white-space: nowrap;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
   }
 
@@ -4257,7 +4250,7 @@
     display: flex;
     align-self: stretch;
     flex-direction: column;
-    padding: 12px 6px 12px 6px;
+    padding: 12px 8px 12px 8px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -4267,7 +4260,7 @@
     width: 340px;
     max-width: 100%;
     flex-direction: column;
-    padding: 24.6px 26.04px 21.7px 52.09px;
+    padding: 24px 28px 20px 52px;
     align-items: flex-start;
     position: relative;
     box-sizing: border-box;
@@ -4318,8 +4311,8 @@
   .home-sobre-el-tintero__n2001-3 {
     display: flex;
     align-self: stretch;
-    gap: 13.02px;
-    padding: 10.13px 0px 10.13px 0px;
+    gap: 12px;
+    padding: 12px 0px 12px 0px;
     align-items: flex-start;
     box-sizing: border-box;
     position: relative;
@@ -4347,7 +4340,7 @@
     min-width: 0;
     flex-direction: column;
     gap: 1.45px;
-    padding: 17px 0px 0px 0px;
+    padding: 16px 0px 0px 0px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -4384,8 +4377,8 @@
   .home-sobre-el-tintero__despues-3 {
     display: flex;
     align-self: stretch;
-    gap: 13.02px;
-    padding: 10.13px 0px 10.13px 0px;
+    gap: 12px;
+    padding: 12px 0px 12px 0px;
     align-items: flex-start;
     box-sizing: border-box;
     position: relative;
@@ -4454,8 +4447,8 @@
   .home-sobre-el-tintero__mas-tarde-3 {
     display: flex;
     align-self: stretch;
-    gap: 13.02px;
-    padding: 10.13px 0px 10.13px 0px;
+    gap: 12px;
+    padding: 12px 0px 12px 0px;
     align-items: flex-start;
     box-sizing: border-box;
     position: relative;
@@ -4521,8 +4514,8 @@
   .home-sobre-el-tintero__n2020-3 {
     display: flex;
     align-self: stretch;
-    gap: 13.02px;
-    padding: 10.13px 0px 10.13px 0px;
+    gap: 12px;
+    padding: 12px 0px 12px 0px;
     align-items: flex-start;
     box-sizing: border-box;
     position: relative;
@@ -4550,7 +4543,7 @@
     min-width: 0;
     flex-direction: column;
     gap: 1.45px;
-    padding: 11px 0px 0px 0px;
+    padding: 12px 0px 0px 0px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -4587,8 +4580,8 @@
   .home-sobre-el-tintero__ahora-3 {
     display: flex;
     align-self: stretch;
-    gap: 13.02px;
-    padding: 10.13px 0px 10.13px 0px;
+    gap: 12px;
+    padding: 12px 0px 12px 0px;
     align-items: flex-start;
     box-sizing: border-box;
     position: relative;
@@ -4662,7 +4655,7 @@
   .home-sobre-el-tintero__principio-01 {
     flex: unset;
     min-width: unset;
-    gap: 6px;
+    gap: 8px;
     padding: 20px 20px 20px 20px;
     align-self: stretch;
   }
@@ -4674,7 +4667,7 @@
   .home-sobre-el-tintero__principio-02 {
     flex: unset;
     min-width: unset;
-    gap: 6px;
+    gap: 8px;
     padding: 20px 20px 20px 20px;
     align-self: stretch;
   }
@@ -4686,7 +4679,7 @@
   .home-sobre-el-tintero__principio-03 {
     flex: unset;
     min-width: unset;
-    gap: 6px;
+    gap: 8px;
     padding: 20px 20px 20px 20px;
     align-self: stretch;
   }
@@ -4703,8 +4696,8 @@
   width: 100%;
   display: flex;
   flex-direction: column;
-  gap: 18px;
-  padding: 55px 0px 72px 0px;
+  gap: 16px;
+  padding: 56px 0px 72px 0px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -4712,19 +4705,18 @@
 
 .home-niveles-intro__tres-niveles {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
 .home-niveles-intro__titulo {
   display: flex;
-  gap: 14px;
+  gap: 16px;
   align-items: center;
   box-sizing: border-box;
   margin: 0;
@@ -4747,7 +4739,7 @@
   flex-shrink: 0;
   min-width: 0;
   display: flex;
-  padding: 0px 10px 0px 10px;
+  padding: 0px 8px 0px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-image: linear-gradient(93deg, rgb(204 255 0 / 0) 0%, rgb(204 255 0 / 0.62) 3%, rgb(204 255 0 / 0.5) 6%, rgb(204 255 0 / 0.5) 93%, rgb(204 255 0 / 0.62) 96%, rgb(204 255 0 / 0) 99%);
@@ -4782,7 +4774,7 @@
 
 @media (max-width: 1023px) {
   .home-niveles-intro {
-    gap: 14px;
+    gap: 16px;
     padding: 64px 20px 48px 20px;
     align-items: flex-start;
     order: 3;
@@ -4806,7 +4798,7 @@
     width: unset;
     flex-shrink: unset;
     min-width: unset;
-    padding: 0px 6px 0px 6px;
+    padding: 0px 8px 0px 8px;
     margin: 0.95px 0.39px;
   }
 
@@ -4843,7 +4835,7 @@
   align-self: stretch;
   display: flex;
   gap: 72px;
-  padding: 36px 128px 93px 128px;
+  padding: 36px 128px 92px 128px;
   justify-content: space-between;
   align-items: center;
   position: relative;
@@ -4883,7 +4875,7 @@
   display: flex;
   flex-direction: column;
   gap: 20px;
-  padding: 27px 0px 0px 0px;
+  padding: 28px 0px 0px 0px;
   align-items: flex-start;
   box-sizing: border-box;
   position: relative;
@@ -4892,13 +4884,12 @@
 .home-niveles-pila__primaria {
   width: 83px;
   max-width: 100%;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 32px;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
   white-space: nowrap;
 }
@@ -4943,7 +4934,7 @@
 .home-niveles-pila__item-de-lista {
   align-self: stretch;
   display: flex;
-  gap: 14px;
+  gap: 16px;
   padding: 12px 0px 12px 0px;
   align-items: center;
   box-sizing: border-box;
@@ -4972,7 +4963,7 @@
 .home-niveles-pila__item-de-lista-2 {
   align-self: stretch;
   display: flex;
-  gap: 14px;
+  gap: 16px;
   padding: 12px 0px 12px 0px;
   align-items: center;
   box-sizing: border-box;
@@ -5001,7 +4992,7 @@
 .home-niveles-pila__item-de-lista-3 {
   align-self: stretch;
   display: flex;
-  gap: 14px;
+  gap: 16px;
   padding: 12px 0px 12px 0px;
   align-items: center;
   box-sizing: border-box;
@@ -5030,7 +5021,7 @@
 .home-niveles-pila__item-de-lista-4 {
   align-self: stretch;
   display: flex;
-  gap: 14px;
+  gap: 16px;
   padding: 12px 0px 12px 0px;
   align-items: center;
   box-sizing: border-box;
@@ -5156,8 +5147,8 @@
   height: 365.66px;
   display: flex;
   flex-direction: column;
-  gap: 14px;
-  padding: 26px 28px 30px 28px;
+  gap: 16px;
+  padding: 24px 28px 32px 28px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -5207,7 +5198,7 @@
   align-self: stretch;
   display: flex;
   gap: 12px;
-  padding: 6px 0px 6px 0px;
+  padding: 8px 0px 8px 0px;
   align-items: center;
   box-sizing: border-box;
   border-bottom: 1px solid var(--borde-suave);
@@ -5245,7 +5236,7 @@
   align-self: stretch;
   display: flex;
   gap: 12px;
-  padding: 6px 0px 6px 0px;
+  padding: 8px 0px 8px 0px;
   align-items: center;
   box-sizing: border-box;
   border-bottom: 1px solid var(--borde-suave);
@@ -5283,7 +5274,7 @@
   align-self: stretch;
   display: flex;
   gap: 12px;
-  padding: 6px 0px 6px 0px;
+  padding: 8px 0px 8px 0px;
   align-items: center;
   box-sizing: border-box;
   border-bottom: 1px solid var(--borde-suave);
@@ -5323,7 +5314,7 @@
   align-self: stretch;
   display: flex;
   gap: 12px;
-  padding: 6px 0px 6px 0px;
+  padding: 8px 0px 8px 0px;
   align-items: center;
   box-sizing: border-box;
   border-bottom: 1px solid var(--borde-suave);
@@ -5376,8 +5367,8 @@
   height: 168px;
   display: flex;
   flex-direction: column;
-  gap: 18px;
-  padding: 30px 24px 22px 24px;
+  gap: 16px;
+  padding: 32px 24px 24px 24px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--hoja-nota-amarilla);
@@ -5573,12 +5564,12 @@
   align-self: stretch;
   display: flex;
   gap: 72px;
-  padding: 56px 128px 81px 128px;
+  padding: 56px 128px 80px 128px;
   justify-content: space-between;
   align-items: center;
   position: relative;
   box-sizing: border-box;
-  background-image: linear-gradient(102deg, #EEF7C9 0%, #E1F2E4 45%, #D3ECF5 100%);
+  background-image: none;
   border-radius: 26px 26px 0px 0px;
   box-shadow: 0px -16px 50px 0px rgb(0 0 0 / 0.1);
   overflow: hidden;
@@ -5598,13 +5589,12 @@
 
 .home-niveles-pila__secundaria {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -5643,7 +5633,7 @@
 .home-niveles-pila__item-de-lista-9 {
   align-self: stretch;
   display: flex;
-  gap: 14px;
+  gap: 16px;
   padding: 12px 0px 12px 0px;
   align-items: center;
   box-sizing: border-box;
@@ -5672,7 +5662,7 @@
 .home-niveles-pila__item-de-lista-10 {
   align-self: stretch;
   display: flex;
-  gap: 14px;
+  gap: 16px;
   padding: 12px 0px 12px 0px;
   align-items: center;
   box-sizing: border-box;
@@ -5701,7 +5691,7 @@
 .home-niveles-pila__item-de-lista-11 {
   align-self: stretch;
   display: flex;
-  gap: 14px;
+  gap: 16px;
   padding: 12px 0px 12px 0px;
   align-items: center;
   box-sizing: border-box;
@@ -5730,7 +5720,7 @@
 .home-niveles-pila__item-de-lista-12 {
   align-self: stretch;
   display: flex;
-  gap: 14px;
+  gap: 16px;
   padding: 12px 0px 12px 0px;
   align-items: center;
   box-sizing: border-box;
@@ -5856,8 +5846,8 @@
   height: 388.39px;
   display: flex;
   flex-direction: column;
-  gap: 16.38px;
-  padding: 21.84px 21.84px 21.84px 21.84px;
+  gap: 16px;
+  padding: 20px 20px 20px 20px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -5877,20 +5867,19 @@
 
 .home-niveles-pila__secundaria-3 {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
   font-size: 10.01px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
 .home-niveles-pila__insignia {
   display: flex;
-  gap: 5.46px;
-  padding: 4.55px 10.01px 4.55px 10.01px;
+  gap: 4px;
+  padding: 4px 12px 4px 12px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--estado-disponible-fondo);
@@ -5921,7 +5910,7 @@
   align-self: stretch;
   display: flex;
   flex-direction: column;
-  gap: 5.46px;
+  gap: 4px;
   align-items: flex-start;
   box-sizing: border-box;
   margin: 0;
@@ -5954,7 +5943,7 @@
   align-self: stretch;
   display: flex;
   flex-direction: column;
-  gap: 7.28px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
 }
@@ -6046,7 +6035,7 @@
 .home-niveles-pila__lugares {
   align-self: stretch;
   display: flex;
-  gap: 3.64px;
+  gap: 4px;
   align-items: flex-start;
   box-sizing: border-box;
 }
@@ -6191,8 +6180,8 @@
   height: 409.7px;
   display: flex;
   flex-direction: column;
-  gap: 17.19px;
-  padding: 22.92px 22.92px 22.92px 22.92px;
+  gap: 16px;
+  padding: 24px 24px 24px 24px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -6212,20 +6201,19 @@
 
 .home-niveles-pila__secundaria-4 {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
   font-size: 10.51px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
 .home-niveles-pila__insignia-2 {
   display: flex;
-  gap: 5.73px;
-  padding: 4.78px 10.51px 4.78px 10.51px;
+  gap: 4px;
+  padding: 4px 12px 4px 12px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--estado-disponible-fondo);
@@ -6256,7 +6244,7 @@
   align-self: stretch;
   display: flex;
   flex-direction: column;
-  gap: 5.73px;
+  gap: 4px;
   align-items: flex-start;
   box-sizing: border-box;
   margin: 0;
@@ -6289,7 +6277,7 @@
   align-self: stretch;
   display: flex;
   flex-direction: column;
-  gap: 7.64px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
 }
@@ -6381,7 +6369,7 @@
 .home-niveles-pila__lugares-2 {
   align-self: stretch;
   display: flex;
-  gap: 3.82px;
+  gap: 4px;
   align-items: flex-start;
   box-sizing: border-box;
 }
@@ -6481,7 +6469,7 @@
   height: 429px;
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 16px;
   padding: 24px 24px 24px 24px;
   align-items: flex-start;
   box-sizing: border-box;
@@ -6501,20 +6489,19 @@
 
 .home-niveles-pila__secundaria-5 {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
 .home-niveles-pila__insignia-3 {
   display: flex;
-  gap: 6px;
-  padding: 5px 11px 5px 11px;
+  gap: 8px;
+  padding: 4px 12px 4px 12px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--estado-disponible-fondo);
@@ -6545,7 +6532,7 @@
   align-self: stretch;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
   margin: 0;
@@ -7261,13 +7248,12 @@
 
 .home-niveles-pila__terciario-e-ingreso {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--acento-resaltador);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -7307,7 +7293,7 @@
 .home-niveles-pila__item-de-lista-17 {
   align-self: stretch;
   display: flex;
-  gap: 14px;
+  gap: 16px;
   padding: 12px 0px 12px 0px;
   align-items: center;
   box-sizing: border-box;
@@ -7337,7 +7323,7 @@
 .home-niveles-pila__item-de-lista-18 {
   align-self: stretch;
   display: flex;
-  gap: 14px;
+  gap: 16px;
   padding: 12px 0px 12px 0px;
   align-items: center;
   box-sizing: border-box;
@@ -7367,7 +7353,7 @@
 .home-niveles-pila__item-de-lista-19 {
   align-self: stretch;
   display: flex;
-  gap: 14px;
+  gap: 16px;
   padding: 12px 0px 12px 0px;
   align-items: center;
   box-sizing: border-box;
@@ -7397,7 +7383,7 @@
 .home-niveles-pila__item-de-lista-20 {
   align-self: stretch;
   display: flex;
-  gap: 14px;
+  gap: 16px;
   padding: 12px 0px 12px 0px;
   align-items: center;
   box-sizing: border-box;
@@ -7532,7 +7518,7 @@
   height: 511.28px;
   display: flex;
   flex-direction: column;
-  gap: 22px;
+  gap: 24px;
   padding: 32px 32px 32px 32px;
   align-items: flex-start;
   box-sizing: border-box;
@@ -7543,13 +7529,12 @@
 
 .home-niveles-pila__algunas-materias {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--acento-resaltador);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -7566,7 +7551,7 @@
 .home-niveles-pila__chip {
   display: flex;
   flex-direction: column;
-  padding: 7px 12px 7px 12px;
+  padding: 8px 12px 8px 12px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--acento-resaltador-suave);
@@ -7586,7 +7571,7 @@
 .home-niveles-pila__chip-2 {
   display: flex;
   flex-direction: column;
-  padding: 7px 12px 7px 12px;
+  padding: 8px 12px 8px 12px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--acento-resaltador-suave);
@@ -7606,7 +7591,7 @@
 .home-niveles-pila__chip-3 {
   display: flex;
   flex-direction: column;
-  padding: 7px 12px 7px 12px;
+  padding: 8px 12px 8px 12px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--acento-resaltador-suave);
@@ -7626,7 +7611,7 @@
 .home-niveles-pila__chip-4 {
   display: flex;
   flex-direction: column;
-  padding: 7px 12px 7px 12px;
+  padding: 8px 12px 8px 12px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--acento-resaltador-suave);
@@ -7646,7 +7631,7 @@
 .home-niveles-pila__chip-5 {
   display: flex;
   flex-direction: column;
-  padding: 7px 12px 7px 12px;
+  padding: 8px 12px 8px 12px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--acento-resaltador-suave);
@@ -7666,7 +7651,7 @@
 .home-niveles-pila__chip-6 {
   display: flex;
   flex-direction: column;
-  padding: 7px 12px 7px 12px;
+  padding: 8px 12px 8px 12px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--acento-resaltador-suave);
@@ -7686,7 +7671,7 @@
 .home-niveles-pila__chip-7 {
   display: flex;
   flex-direction: column;
-  padding: 7px 12px 7px 12px;
+  padding: 8px 12px 8px 12px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--acento-resaltador-suave);
@@ -7706,7 +7691,7 @@
 .home-niveles-pila__chip-8 {
   display: flex;
   flex-direction: column;
-  padding: 7px 12px 7px 12px;
+  padding: 8px 12px 8px 12px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--acento-resaltador-suave);
@@ -7726,7 +7711,7 @@
 .home-niveles-pila__chip-9 {
   display: flex;
   flex-direction: column;
-  padding: 7px 12px 7px 12px;
+  padding: 8px 12px 8px 12px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--acento-resaltador-suave);
@@ -7746,7 +7731,7 @@
 .home-niveles-pila__chip-10 {
   display: flex;
   flex-direction: column;
-  padding: 7px 12px 7px 12px;
+  padding: 8px 12px 8px 12px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--acento-resaltador-suave);
@@ -7768,8 +7753,8 @@
   max-width: 100%;
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  padding: 16px 22px 22px 22px;
+  gap: 8px;
+  padding: 16px 24px 24px 24px;
   align-items: flex-start;
   position: relative;
   box-sizing: border-box;
@@ -8114,8 +8099,8 @@
   }
 
   .home-niveles-pila__panel-01 {
-    gap: 18px;
-    padding: 43px 20px 64px 20px;
+    gap: 16px;
+    padding: 44px 20px 64px 20px;
     justify-content: unset;
     align-items: flex-start;
     box-shadow: 0px -12px 36px 0px rgb(0 0 0 / 0.1);
@@ -8206,13 +8191,12 @@
     display: block;
     width: 83px;
     max-width: 100%;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 32px;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
     white-space: nowrap;
     position: relative;
@@ -8259,7 +8243,7 @@
   .home-niveles-pila__item-de-lista-5 {
     display: flex;
     align-self: stretch;
-    gap: 14px;
+    gap: 16px;
     padding: 12px 0px 12px 0px;
     align-items: center;
     box-sizing: border-box;
@@ -8291,7 +8275,7 @@
   .home-niveles-pila__item-de-lista-6 {
     display: flex;
     align-self: stretch;
-    gap: 14px;
+    gap: 16px;
     padding: 12px 0px 12px 0px;
     align-items: center;
     box-sizing: border-box;
@@ -8323,7 +8307,7 @@
   .home-niveles-pila__item-de-lista-7 {
     display: flex;
     align-self: stretch;
-    gap: 14px;
+    gap: 16px;
     padding: 12px 0px 12px 0px;
     align-items: center;
     box-sizing: border-box;
@@ -8355,7 +8339,7 @@
   .home-niveles-pila__item-de-lista-8 {
     display: flex;
     align-self: stretch;
-    gap: 14px;
+    gap: 16px;
     padding: 12px 0px 12px 0px;
     align-items: center;
     box-sizing: border-box;
@@ -8532,8 +8516,8 @@
     width: 217.8px;
     height: 242.9px;
     flex-direction: column;
-    gap: 9.24px;
-    padding: 17.16px 18.48px 19.8px 18.48px;
+    gap: 8px;
+    padding: 16px 20px 20px 20px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--base-hoja);
@@ -8557,7 +8541,7 @@
     font-weight: 600;
     font-size: 15.84px;
     line-height: 1.3;
-    letter-spacing: -0.005em;
+    letter-spacing: 0;
     color: var(--base-tinta);
     margin: 0;
   }
@@ -8585,8 +8569,8 @@
   .home-niveles-pila__ejercicio-5 {
     display: flex;
     align-self: stretch;
-    gap: 7.92px;
-    padding: 3.96px 0px 3.96px 0px;
+    gap: 8px;
+    padding: 4px 0px 4px 0px;
     align-items: center;
     box-sizing: border-box;
     border-bottom: 0.66px solid var(--borde-suave);
@@ -8626,8 +8610,8 @@
   .home-niveles-pila__ejercicio-6 {
     display: flex;
     align-self: stretch;
-    gap: 7.92px;
-    padding: 3.96px 0px 3.96px 0px;
+    gap: 8px;
+    padding: 4px 0px 4px 0px;
     align-items: center;
     box-sizing: border-box;
     border-bottom: 0.66px solid var(--borde-suave);
@@ -8667,8 +8651,8 @@
   .home-niveles-pila__ejercicio-7 {
     display: flex;
     align-self: stretch;
-    gap: 7.92px;
-    padding: 3.96px 0px 3.96px 0px;
+    gap: 8px;
+    padding: 4px 0px 4px 0px;
     align-items: center;
     box-sizing: border-box;
     border-bottom: 0.66px solid var(--borde-suave);
@@ -8710,8 +8694,8 @@
   .home-niveles-pila__ejercicio-8 {
     display: flex;
     align-self: stretch;
-    gap: 7.92px;
-    padding: 3.96px 0px 3.96px 0px;
+    gap: 8px;
+    padding: 4px 0px 4px 0px;
     align-items: center;
     box-sizing: border-box;
     border-bottom: 0.66px solid var(--borde-suave);
@@ -8768,8 +8752,8 @@
     width: 165px;
     height: 112.2px;
     flex-direction: column;
-    gap: 11.88px;
-    padding: 19.8px 15.84px 14.52px 15.84px;
+    gap: 12px;
+    padding: 20px 16px 16px 16px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--hoja-nota-amarilla);
@@ -8841,11 +8825,11 @@
   }
 
   .home-niveles-pila__panel-02 {
-    gap: 18px;
+    gap: 16px;
     padding: 56px 20px 64px 20px;
     justify-content: unset;
     align-items: flex-start;
-    background-image: linear-gradient(141deg, #EEF7C9 0%, #E1F2E4 45%, #D3ECF5 100%);
+    background-image: none;
     box-shadow: 0px -12px 36px 0px rgb(0 0 0 / 0.1);
     flex-direction: column;
   }
@@ -8929,13 +8913,12 @@
   .home-niveles-pila__secundaria-2 {
     display: block;
     white-space: nowrap;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
     position: relative;
   }
@@ -8977,7 +8960,7 @@
   .home-niveles-pila__item-de-lista-13 {
     display: flex;
     align-self: stretch;
-    gap: 14px;
+    gap: 16px;
     padding: 12px 0px 12px 0px;
     align-items: center;
     box-sizing: border-box;
@@ -9009,7 +8992,7 @@
   .home-niveles-pila__item-de-lista-14 {
     display: flex;
     align-self: stretch;
-    gap: 14px;
+    gap: 16px;
     padding: 12px 0px 12px 0px;
     align-items: center;
     box-sizing: border-box;
@@ -9041,7 +9024,7 @@
   .home-niveles-pila__item-de-lista-15 {
     display: flex;
     align-self: stretch;
-    gap: 14px;
+    gap: 16px;
     padding: 12px 0px 12px 0px;
     align-items: center;
     box-sizing: border-box;
@@ -9073,7 +9056,7 @@
   .home-niveles-pila__item-de-lista-16 {
     display: flex;
     align-self: stretch;
-    gap: 14px;
+    gap: 16px;
     padding: 12px 0px 12px 0px;
     align-items: center;
     box-sizing: border-box;
@@ -9538,8 +9521,8 @@
     width: 254.8px;
     height: 273.87px;
     flex-direction: column;
-    gap: 11.47px;
-    padding: 15.29px 15.29px 15.29px 15.29px;
+    gap: 12px;
+    padding: 16px 16px 16px 16px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--base-hoja);
@@ -9560,20 +9543,19 @@
   .home-niveles-pila__secundaria-6 {
     display: block;
     white-space: nowrap;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
     font-size: 7.01px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
   }
 
   .home-niveles-pila__insignia-4 {
     display: flex;
-    gap: 3.82px;
-    padding: 3.19px 7.01px 3.19px 7.01px;
+    gap: 4px;
+    padding: 4px 8px 4px 8px;
     align-items: center;
     box-sizing: border-box;
     background-color: var(--estado-disponible-fondo);
@@ -9606,7 +9588,7 @@
     display: flex;
     align-self: stretch;
     flex-direction: column;
-    gap: 3.82px;
+    gap: 4px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -9618,7 +9600,7 @@
     font-weight: 600;
     font-size: 15.29px;
     line-height: 1.3;
-    letter-spacing: -0.005em;
+    letter-spacing: 0;
     color: var(--base-tinta);
     margin: 0;
     white-space: nowrap;
@@ -9639,7 +9621,7 @@
     display: flex;
     align-self: stretch;
     flex-direction: column;
-    gap: 5.1px;
+    gap: 4px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -9737,7 +9719,7 @@
   .home-niveles-pila__lugares-4 {
     display: flex;
     align-self: stretch;
-    gap: 2.55px;
+    gap: 4px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -9834,7 +9816,7 @@
     font-weight: 600;
     font-size: 15.29px;
     line-height: 1.3;
-    letter-spacing: -0.005em;
+    letter-spacing: 0;
     color: var(--base-tinta);
     margin: 0;
   }
@@ -9893,8 +9875,8 @@
     width: 267.4px;
     height: 287.09px;
     flex-direction: column;
-    gap: 12.03px;
-    padding: 16.04px 16.04px 16.04px 16.04px;
+    gap: 12px;
+    padding: 16px 16px 16px 16px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--base-hoja);
@@ -9915,20 +9897,19 @@
   .home-niveles-pila__secundaria-7 {
     display: block;
     white-space: nowrap;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
     font-size: 7.35px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
   }
 
   .home-niveles-pila__insignia-5 {
     display: flex;
-    gap: 4.01px;
-    padding: 3.34px 7.35px 3.34px 7.35px;
+    gap: 4px;
+    padding: 4px 8px 4px 8px;
     align-items: center;
     box-sizing: border-box;
     background-color: var(--estado-disponible-fondo);
@@ -9961,7 +9942,7 @@
     display: flex;
     align-self: stretch;
     flex-direction: column;
-    gap: 4.01px;
+    gap: 4px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -9973,7 +9954,7 @@
     font-weight: 600;
     font-size: 16.04px;
     line-height: 1.3;
-    letter-spacing: -0.005em;
+    letter-spacing: 0;
     color: var(--base-tinta);
     margin: 0;
     white-space: nowrap;
@@ -9994,7 +9975,7 @@
     display: flex;
     align-self: stretch;
     flex-direction: column;
-    gap: 5.35px;
+    gap: 4px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -10092,7 +10073,7 @@
   .home-niveles-pila__lugares-5 {
     display: flex;
     align-self: stretch;
-    gap: 2.67px;
+    gap: 4px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -10139,7 +10120,7 @@
     font-weight: 600;
     font-size: 16.04px;
     line-height: 1.3;
-    letter-spacing: -0.005em;
+    letter-spacing: 0;
     color: var(--base-tinta);
     margin: 0;
   }
@@ -10198,8 +10179,8 @@
     width: 280px;
     height: 303.3px;
     flex-direction: column;
-    gap: 12.6px;
-    padding: 16.8px 16.8px 16.8px 16.8px;
+    gap: 12px;
+    padding: 16px 16px 16px 16px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--base-hoja);
@@ -10219,20 +10200,19 @@
   .home-niveles-pila__secundaria-8 {
     display: block;
     white-space: nowrap;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
     font-size: 7.7px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
   }
 
   .home-niveles-pila__insignia-6 {
     display: flex;
-    gap: 4.2px;
-    padding: 3.5px 7.7px 3.5px 7.7px;
+    gap: 4px;
+    padding: 4px 8px 4px 8px;
     align-items: center;
     box-sizing: border-box;
     background-color: var(--estado-disponible-fondo);
@@ -10265,7 +10245,7 @@
     display: flex;
     align-self: stretch;
     flex-direction: column;
-    gap: 4.2px;
+    gap: 4px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -10277,7 +10257,7 @@
     font-weight: 600;
     font-size: 16.8px;
     line-height: 1.3;
-    letter-spacing: -0.005em;
+    letter-spacing: 0;
     color: var(--base-tinta);
     margin: 0;
     white-space: nowrap;
@@ -10298,7 +10278,7 @@
     display: flex;
     align-self: stretch;
     flex-direction: column;
-    gap: 5.6px;
+    gap: 4px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -10396,7 +10376,7 @@
   .home-niveles-pila__lugares-6 {
     display: flex;
     align-self: stretch;
-    gap: 2.8px;
+    gap: 4px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -10493,7 +10473,7 @@
     font-weight: 600;
     font-size: 16.8px;
     line-height: 1.3;
-    letter-spacing: -0.005em;
+    letter-spacing: 0;
     color: var(--base-tinta);
     margin: 0;
   }
@@ -10551,7 +10531,7 @@
   }
 
   .home-niveles-pila__panel-03 {
-    gap: 18px;
+    gap: 16px;
     padding: 56px 20px 64px 20px;
     justify-content: unset;
     align-items: flex-start;
@@ -10642,13 +10622,12 @@
   .home-niveles-pila__terciario-e-ingreso-2 {
     display: block;
     white-space: nowrap;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--acento-resaltador);
-    text-transform: uppercase;
     margin: 0;
     position: relative;
   }
@@ -10691,7 +10670,7 @@
   .home-niveles-pila__item-de-lista-21 {
     display: flex;
     align-self: stretch;
-    gap: 14px;
+    gap: 16px;
     padding: 12px 0px 12px 0px;
     align-items: center;
     box-sizing: border-box;
@@ -10724,7 +10703,7 @@
   .home-niveles-pila__item-de-lista-22 {
     display: flex;
     align-self: stretch;
-    gap: 14px;
+    gap: 16px;
     padding: 12px 0px 12px 0px;
     align-items: center;
     box-sizing: border-box;
@@ -10757,7 +10736,7 @@
   .home-niveles-pila__item-de-lista-23 {
     display: flex;
     align-self: stretch;
-    gap: 14px;
+    gap: 16px;
     padding: 12px 0px 12px 0px;
     align-items: center;
     box-sizing: border-box;
@@ -10790,7 +10769,7 @@
   .home-niveles-pila__item-de-lista-24 {
     display: flex;
     align-self: stretch;
-    gap: 14px;
+    gap: 16px;
     padding: 12px 0px 12px 0px;
     align-items: center;
     box-sizing: border-box;
@@ -11018,8 +10997,8 @@
     width: 319.6px;
     height: 349.95px;
     flex-direction: column;
-    gap: 14.96px;
-    padding: 21.76px 21.76px 21.76px 21.76px;
+    gap: 16px;
+    padding: 20px 20px 20px 20px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: rgb(255 255 255 / 0.05);
@@ -11030,13 +11009,12 @@
   .home-niveles-pila__algunas-materias-2 {
     display: block;
     white-space: nowrap;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
     font-size: 7.48px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--acento-resaltador);
-    text-transform: uppercase;
     margin: 0;
   }
 
@@ -11044,8 +11022,8 @@
     display: flex;
     align-self: stretch;
     flex-wrap: wrap;
-    row-gap: 5.44px;
-    column-gap: 5.44px;
+    row-gap: 4px;
+    column-gap: 4px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -11053,7 +11031,7 @@
   .home-niveles-pila__chip-11 {
     display: flex;
     flex-direction: column;
-    padding: 4.76px 8.16px 4.76px 8.16px;
+    padding: 4px 8px 4px 8px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--acento-resaltador-suave);
@@ -11074,7 +11052,7 @@
   .home-niveles-pila__chip-12 {
     display: flex;
     flex-direction: column;
-    padding: 4.76px 8.16px 4.76px 8.16px;
+    padding: 4px 8px 4px 8px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--acento-resaltador-suave);
@@ -11095,7 +11073,7 @@
   .home-niveles-pila__chip-13 {
     display: flex;
     flex-direction: column;
-    padding: 4.76px 8.16px 4.76px 8.16px;
+    padding: 4px 8px 4px 8px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--acento-resaltador-suave);
@@ -11116,7 +11094,7 @@
   .home-niveles-pila__chip-14 {
     display: flex;
     flex-direction: column;
-    padding: 4.76px 8.16px 4.76px 8.16px;
+    padding: 4px 8px 4px 8px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--acento-resaltador-suave);
@@ -11137,7 +11115,7 @@
   .home-niveles-pila__chip-15 {
     display: flex;
     flex-direction: column;
-    padding: 4.76px 8.16px 4.76px 8.16px;
+    padding: 4px 8px 4px 8px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--acento-resaltador-suave);
@@ -11158,7 +11136,7 @@
   .home-niveles-pila__chip-16 {
     display: flex;
     flex-direction: column;
-    padding: 4.76px 8.16px 4.76px 8.16px;
+    padding: 4px 8px 4px 8px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--acento-resaltador-suave);
@@ -11179,7 +11157,7 @@
   .home-niveles-pila__chip-17 {
     display: flex;
     flex-direction: column;
-    padding: 4.76px 8.16px 4.76px 8.16px;
+    padding: 4px 8px 4px 8px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--acento-resaltador-suave);
@@ -11200,7 +11178,7 @@
   .home-niveles-pila__chip-18 {
     display: flex;
     flex-direction: column;
-    padding: 4.76px 8.16px 4.76px 8.16px;
+    padding: 4px 8px 4px 8px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--acento-resaltador-suave);
@@ -11221,7 +11199,7 @@
   .home-niveles-pila__chip-19 {
     display: flex;
     flex-direction: column;
-    padding: 4.76px 8.16px 4.76px 8.16px;
+    padding: 4px 8px 4px 8px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--acento-resaltador-suave);
@@ -11242,7 +11220,7 @@
   .home-niveles-pila__chip-20 {
     display: flex;
     flex-direction: column;
-    padding: 4.76px 8.16px 4.76px 8.16px;
+    padding: 4px 8px 4px 8px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--acento-resaltador-suave);
@@ -11265,8 +11243,8 @@
     width: 217.6px;
     max-width: 100%;
     flex-direction: column;
-    gap: 6.8px;
-    padding: 10.88px 14.96px 14.96px 14.96px;
+    gap: 8px;
+    padding: 12px 16px 16px 16px;
     align-items: flex-start;
     position: relative;
     box-sizing: border-box;
@@ -11335,7 +11313,7 @@
   .home-niveles-pila__nivel-4 {
     display: flex;
     align-self: stretch;
-    gap: 5.44px;
+    gap: 4px;
     align-items: flex-end;
     box-sizing: border-box;
     position: relative;
@@ -11366,7 +11344,7 @@
   .home-niveles-pila__dia-4 {
     display: flex;
     align-self: stretch;
-    gap: 5.44px;
+    gap: 4px;
     align-items: flex-end;
     box-sizing: border-box;
     position: relative;
@@ -11397,7 +11375,7 @@
   .home-niveles-pila__modalidad-16 {
     display: flex;
     align-self: stretch;
-    gap: 5.44px;
+    gap: 4px;
     align-items: flex-end;
     box-sizing: border-box;
     position: relative;
@@ -11450,7 +11428,7 @@
   width: 100%;
   display: flex;
   gap: 80px;
-  padding: 44px 128px 45px 128px;
+  padding: 44px 128px 44px 128px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -11482,13 +11460,12 @@
 
 .home-como-se-reserva__como-se-reserva {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -11516,8 +11493,8 @@
 .home-como-se-reserva__paso-1 {
   align-self: stretch;
   display: flex;
-  gap: 22px;
-  padding: 18px 0px 18px 0px;
+  gap: 24px;
+  padding: 16px 0px 16px 0px;
   align-items: flex-start;
   box-sizing: border-box;
   border-top: 1px solid var(--borde-fuerte);
@@ -11572,8 +11549,8 @@
 .home-como-se-reserva__paso-2 {
   align-self: stretch;
   display: flex;
-  gap: 22px;
-  padding: 18px 0px 18px 0px;
+  gap: 24px;
+  padding: 16px 0px 16px 0px;
   align-items: flex-start;
   box-sizing: border-box;
   border-top: 1px solid var(--borde-fuerte);
@@ -11628,8 +11605,8 @@
 .home-como-se-reserva__paso-3 {
   align-self: stretch;
   display: flex;
-  gap: 22px;
-  padding: 18px 0px 18px 0px;
+  gap: 24px;
+  padding: 16px 0px 16px 0px;
   align-items: flex-start;
   box-sizing: border-box;
   border-top: 1px solid var(--borde-fuerte);
@@ -11684,8 +11661,8 @@
 .home-como-se-reserva__paso-4 {
   align-self: stretch;
   display: flex;
-  gap: 22px;
-  padding: 18px 0px 18px 0px;
+  gap: 24px;
+  padding: 16px 0px 16px 0px;
   align-items: flex-start;
   box-sizing: border-box;
   border-top: 1px solid var(--borde-fuerte);
@@ -11739,7 +11716,7 @@
 
 .home-como-se-reserva__nota {
   display: flex;
-  gap: 10px;
+  gap: 8px;
   align-items: center;
   box-sizing: border-box;
   transform: rotate(2deg);
@@ -11781,7 +11758,7 @@
   height: 287.22px;
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 16px;
   padding: 28px 28px 28px 28px;
   align-items: flex-start;
   box-sizing: border-box;
@@ -11803,14 +11780,14 @@
 
 .home-como-se-reserva__pasos-2 {
   display: flex;
-  gap: 7.38px;
+  gap: 8px;
   align-items: center;
   box-sizing: border-box;
 }
 
 .home-como-se-reserva__paso-1-2 {
   display: flex;
-  gap: 6.15px;
+  gap: 8px;
   align-items: center;
   box-sizing: border-box;
 }
@@ -11861,7 +11838,7 @@
 
 .home-como-se-reserva__paso-2-2 {
   display: flex;
-  gap: 6.15px;
+  gap: 8px;
   align-items: center;
   box-sizing: border-box;
 }
@@ -11912,7 +11889,7 @@
 
 .home-como-se-reserva__paso-3-2 {
   display: flex;
-  gap: 6.15px;
+  gap: 8px;
   align-items: center;
   box-sizing: border-box;
 }
@@ -11963,7 +11940,7 @@
 
 .home-como-se-reserva__paso-4-2 {
   display: flex;
-  gap: 6.15px;
+  gap: 8px;
   align-items: center;
   box-sizing: border-box;
 }
@@ -12016,7 +11993,7 @@
 .home-como-se-reserva__horarios {
   align-self: stretch;
   display: flex;
-  gap: 10px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
 }
@@ -12167,8 +12144,8 @@
 
 .home-como-se-reserva__insignia {
   display: flex;
-  gap: 6px;
-  padding: 5px 11px 5px 11px;
+  gap: 8px;
+  padding: 4px 12px 4px 12px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -12197,8 +12174,8 @@
 
 .home-como-se-reserva__insignia-2 {
   display: flex;
-  gap: 6px;
-  padding: 5px 11px 5px 11px;
+  gap: 8px;
+  padding: 4px 12px 4px 12px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--acento-resaltador-suave);
@@ -12233,8 +12210,8 @@
   height: 329.12px;
   display: flex;
   flex-direction: column;
-  gap: 15.84px;
-  padding: 22.88px 22.88px 22.88px 22.88px;
+  gap: 16px;
+  padding: 24px 24px 24px 24px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -12255,13 +12232,12 @@
 
 .home-como-se-reserva__tu-reserva {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
   font-size: 9.68px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -12269,7 +12245,7 @@
   align-self: stretch;
   display: flex;
   flex-direction: column;
-  gap: 3.52px;
+  gap: 4px;
   align-items: flex-start;
   box-sizing: border-box;
 }
@@ -12307,7 +12283,7 @@
   align-self: stretch;
   display: flex;
   flex-direction: column;
-  gap: 8.8px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
 }
@@ -12662,7 +12638,7 @@
 
 @media (max-width: 1023px) {
   .home-como-se-reserva {
-    gap: 22px;
+    gap: 24px;
     padding: 64px 20px 64px 20px;
     align-items: flex-start;
     flex-direction: column;
@@ -13037,13 +13013,12 @@
   .home-como-se-reserva__como-se-reserva-2 {
     display: block;
     white-space: nowrap;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
   }
 
@@ -13071,7 +13046,7 @@
     display: flex;
     align-self: stretch;
     gap: 16px;
-    padding: 14px 0px 14px 0px;
+    padding: 16px 0px 16px 0px;
     align-items: flex-start;
     box-sizing: border-box;
     border-top: 1px solid var(--borde-fuerte);
@@ -13131,7 +13106,7 @@
     display: flex;
     align-self: stretch;
     gap: 16px;
-    padding: 14px 0px 14px 0px;
+    padding: 16px 0px 16px 0px;
     align-items: flex-start;
     box-sizing: border-box;
     border-top: 1px solid var(--borde-fuerte);
@@ -13191,7 +13166,7 @@
     display: flex;
     align-self: stretch;
     gap: 16px;
-    padding: 14px 0px 14px 0px;
+    padding: 16px 0px 16px 0px;
     align-items: flex-start;
     box-sizing: border-box;
     border-top: 1px solid var(--borde-fuerte);
@@ -13251,7 +13226,7 @@
     display: flex;
     align-self: stretch;
     gap: 16px;
-    padding: 14px 0px 14px 0px;
+    padding: 16px 0px 16px 0px;
     align-items: flex-start;
     box-sizing: border-box;
     border-top: 1px solid var(--borde-fuerte);
@@ -13340,7 +13315,7 @@
     display: flex;
     align-self: stretch;
     flex-direction: column;
-    gap: 14px;
+    gap: 16px;
     padding: 20px 20px 20px 20px;
     align-items: flex-start;
     box-sizing: border-box;
@@ -13364,13 +13339,12 @@
   .home-como-se-reserva__paso-3-de-4-horario {
     display: block;
     white-space: nowrap;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
   }
 
@@ -13547,8 +13521,8 @@
     display: flex;
     align-self: stretch;
     flex-direction: column;
-    gap: 18px;
-    padding: 26px 26px 26px 26px;
+    gap: 16px;
+    padding: 24px 24px 24px 24px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--base-hoja);
@@ -13568,13 +13542,12 @@
   .home-como-se-reserva__tu-reserva-2 {
     display: block;
     white-space: nowrap;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
   }
 
@@ -13623,7 +13596,7 @@
     display: flex;
     align-self: stretch;
     flex-direction: column;
-    gap: 10px;
+    gap: 8px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -13743,7 +13716,7 @@
   display: flex;
   flex-direction: column;
   gap: 44px;
-  padding: 55px 128px 56px 128px;
+  padding: 56px 128px 56px 128px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -13760,20 +13733,19 @@
 .home-areas__t {
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 16px;
   align-items: flex-start;
   box-sizing: border-box;
 }
 
 .home-areas__las-materias {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -13805,8 +13777,8 @@
   align-self: stretch;
   display: flex;
   flex-wrap: wrap;
-  row-gap: 18px;
-  column-gap: 18px;
+  row-gap: 16px;
+  column-gap: 16px;
   align-items: flex-start;
   box-sizing: border-box;
 }
@@ -13817,8 +13789,8 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  padding: 34px 26px 26px 26px;
+  gap: 8px;
+  padding: 32px 24px 24px 24px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -13885,7 +13857,7 @@
 
 .home-areas__ver {
   display: flex;
-  gap: 6px;
+  gap: 8px;
   padding: 12px 0px 0px 0px;
   align-items: center;
   box-sizing: border-box;
@@ -13893,13 +13865,12 @@
 
 .home-areas__ocultar {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--acento-oliva);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -13917,9 +13888,9 @@
   align-self: stretch;
   display: flex;
   flex-wrap: wrap;
-  row-gap: 6px;
-  column-gap: 6px;
-  padding: 14px 0px 0px 0px;
+  row-gap: 8px;
+  column-gap: 8px;
+  padding: 16px 0px 0px 0px;
   justify-content: center;
   align-items: flex-start;
   box-sizing: border-box;
@@ -13928,7 +13899,7 @@
 .home-areas__chip {
   display: flex;
   flex-direction: column;
-  padding: 6px 11px 6px 11px;
+  padding: 8px 12px 8px 12px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--acento-resaltador-suave);
@@ -13948,7 +13919,7 @@
 .home-areas__chip-2 {
   display: flex;
   flex-direction: column;
-  padding: 6px 11px 6px 11px;
+  padding: 8px 12px 8px 12px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--acento-resaltador-suave);
@@ -13968,7 +13939,7 @@
 .home-areas__chip-3 {
   display: flex;
   flex-direction: column;
-  padding: 6px 11px 6px 11px;
+  padding: 8px 12px 8px 12px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--acento-resaltador-suave);
@@ -13988,7 +13959,7 @@
 .home-areas__chip-4 {
   display: flex;
   flex-direction: column;
-  padding: 6px 11px 6px 11px;
+  padding: 8px 12px 8px 12px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--acento-resaltador-suave);
@@ -14008,7 +13979,7 @@
 .home-areas__chip-5 {
   display: flex;
   flex-direction: column;
-  padding: 6px 11px 6px 11px;
+  padding: 8px 12px 8px 12px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--acento-resaltador-suave);
@@ -14028,7 +13999,7 @@
 .home-areas__chip-6 {
   display: flex;
   flex-direction: column;
-  padding: 6px 11px 6px 11px;
+  padding: 8px 12px 8px 12px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--acento-resaltador-suave);
@@ -14048,7 +14019,7 @@
 .home-areas__chip-7 {
   display: flex;
   flex-direction: column;
-  padding: 6px 11px 6px 11px;
+  padding: 8px 12px 8px 12px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--acento-resaltador-suave);
@@ -14071,8 +14042,8 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  padding: 34px 26px 26px 26px;
+  gap: 8px;
+  padding: 32px 24px 24px 24px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -14138,7 +14109,7 @@
 
 .home-areas__ver-2 {
   display: flex;
-  gap: 6px;
+  gap: 8px;
   padding: 12px 0px 0px 0px;
   align-items: center;
   box-sizing: border-box;
@@ -14146,13 +14117,12 @@
 
 .home-areas__ver-materias {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--acento-oliva);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -14170,8 +14140,8 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  padding: 34px 26px 26px 26px;
+  gap: 8px;
+  padding: 32px 24px 24px 24px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -14237,7 +14207,7 @@
 
 .home-areas__ver-3 {
   display: flex;
-  gap: 6px;
+  gap: 8px;
   padding: 12px 0px 0px 0px;
   align-items: center;
   box-sizing: border-box;
@@ -14245,13 +14215,12 @@
 
 .home-areas__ver-materias-2 {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--acento-oliva);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -14269,8 +14238,8 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  padding: 34px 26px 26px 26px;
+  gap: 8px;
+  padding: 32px 24px 24px 24px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -14336,7 +14305,7 @@
 
 .home-areas__ver-4 {
   display: flex;
-  gap: 6px;
+  gap: 8px;
   padding: 12px 0px 0px 0px;
   align-items: center;
   box-sizing: border-box;
@@ -14344,13 +14313,12 @@
 
 .home-areas__ver-materias-3 {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--acento-oliva);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -14368,8 +14336,8 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  padding: 34px 26px 26px 26px;
+  gap: 8px;
+  padding: 32px 24px 24px 24px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -14397,7 +14365,7 @@
   font-style: italic;
   font-size: 16px;
   line-height: 1.3;
-  letter-spacing: -0.005em;
+  letter-spacing: 0;
   color: var(--base-tinta);
   margin: 0;
 }
@@ -14435,7 +14403,7 @@
 
 .home-areas__ver-5 {
   display: flex;
-  gap: 6px;
+  gap: 8px;
   padding: 12px 0px 0px 0px;
   align-items: center;
   box-sizing: border-box;
@@ -14443,13 +14411,12 @@
 
 .home-areas__ver-materias-4 {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--acento-oliva);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -14467,8 +14434,8 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  padding: 34px 26px 26px 26px;
+  gap: 8px;
+  padding: 32px 24px 24px 24px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -14534,7 +14501,7 @@
 
 .home-areas__ver-6 {
   display: flex;
-  gap: 6px;
+  gap: 8px;
   padding: 12px 0px 0px 0px;
   align-items: center;
   box-sizing: border-box;
@@ -14542,13 +14509,12 @@
 
 .home-areas__ver-materias-5 {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--acento-oliva);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -14564,20 +14530,19 @@
   align-self: stretch;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 16px;
   align-items: flex-start;
   box-sizing: border-box;
 }
 
 .home-areas__tambien-trabajamos {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -14594,7 +14559,7 @@
 .home-areas__chip-8 {
   display: flex;
   flex-direction: column;
-  padding: 8px 14px 8px 14px;
+  padding: 8px 16px 8px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   border: 1px solid var(--borde-fuerte);
@@ -14614,7 +14579,7 @@
 .home-areas__chip-9 {
   display: flex;
   flex-direction: column;
-  padding: 8px 14px 8px 14px;
+  padding: 8px 16px 8px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   border: 1px solid var(--borde-fuerte);
@@ -14634,7 +14599,7 @@
 .home-areas__chip-10 {
   display: flex;
   flex-direction: column;
-  padding: 8px 14px 8px 14px;
+  padding: 8px 16px 8px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   border: 1px solid var(--borde-fuerte);
@@ -14654,7 +14619,7 @@
 .home-areas__chip-11 {
   display: flex;
   flex-direction: column;
-  padding: 8px 14px 8px 14px;
+  padding: 8px 16px 8px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   border: 1px solid var(--borde-fuerte);
@@ -14674,7 +14639,7 @@
 .home-areas__chip-12 {
   display: flex;
   flex-direction: column;
-  padding: 8px 14px 8px 14px;
+  padding: 8px 16px 8px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   border: 1px solid var(--borde-fuerte);
@@ -14694,7 +14659,7 @@
 .home-areas__chip-13 {
   display: flex;
   flex-direction: column;
-  padding: 8px 14px 8px 14px;
+  padding: 8px 16px 8px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   border: 1px solid var(--borde-fuerte);
@@ -14714,7 +14679,7 @@
 .home-areas__chip-14 {
   display: flex;
   flex-direction: column;
-  padding: 8px 14px 8px 14px;
+  padding: 8px 16px 8px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   border: 1px solid var(--borde-fuerte);
@@ -14734,7 +14699,7 @@
 .home-areas__chip-15 {
   display: flex;
   flex-direction: column;
-  padding: 8px 14px 8px 14px;
+  padding: 8px 16px 8px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   border: 1px solid var(--borde-fuerte);
@@ -15393,13 +15358,12 @@
   .home-areas__las-materias-2 {
     display: block;
     white-space: nowrap;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
   }
 
@@ -15419,7 +15383,7 @@
     display: flex;
     align-self: stretch;
     flex-direction: column;
-    gap: 10px;
+    gap: 8px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -15440,7 +15404,7 @@
   .home-areas__fila-2 {
     display: flex;
     align-self: stretch;
-    gap: 14px;
+    gap: 16px;
     align-items: center;
     box-sizing: border-box;
   }
@@ -15467,7 +15431,7 @@
     font-style: italic;
     font-size: 18px;
     line-height: 1.3;
-    letter-spacing: -0.005em;
+    letter-spacing: 0;
     color: var(--base-tinta);
     margin: 0;
   }
@@ -15519,8 +15483,8 @@
     display: flex;
     align-self: stretch;
     flex-wrap: wrap;
-    row-gap: 6px;
-    column-gap: 6px;
+    row-gap: 8px;
+    column-gap: 8px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -15528,7 +15492,7 @@
   .home-areas__chip-16 {
     display: flex;
     flex-direction: column;
-    padding: 6px 10px 6px 10px;
+    padding: 8px 8px 8px 8px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--acento-resaltador-suave);
@@ -15549,7 +15513,7 @@
   .home-areas__chip-17 {
     display: flex;
     flex-direction: column;
-    padding: 6px 10px 6px 10px;
+    padding: 8px 8px 8px 8px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--acento-resaltador-suave);
@@ -15570,7 +15534,7 @@
   .home-areas__chip-18 {
     display: flex;
     flex-direction: column;
-    padding: 6px 10px 6px 10px;
+    padding: 8px 8px 8px 8px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--acento-resaltador-suave);
@@ -15591,7 +15555,7 @@
   .home-areas__chip-19 {
     display: flex;
     flex-direction: column;
-    padding: 6px 10px 6px 10px;
+    padding: 8px 8px 8px 8px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--acento-resaltador-suave);
@@ -15612,7 +15576,7 @@
   .home-areas__chip-20 {
     display: flex;
     flex-direction: column;
-    padding: 6px 10px 6px 10px;
+    padding: 8px 8px 8px 8px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--acento-resaltador-suave);
@@ -15633,7 +15597,7 @@
   .home-areas__chip-21 {
     display: flex;
     flex-direction: column;
-    padding: 6px 10px 6px 10px;
+    padding: 8px 8px 8px 8px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--acento-resaltador-suave);
@@ -15666,7 +15630,7 @@
   .home-areas__fila-3 {
     display: flex;
     align-self: stretch;
-    gap: 14px;
+    gap: 16px;
     align-items: center;
     box-sizing: border-box;
   }
@@ -15693,7 +15657,7 @@
     font-style: italic;
     font-size: 18px;
     line-height: 1.3;
-    letter-spacing: -0.005em;
+    letter-spacing: 0;
     color: var(--base-tinta);
     margin: 0;
   }
@@ -15754,7 +15718,7 @@
   .home-areas__fila-4 {
     display: flex;
     align-self: stretch;
-    gap: 14px;
+    gap: 16px;
     align-items: center;
     box-sizing: border-box;
   }
@@ -15781,7 +15745,7 @@
     font-style: italic;
     font-size: 18px;
     line-height: 1.3;
-    letter-spacing: -0.005em;
+    letter-spacing: 0;
     color: var(--base-tinta);
     margin: 0;
   }
@@ -15842,7 +15806,7 @@
   .home-areas__fila-5 {
     display: flex;
     align-self: stretch;
-    gap: 14px;
+    gap: 16px;
     align-items: center;
     box-sizing: border-box;
   }
@@ -15869,7 +15833,7 @@
     font-style: italic;
     font-size: 18px;
     line-height: 1.3;
-    letter-spacing: -0.005em;
+    letter-spacing: 0;
     color: var(--base-tinta);
     margin: 0;
   }
@@ -15930,7 +15894,7 @@
   .home-areas__fila-6 {
     display: flex;
     align-self: stretch;
-    gap: 14px;
+    gap: 16px;
     align-items: center;
     box-sizing: border-box;
   }
@@ -15957,7 +15921,7 @@
     font-style: italic;
     font-size: 13px;
     line-height: 1.3;
-    letter-spacing: -0.005em;
+    letter-spacing: 0;
     color: var(--base-tinta);
     margin: 0;
   }
@@ -16018,7 +15982,7 @@
   .home-areas__fila-7 {
     display: flex;
     align-self: stretch;
-    gap: 14px;
+    gap: 16px;
     align-items: center;
     box-sizing: border-box;
   }
@@ -16045,7 +16009,7 @@
     font-style: italic;
     font-size: 18px;
     line-height: 1.3;
-    letter-spacing: -0.005em;
+    letter-spacing: 0;
     color: var(--base-tinta);
     margin: 0;
   }
@@ -16100,7 +16064,7 @@
   display: flex;
   flex-direction: column;
   gap: 44px;
-  padding: 59px 128px 120px 128px;
+  padding: 60px 128px 120px 128px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -16109,20 +16073,19 @@
 .home-numeros__t {
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 16px;
   align-items: flex-start;
   box-sizing: border-box;
 }
 
 .home-numeros__en-numeros {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -16153,7 +16116,7 @@
   display: flex;
   flex-direction: column;
   gap: 16px;
-  padding: 42px 36px 42px 36px;
+  padding: 40px 36px 40px 36px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-tinta);
@@ -16177,7 +16140,7 @@
   font-weight: 600;
   font-size: 19px;
   line-height: 1.3;
-  letter-spacing: -0.005em;
+  letter-spacing: 0;
   color: var(--base-hoja);
   margin: 0;
   white-space: nowrap;
@@ -16201,7 +16164,7 @@
   display: flex;
   flex-direction: column;
   gap: 16px;
-  padding: 42px 36px 42px 36px;
+  padding: 40px 36px 40px 36px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -16225,7 +16188,7 @@
   font-weight: 600;
   font-size: 19px;
   line-height: 1.3;
-  letter-spacing: -0.005em;
+  letter-spacing: 0;
   color: var(--base-tinta);
   margin: 0;
   white-space: nowrap;
@@ -16250,7 +16213,7 @@
   display: flex;
   flex-direction: column;
   gap: 16px;
-  padding: 42px 36px 42px 36px;
+  padding: 40px 36px 40px 36px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--acento-resaltador);
@@ -16274,7 +16237,7 @@
   font-weight: 600;
   font-size: 19px;
   line-height: 1.3;
-  letter-spacing: -0.005em;
+  letter-spacing: 0;
   color: var(--base-tinta);
   margin: 0;
   white-space: nowrap;
@@ -16422,13 +16385,12 @@
   .home-numeros__en-numeros-2 {
     display: block;
     white-space: nowrap;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
   }
 
@@ -16448,7 +16410,7 @@
     display: flex;
     align-self: stretch;
     flex-direction: column;
-    gap: 10px;
+    gap: 8px;
     padding: 28px 24px 28px 24px;
     align-items: flex-start;
     box-sizing: border-box;
@@ -16475,7 +16437,7 @@
     font-weight: 600;
     font-size: 19px;
     line-height: 1.3;
-    letter-spacing: -0.005em;
+    letter-spacing: 0;
     color: var(--base-hoja);
     margin: 0;
     white-space: nowrap;
@@ -16497,7 +16459,7 @@
     display: flex;
     align-self: stretch;
     flex-direction: column;
-    gap: 10px;
+    gap: 8px;
     padding: 28px 24px 28px 24px;
     align-items: flex-start;
     box-sizing: border-box;
@@ -16524,7 +16486,7 @@
     font-weight: 600;
     font-size: 19px;
     line-height: 1.3;
-    letter-spacing: -0.005em;
+    letter-spacing: 0;
     color: var(--base-tinta);
     margin: 0;
     white-space: nowrap;
@@ -16547,7 +16509,7 @@
     display: flex;
     align-self: stretch;
     flex-direction: column;
-    gap: 10px;
+    gap: 8px;
     padding: 28px 24px 28px 24px;
     align-items: flex-start;
     box-sizing: border-box;
@@ -16574,7 +16536,7 @@
     font-weight: 600;
     font-size: 19px;
     line-height: 1.3;
-    letter-spacing: -0.005em;
+    letter-spacing: 0;
     color: var(--base-tinta);
     margin: 0;
     white-space: nowrap;
@@ -16602,7 +16564,7 @@
   display: flex;
   flex-direction: column;
   gap: 36px;
-  padding: 58px 128px 59px 128px;
+  padding: 56px 128px 60px 128px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -16626,13 +16588,12 @@
 
 .home-clases-con-lugar__esta-semana {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -16657,7 +16618,7 @@
 .home-clases-con-lugar__filtro {
   display: flex;
   flex-direction: column;
-  padding: 9px 16px 9px 16px;
+  padding: 8px 16px 8px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-tinta);
@@ -16678,7 +16639,7 @@
 .home-clases-con-lugar__filtro-2 {
   display: flex;
   flex-direction: column;
-  padding: 9px 16px 9px 16px;
+  padding: 8px 16px 8px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   border: 1px solid var(--borde-fuerte);
@@ -16698,7 +16659,7 @@
 .home-clases-con-lugar__filtro-3 {
   display: flex;
   flex-direction: column;
-  padding: 9px 16px 9px 16px;
+  padding: 8px 16px 8px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   border: 1px solid var(--borde-fuerte);
@@ -16718,7 +16679,7 @@
 .home-clases-con-lugar__filtro-4 {
   display: flex;
   flex-direction: column;
-  padding: 9px 16px 9px 16px;
+  padding: 8px 16px 8px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   border: 1px solid var(--borde-fuerte);
@@ -16738,7 +16699,7 @@
 .home-clases-con-lugar__filtro-5 {
   display: flex;
   flex-direction: column;
-  padding: 9px 16px 9px 16px;
+  padding: 8px 16px 8px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   border: 1px solid var(--borde-fuerte);
@@ -16768,7 +16729,7 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 16px;
   padding: 24px 24px 24px 24px;
   align-items: flex-start;
   box-sizing: border-box;
@@ -16788,20 +16749,19 @@
 
 .home-clases-con-lugar__secundaria-2 {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
 .home-clases-con-lugar__insignia {
   display: flex;
-  gap: 6px;
-  padding: 5px 11px 5px 11px;
+  gap: 8px;
+  padding: 4px 12px 4px 12px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--estado-disponible-fondo);
@@ -16832,7 +16792,7 @@
   align-self: stretch;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
   margin: 0;
@@ -17099,7 +17059,7 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 16px;
   padding: 24px 24px 24px 24px;
   align-items: flex-start;
   box-sizing: border-box;
@@ -17119,20 +17079,19 @@
 
 .home-clases-con-lugar__secundaria-3 {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
 .home-clases-con-lugar__insignia-2 {
   display: flex;
-  gap: 6px;
-  padding: 5px 11px 5px 11px;
+  gap: 8px;
+  padding: 4px 12px 4px 12px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--estado-pendiente-fondo);
@@ -17163,7 +17122,7 @@
   align-self: stretch;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
   margin: 0;
@@ -17429,7 +17388,7 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 16px;
   padding: 24px 24px 24px 24px;
   align-items: flex-start;
   box-sizing: border-box;
@@ -17449,20 +17408,19 @@
 
 .home-clases-con-lugar__secundaria-4 {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
 .home-clases-con-lugar__insignia-3 {
   display: flex;
-  gap: 6px;
-  padding: 5px 11px 5px 11px;
+  gap: 8px;
+  padding: 4px 12px 4px 12px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--estado-disponible-fondo);
@@ -17493,7 +17451,7 @@
   align-self: stretch;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
   margin: 0;
@@ -17714,7 +17672,7 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 16px;
   padding: 24px 24px 24px 24px;
   align-items: flex-start;
   box-sizing: border-box;
@@ -17734,20 +17692,19 @@
 
 .home-clases-con-lugar__secundaria-5 {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
 .home-clases-con-lugar__insignia-4 {
   display: flex;
-  gap: 6px;
-  padding: 5px 11px 5px 11px;
+  gap: 8px;
+  padding: 4px 12px 4px 12px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--estado-error-fondo);
@@ -17778,7 +17735,7 @@
   align-self: stretch;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
   margin: 0;
@@ -19157,13 +19114,12 @@
   .home-clases-con-lugar__esta-semana-2 {
     display: block;
     white-space: nowrap;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
   }
 
@@ -19189,7 +19145,7 @@
   .home-clases-con-lugar__filtro-6 {
     display: flex;
     flex-direction: column;
-    padding: 8px 14px 8px 14px;
+    padding: 8px 16px 8px 16px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--base-tinta);
@@ -19211,7 +19167,7 @@
   .home-clases-con-lugar__filtro-7 {
     display: flex;
     flex-direction: column;
-    padding: 8px 14px 8px 14px;
+    padding: 8px 16px 8px 16px;
     align-items: flex-start;
     box-sizing: border-box;
     border: 1px solid var(--borde-fuerte);
@@ -19232,7 +19188,7 @@
   .home-clases-con-lugar__filtro-8 {
     display: flex;
     flex-direction: column;
-    padding: 8px 14px 8px 14px;
+    padding: 8px 16px 8px 16px;
     align-items: flex-start;
     box-sizing: border-box;
     border: 1px solid var(--borde-fuerte);
@@ -19253,7 +19209,7 @@
   .home-clases-con-lugar__filtro-9 {
     display: flex;
     flex-direction: column;
-    padding: 8px 14px 8px 14px;
+    padding: 8px 16px 8px 16px;
     align-items: flex-start;
     box-sizing: border-box;
     border: 1px solid var(--borde-fuerte);
@@ -19274,7 +19230,7 @@
   .home-clases-con-lugar__filtro-10 {
     display: flex;
     flex-direction: column;
-    padding: 8px 14px 8px 14px;
+    padding: 8px 16px 8px 16px;
     align-items: flex-start;
     box-sizing: border-box;
     border: 1px solid var(--borde-fuerte);
@@ -19294,7 +19250,7 @@
 
   .home-clases-con-lugar__carrusel {
     display: flex;
-    gap: 14px;
+    gap: 16px;
     padding: 4px 0px 16px 0px;
     align-items: flex-start;
     box-sizing: border-box;
@@ -19306,7 +19262,7 @@
     flex-shrink: 1;
     min-width: 0;
     flex-direction: column;
-    gap: 18px;
+    gap: 16px;
     padding: 24px 24px 24px 24px;
     align-items: flex-start;
     box-sizing: border-box;
@@ -19327,20 +19283,19 @@
   .home-clases-con-lugar__secundaria-7 {
     display: block;
     white-space: nowrap;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
   }
 
   .home-clases-con-lugar__insignia-5 {
     display: flex;
-    gap: 6px;
-    padding: 5px 11px 5px 11px;
+    gap: 8px;
+    padding: 4px 12px 4px 12px;
     align-items: center;
     box-sizing: border-box;
     background-color: var(--estado-disponible-fondo);
@@ -19373,7 +19328,7 @@
     display: flex;
     align-self: stretch;
     flex-direction: column;
-    gap: 6px;
+    gap: 8px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -19658,7 +19613,7 @@
     flex-shrink: 1;
     min-width: 0;
     flex-direction: column;
-    gap: 18px;
+    gap: 16px;
     padding: 24px 24px 24px 24px;
     align-items: flex-start;
     box-sizing: border-box;
@@ -19679,20 +19634,19 @@
   .home-clases-con-lugar__secundaria-8 {
     display: block;
     white-space: nowrap;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
   }
 
   .home-clases-con-lugar__insignia-6 {
     display: flex;
-    gap: 6px;
-    padding: 5px 11px 5px 11px;
+    gap: 8px;
+    padding: 4px 12px 4px 12px;
     align-items: center;
     box-sizing: border-box;
     background-color: var(--estado-pendiente-fondo);
@@ -19725,7 +19679,7 @@
     display: flex;
     align-self: stretch;
     flex-direction: column;
-    gap: 6px;
+    gap: 8px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -20010,7 +19964,7 @@
     flex-shrink: 1;
     min-width: 0;
     flex-direction: column;
-    gap: 18px;
+    gap: 16px;
     padding: 24px 24px 24px 24px;
     align-items: flex-start;
     box-sizing: border-box;
@@ -20031,20 +19985,19 @@
   .home-clases-con-lugar__secundaria-9 {
     display: block;
     white-space: nowrap;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
   }
 
   .home-clases-con-lugar__insignia-7 {
     display: flex;
-    gap: 6px;
-    padding: 5px 11px 5px 11px;
+    gap: 8px;
+    padding: 4px 12px 4px 12px;
     align-items: center;
     box-sizing: border-box;
     background-color: var(--estado-disponible-fondo);
@@ -20077,7 +20030,7 @@
     display: flex;
     align-self: stretch;
     flex-direction: column;
-    gap: 6px;
+    gap: 8px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -20368,7 +20321,7 @@
   display: flex;
   flex-direction: column;
   gap: 88px;
-  padding: 75px 128px 52px 128px;
+  padding: 76px 128px 52px 128px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -20388,20 +20341,19 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 22px;
+  gap: 24px;
   align-items: flex-start;
   box-sizing: border-box;
 }
 
 .home-aprobados__los-que-aprobaron {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -20439,7 +20391,7 @@
   flex-shrink: 1;
   min-width: 0;
   display: flex;
-  padding: 0px 10px 0px 10px;
+  padding: 0px 8px 0px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-image: linear-gradient(91deg, rgb(204 255 0 / 0) 0%, rgb(204 255 0 / 0.62) 3%, rgb(204 255 0 / 0.5) 6%, rgb(204 255 0 / 0.5) 93%, rgb(204 255 0 / 0.62) 96%, rgb(204 255 0 / 0) 99%);
@@ -20492,8 +20444,8 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 18px;
-  padding: 34px 38px 26px 38px;
+  gap: 16px;
+  padding: 32px 40px 24px 40px;
   align-items: flex-start;
   position: relative;
   box-sizing: border-box;
@@ -20549,7 +20501,7 @@
 .home-aprobados__juli-l {
   align-self: stretch;
   display: flex;
-  gap: 14px;
+  gap: 16px;
   align-items: center;
   box-sizing: border-box;
   transform: rotate(0.6deg);
@@ -20596,7 +20548,7 @@
 .home-aprobados__martina-g {
   align-self: stretch;
   display: flex;
-  gap: 14px;
+  gap: 16px;
   align-items: center;
   box-sizing: border-box;
   transform: rotate(-0.4deg);
@@ -20643,7 +20595,7 @@
 .home-aprobados__tomas-r {
   align-self: stretch;
   display: flex;
-  gap: 14px;
+  gap: 16px;
   align-items: center;
   box-sizing: border-box;
   transform: rotate(0.3deg);
@@ -20690,7 +20642,7 @@
 .home-aprobados__bauti-p {
   align-self: stretch;
   display: flex;
-  gap: 14px;
+  gap: 16px;
   align-items: center;
   box-sizing: border-box;
   transform: rotate(-0.5deg);
@@ -20737,7 +20689,7 @@
 .home-aprobados__sofi-d {
   align-self: stretch;
   display: flex;
-  gap: 14px;
+  gap: 16px;
   align-items: center;
   box-sizing: border-box;
   transform: rotate(0.4deg);
@@ -20784,7 +20736,7 @@
 .home-aprobados__agus-m {
   align-self: stretch;
   display: flex;
-  gap: 14px;
+  gap: 16px;
   align-items: center;
   box-sizing: border-box;
   transform: rotate(-0.3deg);
@@ -20831,7 +20783,7 @@
 .home-aprobados__repisa {
   align-self: stretch;
   display: flex;
-  gap: 10px;
+  gap: 8px;
   padding: 8px 0px 0px 0px;
   align-items: center;
   box-sizing: border-box;
@@ -20917,13 +20869,12 @@
 
 .home-aprobados__las-fotos-que-nos-mandan {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -20941,7 +20892,7 @@
   align-self: stretch;
   display: flex;
   gap: 40px;
-  padding: 18px 0px 0px 0px;
+  padding: 16px 0px 0px 0px;
   justify-content: space-between;
   align-items: flex-start;
   box-sizing: border-box;
@@ -20950,8 +20901,8 @@
 .home-aprobados__polaroid-martina {
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  padding: 12px 12px 14px 12px;
+  gap: 8px;
+  padding: 12px 12px 16px 12px;
   align-items: flex-start;
   position: relative;
   box-sizing: border-box;
@@ -21060,8 +21011,8 @@
 .home-aprobados__polaroid-tomas {
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  padding: 12px 12px 14px 12px;
+  gap: 8px;
+  padding: 12px 12px 16px 12px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -21156,8 +21107,8 @@
 .home-aprobados__polaroid-juli {
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  padding: 12px 12px 14px 12px;
+  gap: 8px;
+  padding: 12px 12px 16px 12px;
   align-items: flex-start;
   position: relative;
   box-sizing: border-box;
@@ -21266,8 +21217,8 @@
 .home-aprobados__polaroid-agus {
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  padding: 12px 12px 14px 12px;
+  gap: 8px;
+  padding: 12px 12px 16px 12px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -22121,13 +22072,12 @@
     display: block;
     width: 350px;
     max-width: 100%;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
     white-space: nowrap;
   }
@@ -22168,7 +22118,7 @@
     width: 308px;
     flex-shrink: 1;
     min-width: 0;
-    padding: 0px 10px 0px 10px;
+    padding: 0px 8px 0px 8px;
     align-items: flex-start;
     box-sizing: border-box;
     background-image: linear-gradient(91deg, rgb(204 255 0 / 0) 0%, rgb(204 255 0 / 0.62) 3%, rgb(204 255 0 / 0.5) 6%, rgb(204 255 0 / 0.5) 93%, rgb(204 255 0 / 0.62) 96%, rgb(204 255 0 / 0) 99%);
@@ -22193,7 +22143,7 @@
   .home-aprobados__marco {
     display: flex;
     flex-direction: column;
-    padding: 10px 0px 12px 14px;
+    padding: 8px 0px 12px 16px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -22203,8 +22153,8 @@
     width: 322px;
     max-width: 100%;
     flex-direction: column;
-    gap: 14px;
-    padding: 24px 20px 22px 20px;
+    gap: 16px;
+    padding: 24px 20px 24px 20px;
     align-items: flex-start;
     position: relative;
     box-sizing: border-box;
@@ -22261,7 +22211,7 @@
   .home-aprobados__juli-l-3 {
     display: flex;
     align-self: stretch;
-    gap: 14px;
+    gap: 16px;
     align-items: center;
     box-sizing: border-box;
     transform: rotate(0.6deg);
@@ -22316,7 +22266,7 @@
   .home-aprobados__martina-g-3 {
     display: flex;
     align-self: stretch;
-    gap: 14px;
+    gap: 16px;
     align-items: center;
     box-sizing: border-box;
     transform: rotate(-0.4deg);
@@ -22371,7 +22321,7 @@
   .home-aprobados__tomas-r-3 {
     display: flex;
     align-self: stretch;
-    gap: 14px;
+    gap: 16px;
     align-items: center;
     box-sizing: border-box;
     transform: rotate(0.3deg);
@@ -22426,7 +22376,7 @@
   .home-aprobados__bauti-p-3 {
     display: flex;
     align-self: stretch;
-    gap: 14px;
+    gap: 16px;
     align-items: center;
     box-sizing: border-box;
     transform: rotate(-0.5deg);
@@ -22481,7 +22431,7 @@
   .home-aprobados__sofi-d-3 {
     display: flex;
     align-self: stretch;
-    gap: 14px;
+    gap: 16px;
     align-items: center;
     box-sizing: border-box;
     transform: rotate(0.4deg);
@@ -22536,7 +22486,7 @@
   .home-aprobados__agus-m-3 {
     display: flex;
     align-self: stretch;
-    gap: 14px;
+    gap: 16px;
     align-items: center;
     box-sizing: border-box;
     transform: rotate(-0.3deg);
@@ -22591,7 +22541,7 @@
   .home-aprobados__repisa-2 {
     display: flex;
     align-self: stretch;
-    gap: 10px;
+    gap: 8px;
     padding: 8px 0px 0px 0px;
     align-items: center;
     box-sizing: border-box;
@@ -22687,21 +22637,20 @@
     display: block;
     width: 350px;
     max-width: 100%;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
     white-space: nowrap;
   }
 
   .home-aprobados__carrusel {
     display: flex;
-    gap: 22px;
-    padding: 14px 20px 18px 4px;
+    gap: 24px;
+    padding: 16px 20px 16px 4px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -22709,8 +22658,8 @@
   .home-aprobados__polaroid-martina-2 {
     display: flex;
     flex-direction: column;
-    gap: 7.8px;
-    padding: 9.36px 9.36px 10.92px 9.36px;
+    gap: 8px;
+    padding: 8px 8px 12px 8px;
     align-items: flex-start;
     position: relative;
     box-sizing: border-box;
@@ -22765,7 +22714,7 @@
     align-self: stretch;
     flex-direction: column;
     gap: 1.56px;
-    padding: 3.12px 3.12px 0px 3.12px;
+    padding: 4px 4px 0px 4px;
     align-items: flex-start;
     box-sizing: border-box;
     position: relative;
@@ -22826,8 +22775,8 @@
   .home-aprobados__polaroid-tomas-2 {
     display: flex;
     flex-direction: column;
-    gap: 7.8px;
-    padding: 9.36px 9.36px 10.92px 9.36px;
+    gap: 8px;
+    padding: 8px 8px 12px 8px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--base-hoja);
@@ -22868,7 +22817,7 @@
     align-self: stretch;
     flex-direction: column;
     gap: 1.56px;
-    padding: 3.12px 3.12px 0px 3.12px;
+    padding: 4px 4px 0px 4px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -22928,8 +22877,8 @@
   .home-aprobados__polaroid-juli-2 {
     display: flex;
     flex-direction: column;
-    gap: 7.8px;
-    padding: 9.36px 9.36px 10.92px 9.36px;
+    gap: 8px;
+    padding: 8px 8px 12px 8px;
     align-items: flex-start;
     position: relative;
     box-sizing: border-box;
@@ -22984,7 +22933,7 @@
     align-self: stretch;
     flex-direction: column;
     gap: 1.56px;
-    padding: 3.12px 3.12px 0px 3.12px;
+    padding: 4px 4px 0px 4px;
     align-items: flex-start;
     box-sizing: border-box;
     position: relative;
@@ -23045,8 +22994,8 @@
   .home-aprobados__polaroid-agus-2 {
     display: flex;
     flex-direction: column;
-    gap: 7.8px;
-    padding: 9.36px 9.36px 10.92px 9.36px;
+    gap: 8px;
+    padding: 8px 8px 12px 8px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--base-hoja);
@@ -23087,7 +23036,7 @@
     align-self: stretch;
     flex-direction: column;
     gap: 1.56px;
-    padding: 3.12px 3.12px 0px 3.12px;
+    padding: 4px 4px 0px 4px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -23146,7 +23095,7 @@
 
   .home-aprobados__puntos {
     display: flex;
-    gap: 6px;
+    gap: 8px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -23249,13 +23198,12 @@
 
 .home-cartelera__avisos {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -23269,7 +23217,7 @@
 
 .home-cartelera__l {
   display: flex;
-  gap: 14px;
+  gap: 16px;
   align-items: flex-start;
   box-sizing: border-box;
   position: relative;
@@ -23341,8 +23289,8 @@
   align-self: stretch;
   display: flex;
   flex-wrap: wrap;
-  row-gap: 34px;
-  column-gap: 14px;
+  row-gap: 32px;
+  column-gap: 16px;
   justify-content: center;
   align-items: flex-start;
   box-sizing: border-box;
@@ -23355,8 +23303,8 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 15.48px;
-  padding: 25.8px 20.64px 18.92px 20.64px;
+  gap: 16px;
+  padding: 24px 20px 20px 20px;
   align-items: flex-start;
   position: relative;
   box-sizing: border-box;
@@ -23424,8 +23372,8 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 15.48px;
-  padding: 25.8px 20.64px 18.92px 20.64px;
+  gap: 16px;
+  padding: 24px 20px 20px 20px;
   align-items: flex-start;
   position: relative;
   box-sizing: border-box;
@@ -23493,8 +23441,8 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 15.48px;
-  padding: 25.8px 20.64px 18.92px 20.64px;
+  gap: 16px;
+  padding: 24px 20px 20px 20px;
   align-items: flex-start;
   position: relative;
   box-sizing: border-box;
@@ -23562,8 +23510,8 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 15.48px;
-  padding: 25.8px 20.64px 18.92px 20.64px;
+  gap: 16px;
+  padding: 24px 20px 20px 20px;
   align-items: flex-start;
   position: relative;
   box-sizing: border-box;
@@ -23631,8 +23579,8 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 15.48px;
-  padding: 25.8px 20.64px 18.92px 20.64px;
+  gap: 16px;
+  padding: 24px 20px 20px 20px;
   align-items: flex-start;
   position: relative;
   box-sizing: border-box;
@@ -23700,7 +23648,7 @@
 
 @media (max-width: 1023px) {
   .home-cartelera {
-    gap: 22px;
+    gap: 24px;
     padding: 64px 20px 72px 20px;
     border-radius: unset;
     order: 10;
@@ -23745,13 +23693,12 @@
   .home-cartelera__avisos-2 {
     display: block;
     white-space: nowrap;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
     position: relative;
   }
@@ -23814,8 +23761,8 @@
     width: 258px;
     flex-shrink: unset;
     min-width: unset;
-    gap: 18.58px;
-    padding: 30.96px 24.77px 22.7px 24.77px;
+    gap: 20px;
+    padding: 32px 24px 24px 24px;
     box-shadow: 0px 10.32px 18.58px -4.13px rgb(23 20 15 / 0.16), 0px 1.03px 2.06px 0px rgb(23 20 15 / 0.08);
     transform: rotate(3deg);
     margin: 6.63px 4.38px;
@@ -23846,8 +23793,8 @@
     width: 258px;
     flex-shrink: unset;
     min-width: unset;
-    gap: 18.58px;
-    padding: 30.96px 24.77px 22.7px 24.77px;
+    gap: 20px;
+    padding: 32px 24px 24px 24px;
     box-shadow: 0px 10.32px 18.58px -4.13px rgb(23 20 15 / 0.16), 0px 1.03px 2.06px 0px rgb(23 20 15 / 0.08);
     transform: rotate(-2.5deg);
     margin: 5.54px 3.68px;
@@ -23878,8 +23825,8 @@
     width: 258px;
     flex-shrink: unset;
     min-width: unset;
-    gap: 18.58px;
-    padding: 30.96px 24.77px 22.7px 24.77px;
+    gap: 20px;
+    padding: 32px 24px 24px 24px;
     box-shadow: 0px 10.32px 18.58px -4.13px rgb(23 20 15 / 0.16), 0px 1.03px 2.06px 0px rgb(23 20 15 / 0.08);
     transform: rotate(1.5deg);
     margin: 3.35px 2.24px;
@@ -23910,8 +23857,8 @@
     width: 258px;
     flex-shrink: unset;
     min-width: unset;
-    gap: 18.58px;
-    padding: 30.96px 24.77px 22.7px 24.77px;
+    gap: 20px;
+    padding: 32px 24px 24px 24px;
     box-shadow: 0px 10.32px 18.58px -4.13px rgb(23 20 15 / 0.16), 0px 1.03px 2.06px 0px rgb(23 20 15 / 0.08);
     margin: 6.63px 4.38px;
     max-width: 100%;
@@ -23975,7 +23922,7 @@
   display: flex;
   flex-direction: column;
   gap: 44px;
-  padding: 58px 128px 64px 128px;
+  padding: 56px 128px 64px 128px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -23992,20 +23939,19 @@
 .home-equipo__t {
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 16px;
   align-items: flex-start;
   box-sizing: border-box;
 }
 
 .home-equipo__equipo {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -24043,7 +23989,7 @@
 .home-equipo__grilla {
   align-self: stretch;
   display: flex;
-  gap: 22px;
+  gap: 24px;
   align-items: flex-start;
   box-sizing: border-box;
   overflow: hidden;
@@ -24055,7 +24001,7 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
 }
@@ -24115,7 +24061,7 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
 }
@@ -24175,7 +24121,7 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
 }
@@ -24234,7 +24180,7 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
 }
@@ -24293,7 +24239,7 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
 }
@@ -24352,7 +24298,7 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
 }
@@ -24410,7 +24356,7 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
 }
@@ -24560,13 +24506,12 @@
   .home-equipo__equipo-2 {
     display: block;
     white-space: nowrap;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
   }
 
@@ -24583,7 +24528,7 @@
   }
 
   .home-equipo__grilla {
-    gap: 14px;
+    gap: 16px;
   }
 
   .home-equipo__sandra-gago {
@@ -24673,7 +24618,7 @@
   width: 100%;
   display: flex;
   gap: 96px;
-  padding: 63px 128px 120px 128px;
+  padding: 64px 128px 120px 128px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -24710,7 +24655,7 @@
   display: flex;
   flex-direction: column;
   gap: 20px;
-  padding: 19px 0px 0px 0px;
+  padding: 20px 0px 0px 0px;
   align-items: flex-start;
   box-sizing: border-box;
   position: relative;
@@ -24719,13 +24664,12 @@
 .home-preguntas__preguntas {
   width: 95px;
   max-width: 100%;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 32px;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
   white-space: nowrap;
 }
@@ -25129,8 +25073,8 @@
 
 @media (max-width: 1023px) {
   .home-preguntas {
-    gap: 18px;
-    padding: 75px 20px 64px 32px;
+    gap: 16px;
+    padding: 76px 20px 64px 32px;
     border-radius: unset;
     flex-direction: column;
     order: 12;
@@ -25168,13 +25112,12 @@
     display: block;
     width: 95px;
     max-width: 100%;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 32px;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
     white-space: nowrap;
     position: relative;
@@ -25200,8 +25143,8 @@
   }
 
   .home-preguntas__pregunta {
-    gap: 10px;
-    padding: 18px 0px 18px 0px;
+    gap: 8px;
+    padding: 16px 0px 16px 0px;
   }
 
   .home-preguntas__fila {
@@ -25236,8 +25179,8 @@
   }
 
   .home-preguntas__pregunta-2 {
-    gap: 10px;
-    padding: 18px 0px 18px 0px;
+    gap: 8px;
+    padding: 16px 0px 16px 0px;
   }
 
   .home-preguntas__fila-2 {
@@ -25264,8 +25207,8 @@
   }
 
   .home-preguntas__pregunta-3 {
-    gap: 10px;
-    padding: 18px 0px 18px 0px;
+    gap: 8px;
+    padding: 16px 0px 16px 0px;
   }
 
   .home-preguntas__fila-3 {
@@ -25292,8 +25235,8 @@
   }
 
   .home-preguntas__pregunta-4 {
-    gap: 10px;
-    padding: 18px 0px 18px 0px;
+    gap: 8px;
+    padding: 16px 0px 16px 0px;
   }
 
   .home-preguntas__fila-4 {
@@ -25320,8 +25263,8 @@
   }
 
   .home-preguntas__pregunta-5 {
-    gap: 10px;
-    padding: 18px 0px 18px 0px;
+    gap: 8px;
+    padding: 16px 0px 16px 0px;
   }
 
   .home-preguntas__fila-5 {
@@ -25348,8 +25291,8 @@
   }
 
   .home-preguntas__pregunta-6 {
-    gap: 10px;
-    padding: 18px 0px 18px 0px;
+    gap: 8px;
+    padding: 16px 0px 16px 0px;
   }
 
   .home-preguntas__fila-6 {
@@ -25390,7 +25333,7 @@
   display: flex;
   flex-direction: column;
   gap: 44px;
-  padding: 56px 128px 67px 128px;
+  padding: 56px 128px 68px 128px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -25406,19 +25349,18 @@
 
 .home-cierre__proximo-paso {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
 .home-cierre__l {
   display: flex;
-  gap: 14px;
+  gap: 16px;
   align-items: center;
   box-sizing: border-box;
 }
@@ -25436,7 +25378,7 @@
 
 .home-cierre__resaltador {
   display: flex;
-  padding: 0px 10px 0px 10px;
+  padding: 0px 8px 0px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-image: linear-gradient(92deg, rgb(204 255 0 / 0) 0%, rgb(204 255 0 / 0.62) 3%, rgb(204 255 0 / 0.5) 6%, rgb(204 255 0 / 0.5) 93%, rgb(204 255 0 / 0.62) 96%, rgb(204 255 0 / 0) 99%);
@@ -25471,8 +25413,8 @@
   height: 346px;
   display: flex;
   flex-direction: column;
-  gap: 14px;
-  padding: 40px 34px 40px 34px;
+  gap: 16px;
+  padding: 40px 32px 40px 32px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -25481,13 +25423,12 @@
 
 .home-cierre__para-empezar-ya {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -25514,8 +25455,8 @@
 
 .home-cierre__pildora {
   display: flex;
-  gap: 9px;
-  padding: 11px 16px 11px 16px;
+  gap: 8px;
+  padding: 12px 16px 12px 16px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--acento-resaltador);
@@ -25563,8 +25504,8 @@
   height: 346px;
   display: flex;
   flex-direction: column;
-  gap: 14px;
-  padding: 40px 34px 40px 34px;
+  gap: 16px;
+  padding: 40px 32px 40px 32px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--apoyo-menta);
@@ -25573,13 +25514,12 @@
 
 .home-cierre__para-casos-especiales {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -25625,8 +25565,8 @@
   height: 346px;
   display: flex;
   flex-direction: column;
-  gap: 14px;
-  padding: 40px 34px 40px 34px;
+  gap: 16px;
+  padding: 40px 32px 40px 32px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--acento-resaltador);
@@ -25635,13 +25575,12 @@
 
 .home-cierre__para-conocernos {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--acento-oliva);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -25896,13 +25835,12 @@
   .home-cierre__proximo-paso-2 {
     display: block;
     white-space: nowrap;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
   }
 
@@ -25929,7 +25867,7 @@
 
   .home-cierre__resaltador-2 {
     display: flex;
-    padding: 0px 6px 0px 6px;
+    padding: 0px 8px 0px 8px;
     align-items: flex-start;
     box-sizing: border-box;
     background-image: linear-gradient(92deg, rgb(204 255 0 / 0) 0%, rgb(204 255 0 / 0.62) 3%, rgb(204 255 0 / 0.5) 6%, rgb(204 255 0 / 0.5) 93%, rgb(204 255 0 / 0.62) 96%, rgb(204 255 0 / 0) 99%);
@@ -25955,8 +25893,8 @@
     display: flex;
     align-self: stretch;
     flex-direction: column;
-    gap: 14px;
-    padding: 28px 22px 28px 22px;
+    gap: 16px;
+    padding: 28px 24px 28px 24px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--base-papel);
@@ -25966,13 +25904,12 @@
   .home-cierre__para-empezar-ya-2 {
     display: block;
     white-space: nowrap;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
   }
 
@@ -26001,8 +25938,8 @@
 
   .home-cierre__pildora-2 {
     display: flex;
-    gap: 9px;
-    padding: 11px 16px 11px 16px;
+    gap: 8px;
+    padding: 12px 16px 12px 16px;
     align-items: center;
     box-sizing: border-box;
     background-color: var(--acento-resaltador);
@@ -26040,8 +25977,8 @@
     display: flex;
     align-self: stretch;
     flex-direction: column;
-    gap: 14px;
-    padding: 28px 22px 28px 22px;
+    gap: 16px;
+    padding: 28px 24px 28px 24px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--apoyo-menta);
@@ -26051,13 +25988,12 @@
   .home-cierre__para-casos-especiales-2 {
     display: block;
     white-space: nowrap;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
   }
 
@@ -26093,8 +26029,8 @@
     display: flex;
     align-self: stretch;
     flex-direction: column;
-    gap: 14px;
-    padding: 28px 22px 28px 22px;
+    gap: 16px;
+    padding: 28px 24px 28px 24px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--acento-resaltador);
@@ -26104,13 +26040,12 @@
   .home-cierre__para-conocernos-2 {
     display: block;
     white-space: nowrap;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--acento-oliva);
-    text-transform: uppercase;
     margin: 0;
   }
 

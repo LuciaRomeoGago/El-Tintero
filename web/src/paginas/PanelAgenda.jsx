@@ -51,7 +51,7 @@ export default function PanelAgenda() {
               <p className="a2-pantalla__n1-sena-para-devolver">1 seña para devolver</p>
             </div>
             <div className="a2-pantalla__aviso-1-pago-esperando-vence-en-12-min">
-              <p className="a2-pantalla__n1-pago-esperando-vence-en-12-min">1 pago esperando · vence en 12 min</p>
+              <p className="a2-pantalla__n1-pago-esperando-vence-en-12-min">1 pago esperando, vence en 12 min</p>
             </div>
           </div>
           <div className="a2-pantalla__agenda-semana">
@@ -101,7 +101,7 @@ export default function PanelAgenda() {
                 <p className="a2-pantalla__n16-00-17-00">16:00–17:00</p>
                 <p className="a2-pantalla__laura-m-2">Laura M.</p>
               </div>
-              <p className="a2-pantalla__tareas-y-carpetas-4-grado">Tareas y carpetas · 4.º grado</p>
+              <p className="a2-pantalla__tareas-y-carpetas-4-grado">Tareas y carpetas, 4.º grado</p>
               <div className="a2-pantalla__alumnos">
                 <div className="a2-pantalla__alumno-sol-i">
                   <div className="a2-pantalla__punto" />
@@ -133,7 +133,7 @@ export default function PanelAgenda() {
                 <p className="a2-pantalla__n17-30-18-30">17:30–18:30</p>
                 <p className="a2-pantalla__carolina-t-2">Carolina T.</p>
               </div>
-              <p className="a2-pantalla__matematica-3-ano">Matemática · 3.º año</p>
+              <p className="a2-pantalla__matematica-3-ano">Matemática, 3.º año</p>
               <div className="a2-pantalla__alumnos-2">
                 <div className="a2-pantalla__alumno-nico-f">
                   <div className="a2-pantalla__punto-7" />
@@ -166,7 +166,7 @@ export default function PanelAgenda() {
                 <p className="a2-pantalla__n16-00-17-00-2">16:00–17:00</p>
                 <p className="a2-pantalla__laura-m-3">Laura M.</p>
               </div>
-              <p className="a2-pantalla__tareas-y-carpetas-4-grado-2">Tareas y carpetas · 4.º grado</p>
+              <p className="a2-pantalla__tareas-y-carpetas-4-grado-2">Tareas y carpetas, 4.º grado</p>
               <div className="a2-pantalla__alumnos-3">
                 <div className="a2-pantalla__alumno-sol-i-2">
                   <div className="a2-pantalla__punto-13" />
@@ -199,7 +199,7 @@ export default function PanelAgenda() {
                 <p className="a2-pantalla__n17-00-18-00">17:00–18:00</p>
                 <p className="a2-pantalla__carolina-t-3">Carolina T.</p>
               </div>
-              <p className="a2-pantalla__matematica-2-ano">Matemática · 2.º año</p>
+              <p className="a2-pantalla__matematica-2-ano">Matemática, 2.º año</p>
               <div className="a2-pantalla__alumnos-4">
                 <div className="a2-pantalla__alumno-juli-r">
                   <div className="a2-pantalla__punto-19" />
@@ -230,7 +230,7 @@ export default function PanelAgenda() {
                 <p className="a2-pantalla__n18-30-19-30">18:30–19:30</p>
                 <p className="a2-pantalla__carolina-t-4">Carolina T.</p>
               </div>
-              <p className="a2-pantalla__fisica-5-ano">Física · 5.º año</p>
+              <p className="a2-pantalla__fisica-5-ano">Física, 5.º año</p>
               <div className="a2-pantalla__alumnos-5">
                 <div className="a2-pantalla__alumno-lucia-g">
                   <div className="a2-pantalla__punto-25" />
@@ -244,7 +244,7 @@ export default function PanelAgenda() {
                 <p className="a2-pantalla__n19-30-20-30">19:30–20:30</p>
                 <p className="a2-pantalla__pollo-s-2">“Pollo” S.</p>
               </div>
-              <p className="a2-pantalla__biologia-ingreso">Biología · Ingreso</p>
+              <p className="a2-pantalla__biologia-ingreso">Biología, Ingreso</p>
               <div className="a2-pantalla__alumnos-6">
                 <div className="a2-pantalla__alumno-fran-m">
                   <div className="a2-pantalla__punto-26" />
@@ -274,7 +274,7 @@ export default function PanelAgenda() {
                 <p className="a2-pantalla__n16-00-17-00-3">16:00–17:00</p>
                 <p className="a2-pantalla__laura-m-4">Laura M.</p>
               </div>
-              <p className="a2-pantalla__practicas-del-lenguaje-5-grado">Prácticas del lenguaje · 5.º grado</p>
+              <p className="a2-pantalla__practicas-del-lenguaje-5-grado">Prácticas del lenguaje, 5.º grado</p>
               <div className="a2-pantalla__alumnos-7">
                 <div className="a2-pantalla__alumno-pilar-n">
                   <div className="a2-pantalla__punto-32" />
@@ -298,7 +298,7 @@ export default function PanelAgenda() {
                 <p className="a2-pantalla__n18-00-19-00">18:00–19:00</p>
                 <p className="a2-pantalla__pollo-s-3">“Pollo” S.</p>
               </div>
-              <p className="a2-pantalla__quimica-3-ano">Química · 3.º año</p>
+              <p className="a2-pantalla__quimica-3-ano">Química, 3.º año</p>
               <div className="a2-pantalla__alumnos-8">
                 <div className="a2-pantalla__alumno-benja-o">
                   <div className="a2-pantalla__punto-36" />
@@ -330,7 +330,7 @@ export default function PanelAgenda() {
                 <p className="a2-pantalla__n17-00-18-00-2">17:00–18:00</p>
                 <p className="a2-pantalla__carolina-t-5">Carolina T.</p>
               </div>
-              <p className="a2-pantalla__matematica-1-ano">Matemática · 1.º año</p>
+              <p className="a2-pantalla__matematica-1-ano">Matemática, 1.º año</p>
               <div className="a2-pantalla__alumnos-9">
                 <div className="a2-pantalla__alumno-lu-p">
                   <div className="a2-pantalla__punto-42" />
@@ -364,7 +364,7 @@ export default function PanelAgenda() {
                 <p className="a2-pantalla__n18-30-20-00">18:30–20:00</p>
                 <p className="a2-pantalla__pollo-s-4">“Pollo” S.</p>
               </div>
-              <p className="a2-pantalla__biologia-ingreso-a-veterinaria">Biología · Ingreso a Veterinaria</p>
+              <p className="a2-pantalla__biologia-ingreso-a-veterinaria">Biología, Ingreso a Veterinaria</p>
               <div className="a2-pantalla__alumnos-10">
                 <div className="a2-pantalla__alumno-bruno-s">
                   <div className="a2-pantalla__punto-48" />
@@ -378,7 +378,7 @@ export default function PanelAgenda() {
                 <p className="a2-pantalla__n17-30-18-30-2">17:30–18:30</p>
                 <p className="a2-pantalla__pollo-s-5">“Pollo” S.</p>
               </div>
-              <p className="a2-pantalla__quimica-4-ano">Química · 4.º año</p>
+              <p className="a2-pantalla__quimica-4-ano">Química, 4.º año</p>
               <div className="a2-pantalla__alumnos-11">
                 <div className="a2-pantalla__alumno-juan-p">
                   <div className="a2-pantalla__punto-49" />
@@ -412,7 +412,7 @@ export default function PanelAgenda() {
                 <p className="a2-pantalla__n19-00-20-00">19:00–20:00</p>
                 <p className="a2-pantalla__borrador">Borrador</p>
               </div>
-              <p className="a2-pantalla__matematica-ingreso">Matemática · Ingreso</p>
+              <p className="a2-pantalla__matematica-ingreso">Matemática, Ingreso</p>
               <div className="a2-pantalla__alumnos-12">
                 <div className="a2-pantalla__lugar-libre-16">
                   <div className="a2-pantalla__punto-55" />
@@ -461,7 +461,7 @@ export default function PanelAgenda() {
             <Logo className="a2-pantalla__marca-logo" />
             <div className="a2-pantalla__t">
               <p className="a2-pantalla__el-tintero">El Tintero</p>
-              <p className="a2-pantalla__panel">PANEL</p>
+              <p className="a2-pantalla__panel">Panel</p>
             </div>
           </div>
           <div className="a2-pantalla__item-agenda">

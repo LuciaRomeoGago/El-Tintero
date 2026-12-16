@@ -55,7 +55,7 @@
 .a4-pantalla__t {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
   overflow: hidden;
@@ -128,7 +128,7 @@
 .a4-pantalla__caja {
   align-self: stretch;
   display: flex;
-  padding: 15px 16px 15px 16px;
+  padding: 16px 16px 16px 16px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -169,7 +169,7 @@
 .a4-pantalla__caja-2 {
   align-self: stretch;
   display: flex;
-  padding: 15px 16px 15px 16px;
+  padding: 16px 16px 16px 16px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -219,7 +219,7 @@
 .a4-pantalla__caja-3 {
   align-self: stretch;
   display: flex;
-  padding: 15px 16px 15px 16px;
+  padding: 16px 16px 16px 16px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -260,7 +260,7 @@
 .a4-pantalla__caja-4 {
   align-self: stretch;
   display: flex;
-  padding: 15px 16px 15px 16px;
+  padding: 16px 16px 16px 16px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -310,7 +310,7 @@
 .a4-pantalla__caja-5 {
   align-self: stretch;
   display: flex;
-  padding: 15px 16px 15px 16px;
+  padding: 16px 16px 16px 16px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -351,7 +351,7 @@
 .a4-pantalla__caja-6 {
   align-self: stretch;
   display: flex;
-  padding: 15px 16px 15px 16px;
+  padding: 16px 16px 16px 16px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -401,7 +401,7 @@
 .a4-pantalla__caja-7 {
   align-self: stretch;
   display: flex;
-  padding: 15px 16px 15px 16px;
+  padding: 16px 16px 16px 16px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -442,7 +442,7 @@
 .a4-pantalla__caja-8 {
   align-self: stretch;
   display: flex;
-  padding: 15px 16px 15px 16px;
+  padding: 16px 16px 16px 16px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -492,7 +492,7 @@
 .a4-pantalla__caja-9 {
   align-self: stretch;
   display: flex;
-  padding: 15px 16px 15px 16px;
+  padding: 16px 16px 16px 16px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -553,7 +553,7 @@
 .a4-pantalla__caja-10 {
   align-self: stretch;
   display: flex;
-  padding: 15px 16px 15px 16px;
+  padding: 16px 16px 16px 16px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -595,7 +595,7 @@
 .a4-pantalla__caja-11 {
   align-self: stretch;
   display: flex;
-  padding: 15px 16px 15px 16px;
+  padding: 16px 16px 16px 16px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -626,8 +626,8 @@
 .a4-pantalla__aviso {
   align-self: stretch;
   display: flex;
-  gap: 14px;
-  padding: 16px 18px 16px 18px;
+  gap: 16px;
+  padding: 16px 16px 16px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--apoyo-celeste);
@@ -724,13 +724,12 @@
 
 .a4-pantalla__asi-la-ve-una-familia {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -738,7 +737,7 @@
   align-self: stretch;
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 16px;
   padding: 24px 24px 24px 24px;
   align-items: flex-start;
   box-sizing: border-box;
@@ -758,20 +757,19 @@
 
 .a4-pantalla__secundaria {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
 .a4-pantalla__insignia {
   display: flex;
-  gap: 6px;
-  padding: 5px 11px 5px 11px;
+  gap: 8px;
+  padding: 4px 12px 4px 12px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--estado-disponible-fondo);
@@ -802,7 +800,7 @@
   align-self: stretch;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
   margin: 0;
@@ -1083,7 +1081,7 @@
 
 .a4-pantalla__marca {
   display: flex;
-  gap: 10px;
+  gap: 8px;
   padding: 0px 0px 24px 0px;
   align-items: center;
   box-sizing: border-box;
@@ -1119,13 +1117,12 @@
 
 .a4-pantalla__panel {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -1133,7 +1130,7 @@
   align-self: stretch;
   display: flex;
   gap: 8px;
-  padding: 10px 12px 10px 12px;
+  padding: 8px 12px 8px 12px;
   justify-content: space-between;
   align-items: center;
   box-sizing: border-box;
@@ -1155,7 +1152,7 @@
   align-self: stretch;
   display: flex;
   gap: 8px;
-  padding: 10px 12px 10px 12px;
+  padding: 8px 12px 8px 12px;
   justify-content: space-between;
   align-items: center;
   box-sizing: border-box;
@@ -1178,7 +1175,7 @@
   align-self: stretch;
   display: flex;
   gap: 8px;
-  padding: 10px 12px 10px 12px;
+  padding: 8px 12px 8px 12px;
   justify-content: space-between;
   align-items: center;
   box-sizing: border-box;
@@ -1198,7 +1195,7 @@
 
 .a4-pantalla__estado-2 {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--estado-pendiente-fondo);
@@ -1220,7 +1217,7 @@
   align-self: stretch;
   display: flex;
   gap: 8px;
-  padding: 10px 12px 10px 12px;
+  padding: 8px 12px 8px 12px;
   justify-content: space-between;
   align-items: center;
   box-sizing: border-box;

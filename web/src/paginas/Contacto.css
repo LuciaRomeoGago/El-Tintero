@@ -44,13 +44,12 @@
 
 .contacto-pila__niveles {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 32px;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
   position: relative;
 }
@@ -108,7 +107,7 @@
   width: 317px;
   height: 65px;
   display: flex;
-  padding: 0px 10px 0px 10px;
+  padding: 0px 8px 0px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-image: linear-gradient(91deg, rgb(204 255 0 / 0) 0%, rgb(204 255 0 / 0.62) 3%, rgb(204 255 0 / 0.5) 6%, rgb(204 255 0 / 0.5) 93%, rgb(204 255 0 / 0.62) 96%, rgb(204 255 0 / 0) 99%);
@@ -240,7 +239,7 @@
   display: flex;
   flex-direction: column;
   gap: 20px;
-  padding: 19px 0px 0px 0px;
+  padding: 20px 0px 0px 0px;
   align-items: flex-start;
   box-sizing: border-box;
   position: relative;
@@ -249,13 +248,12 @@
 .contacto-pila__preguntas-2 {
   width: 95px;
   max-width: 100%;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 32px;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
   white-space: nowrap;
 }
@@ -668,7 +666,7 @@
   }
 
   .contacto-pila__hero {
-    padding: 56px 20px 54px 20px;
+    padding: 56px 20px 56px 20px;
   }
 
   .contacto-pila__renglones {
@@ -697,7 +695,7 @@
     width: unset;
     max-width: unset;
     display: flex;
-    gap: 14px;
+    gap: 16px;
     align-items: center;
   }
 
@@ -715,7 +713,7 @@
     width: unset;
     max-width: unset;
     display: flex;
-    gap: 14px;
+    gap: 16px;
     align-items: center;
   }
 
@@ -780,8 +778,8 @@
   }
 
   .contacto-pila__preguntas {
-    gap: 18px;
-    padding: 75px 20px 64px 32px;
+    gap: 16px;
+    padding: 76px 20px 64px 32px;
     box-shadow: 0px -12px 36px 0px rgb(0 0 0 / 0.1);
     flex-direction: column;
   }
@@ -814,13 +812,12 @@
     display: block;
     width: 95px;
     max-width: 100%;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 32px;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
     white-space: nowrap;
     position: relative;
@@ -846,8 +843,8 @@
   }
 
   .contacto-pila__pregunta {
-    gap: 10px;
-    padding: 18px 0px 18px 0px;
+    gap: 8px;
+    padding: 16px 0px 16px 0px;
   }
 
   .contacto-pila__fila {
@@ -882,8 +879,8 @@
   }
 
   .contacto-pila__pregunta-2 {
-    gap: 10px;
-    padding: 18px 0px 18px 0px;
+    gap: 8px;
+    padding: 16px 0px 16px 0px;
   }
 
   .contacto-pila__fila-2 {
@@ -910,8 +907,8 @@
   }
 
   .contacto-pila__pregunta-3 {
-    gap: 10px;
-    padding: 18px 0px 18px 0px;
+    gap: 8px;
+    padding: 16px 0px 16px 0px;
   }
 
   .contacto-pila__fila-3 {
@@ -938,8 +935,8 @@
   }
 
   .contacto-pila__pregunta-4 {
-    gap: 10px;
-    padding: 18px 0px 18px 0px;
+    gap: 8px;
+    padding: 16px 0px 16px 0px;
   }
 
   .contacto-pila__fila-4 {
@@ -966,8 +963,8 @@
   }
 
   .contacto-pila__pregunta-5 {
-    gap: 10px;
-    padding: 18px 0px 18px 0px;
+    gap: 8px;
+    padding: 16px 0px 16px 0px;
   }
 
   .contacto-pila__fila-5 {
@@ -994,8 +991,8 @@
   }
 
   .contacto-pila__pregunta-6 {
-    gap: 10px;
-    padding: 18px 0px 18px 0px;
+    gap: 8px;
+    padding: 16px 0px 16px 0px;
   }
 
   .contacto-pila__fila-6 {

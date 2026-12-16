@@ -1,6 +1,7 @@
 // Generado desde Figma (r8). Los cambios de diseño se hacen en Figma y se vuelve a generar.
 import Boton from "../componentes/Boton.jsx";
 import "./ReservaRechazada.css";
+import Icono from "../componentes/Icono.jsx";
 
 export default function ReservaRechazada() {
   return (
@@ -9,7 +10,7 @@ export default function ReservaRechazada() {
       <section className="r8-margen" />
       <section className="r8-cuerpo">
         <div className="r8-cuerpo__texto">
-          <p className="r8-cuerpo__pago-rechazado">PAGO RECHAZADO</p>
+          <p className="r8-cuerpo__pago-rechazado">Pago rechazado</p>
           <p className="r8-cuerpo__el-pago-no-se-pudo-hacer">El pago no se pudo hacer.</p>
           <p className="r8-cuerpo__no-se-cobro-nada-podes-intent">No se cobró nada. Podés intentar de nuevo con otro medio de pago: el lugar de Juli sigue guardado unos minutos más.</p>
           <div className="r8-cuerpo__aviso">
@@ -29,11 +30,11 @@ export default function ReservaRechazada() {
         <div className="r8-cuerpo__resumen">
           <div className="r8-cuerpo__resumen-de-la-reserva">
             <div className="r8-cuerpo__arriba">
-              <p className="r8-cuerpo__tu-reserva">TU RESERVA</p>
+              <p className="r8-cuerpo__tu-reserva">Tu reserva</p>
             </div>
             <div className="r8-cuerpo__clase">
-              <p className="r8-cuerpo__matematica-2-ano">Matemática · 2.º año</p>
-              <p className="r8-cuerpo__mar-14-oct-17-00-presencia">MAR 14 OCT · 17:00 · PRESENCIAL · CAROLINA T.</p>
+              <p className="r8-cuerpo__matematica-2-ano">Matemática, 2.º año</p>
+              <ul className="datos-reserva"><li><Icono nombre="calendario" />Martes 14 de octubre, 17:00</li><li><Icono nombre="presencial" />Presencial, Chacabuco 1180</li><li><Icono nombre="docente" />Carolina T.</li></ul>
             </div>
             <div className="r8-cuerpo__rectangle" />
             <div className="r8-cuerpo__montos">
@@ -54,7 +55,7 @@ export default function ReservaRechazada() {
             <p className="r8-cuerpo__te-guardamos-el-lugar-15-minut">Te guardamos el lugar 20 minutos mientras pagás.</p>
           </div>
         </div>
-        <p className="r8-cuerpo__pago-rechazado-2">PAGO RECHAZADO</p>
+        <p className="r8-cuerpo__pago-rechazado-2">Pago rechazado</p>
         <p className="r8-cuerpo__el-pago-no-se-pudo-hacer-2">El pago no se pudo hacer.</p>
         <p className="r8-cuerpo__no-se-cobro-nada-podes-intent-3">No se cobró nada. Podés intentar de nuevo con otro medio de pago.</p>
         <div className="r8-cuerpo__aviso-2">

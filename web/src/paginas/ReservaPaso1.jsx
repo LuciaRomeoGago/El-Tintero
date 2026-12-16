@@ -1,3 +1,4 @@
+import Trazo from "../componentes/Trazo.jsx";
 // Generado desde Figma (r1). Los cambios de diseño se hacen en Figma y se vuelve a generar.
 import Boton from "../componentes/Boton.jsx";
 import EnlaceFlecha from "../componentes/EnlaceFlecha.jsx";
@@ -38,10 +39,10 @@ export default function ReservaPaso1() {
             <p className="r1-pasos__datos-y-sena">Datos y seña</p>
           </div>
         </div>
-        <p className="r1-pasos__reserva-sin-cuenta">RESERVA SIN CUENTA</p>
+        <p className="r1-pasos__reserva-sin-cuenta">Reserva sin cuenta</p>
         <div className="r1-pasos__t">
           <p className="r1-pasos__volver-2">← Inicio</p>
-          <p className="r1-pasos__paso-1-de-4-que-necesitas">PASO 1 DE 4</p>
+          <p className="r1-pasos__paso-1-de-4-que-necesitas">Paso 1 de 4</p>
         </div>
         <div className="r1-pasos__progreso">
           <div className="r1-pasos__rectangle-4" />
@@ -70,7 +71,7 @@ export default function ReservaPaso1() {
               </div>
               <div className="r1-cuerpo__opcion-2">
                 <div className="r1-cuerpo__marca-2">
-                  <p className="r1-cuerpo__x">✓</p>
+                  <p className="r1-cuerpo__x"><Trazo forma="tilde" className="tilde-texto" /></p>
                 </div>
                 <div className="r1-cuerpo__textos-2">
                   <p className="r1-cuerpo__secundaria-2">Secundaria</p>
@@ -94,7 +95,7 @@ export default function ReservaPaso1() {
             <div className="r1-cuerpo__opciones-2">
               <div className="r1-cuerpo__opcion-4">
                 <div className="r1-cuerpo__marca-4">
-                  <p className="r1-cuerpo__x-2">✓</p>
+                  <p className="r1-cuerpo__x-2"><Trazo forma="tilde" className="tilde-texto" /></p>
                 </div>
                 <div className="r1-cuerpo__textos-4">
                   <p className="r1-cuerpo__secundaria-4">Una materia del año</p>
@@ -131,7 +132,7 @@ export default function ReservaPaso1() {
         </div>
         <div className="r1-cuerpo__lateral">
           <div className="r1-cuerpo__tu-busqueda">
-            <p className="r1-cuerpo__tu-busqueda-2">TU BÚSQUEDA</p>
+            <p className="r1-cuerpo__tu-busqueda-2">Tu búsqueda</p>
             <div className="r1-cuerpo__nivel-3">
               <p className="r1-cuerpo__nivel-4">Nivel</p>
               <p className="r1-cuerpo__secundaria-8">Secundaria</p>
@@ -164,7 +165,7 @@ export default function ReservaPaso1() {
           </div>
           <div className="r1-cuerpo__opcion-9">
             <div className="r1-cuerpo__marca-9">
-              <p className="r1-cuerpo__x-5">✓</p>
+              <p className="r1-cuerpo__x-5"><Trazo forma="tilde" className="tilde-texto" /></p>
             </div>
             <div className="r1-cuerpo__textos-9">
               <p className="r1-cuerpo__secundaria-10">Secundaria</p>
@@ -183,7 +184,7 @@ export default function ReservaPaso1() {
           <p className="r1-cuerpo__para-que-es-4">¿Para qué es?</p>
           <div className="r1-cuerpo__opcion-11">
             <div className="r1-cuerpo__marca-11">
-              <p className="r1-cuerpo__x-6">✓</p>
+              <p className="r1-cuerpo__x-6"><Trazo forma="tilde" className="tilde-texto" /></p>
             </div>
             <div className="r1-cuerpo__textos-11">
               <p className="r1-cuerpo__secundaria-12">Una materia del año</p>
@@ -216,7 +217,7 @@ export default function ReservaPaso1() {
       </section>
       <section className="r1-barra-inferior">
         <div className="r1-barra-inferior__info">
-          <p className="r1-barra-inferior__secundaria-una-materia">Secundaria · una materia</p>
+          <p className="r1-barra-inferior__secundaria-una-materia">Secundaria, una materia</p>
           <p className="r1-barra-inferior__n1-de-4">1 de 4</p>
         </div>
         <Boton tipo="primario" className="r1-barra-inferior__siguiente" href="/reservar/materia">Seguir</Boton>

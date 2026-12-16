@@ -35,13 +35,12 @@
 .p2-hero__niveles {
   width: 70px;
   max-width: 100%;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 32px;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
   white-space: nowrap;
   position: relative;
@@ -49,7 +48,7 @@
 
 .p2-hero__t {
   display: flex;
-  gap: 14px;
+  gap: 16px;
   align-items: center;
   box-sizing: border-box;
   position: relative;
@@ -68,7 +67,7 @@
 
 .p2-hero__t2 {
   display: flex;
-  gap: 14px;
+  gap: 16px;
   align-items: center;
   box-sizing: border-box;
   position: relative;
@@ -87,7 +86,7 @@
 
 .p2-hero__resaltador {
   display: flex;
-  padding: 0px 10px 0px 10px;
+  padding: 0px 8px 0px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-image: linear-gradient(92deg, rgb(204 255 0 / 0) 0%, rgb(204 255 0 / 0.62) 3%, rgb(204 255 0 / 0.5) 6%, rgb(204 255 0 / 0.5) 93%, rgb(204 255 0 / 0.62) 96%, rgb(204 255 0 / 0) 99%);
@@ -128,8 +127,8 @@
 
 .p2-hero__pestanas {
   display: flex;
-  gap: 6px;
-  padding: 6px 6px 6px 6px;
+  gap: 8px;
+  padding: 8px 8px 8px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -141,7 +140,7 @@
 .p2-hero__primaria {
   display: flex;
   flex-direction: column;
-  padding: 11px 22px 11px 22px;
+  padding: 12px 24px 12px 24px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-tinta);
@@ -161,7 +160,7 @@
 .p2-hero__secundaria {
   display: flex;
   flex-direction: column;
-  padding: 11px 22px 11px 22px;
+  padding: 12px 24px 12px 24px;
   align-items: flex-start;
   box-sizing: border-box;
   border-radius: 999px;
@@ -180,7 +179,7 @@
 .p2-hero__terciario-e-ingreso {
   display: flex;
   flex-direction: column;
-  padding: 11px 22px 11px 22px;
+  padding: 12px 24px 12px 24px;
   align-items: flex-start;
   box-sizing: border-box;
   border-radius: 999px;

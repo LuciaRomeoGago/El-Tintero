@@ -52,8 +52,8 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 22px;
-  padding: 5px 0px 0px 0px;
+  gap: 24px;
+  padding: 4px 0px 0px 0px;
   align-items: flex-start;
   box-sizing: border-box;
 }
@@ -61,13 +61,12 @@
 .r8-cuerpo__pago-rechazado {
   width: 145px;
   max-width: 100%;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 32px;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--estado-error);
-  text-transform: uppercase;
   margin: 0;
   white-space: nowrap;
 }
@@ -103,8 +102,8 @@
 .r8-cuerpo__aviso {
   align-self: stretch;
   display: flex;
-  gap: 14px;
-  padding: 16px 18px 16px 18px;
+  gap: 16px;
+  padding: 16px 16px 16px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--estado-error-fondo);
@@ -200,8 +199,8 @@
   align-self: stretch;
   display: flex;
   flex-direction: column;
-  gap: 18px;
-  padding: 26px 26px 26px 26px;
+  gap: 16px;
+  padding: 24px 24px 24px 24px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -220,13 +219,12 @@
 
 .r8-cuerpo__tu-reserva {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -272,7 +270,7 @@
   align-self: stretch;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
 }
@@ -424,7 +422,7 @@
 @media (max-width: 1023px) {
   .r8-cuerpo {
     gap: 20px;
-    padding: 43px 20px 40px 32px;
+    padding: 44px 20px 40px 32px;
     justify-content: unset;
     flex-direction: column;
     order: 2;
@@ -566,13 +564,12 @@
     display: block;
     width: 145px;
     max-width: 100%;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 32px;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--estado-error);
-    text-transform: uppercase;
     margin: 0;
     white-space: nowrap;
   }
@@ -608,8 +605,8 @@
   .r8-cuerpo__aviso-2 {
     display: flex;
     align-self: stretch;
-    gap: 14px;
-    padding: 16px 18px 16px 18px;
+    gap: 16px;
+    padding: 16px 16px 16px 16px;
     align-items: flex-start;
     box-sizing: border-box;
     background-color: var(--estado-error-fondo);

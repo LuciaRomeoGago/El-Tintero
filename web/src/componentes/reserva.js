@@ -82,7 +82,7 @@ const OPCIONES = {
   nivel: ["Primaria", "Secundaria", "Terciario e ingreso"],
   niveles: ["Primaria", "Secundaria", "Terciario e ingreso", "Secundaria y terciario", "Todos los niveles"],
   materia: ["Matemática", "Física", "Química", "Biología", "Lengua y Literatura", "Prácticas del lenguaje", "Historia", "Geografía", "Inglés", "Construcción de la ciudadanía", "Programación", "Ciencia Política"],
-  modalidad: ["Presencial", "Online", "Presencial · Online"],
+  modalidad: ["Presencial", "Online", "Presencial, Online"],
   docente: ["Laura M.", "Fausto I.", "Carolina T.", "“Pollo” S.", "Almendra S.", "“Chico” P."],
   duracion: ["60 minutos", "90 minutos", "120 minutos"],
   formato: ["Grupo reducido", "Individual"],

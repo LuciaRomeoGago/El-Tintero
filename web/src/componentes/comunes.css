@@ -21,12 +21,11 @@ img { display: block; }
 
 /* Botón */
 .boton {
-  display: inline-flex; gap: 8px; padding: 15px 28px; justify-content: center; align-items: center; box-sizing: border-box;
+  display: inline-flex; gap: 8px; padding: 16px 28px; justify-content: center; align-items: center; box-sizing: border-box;
   border-radius: 4px; border: 0; cursor: pointer; white-space: nowrap;
   font-family: "Public Sans"; font-weight: 600; font-size: 14px; line-height: 1.2;
-  transition: background-color .2s var(--curva), border-color .2s var(--curva), box-shadow .2s var(--curva), transform .2s var(--curva);
+  transition: background-color .2s var(--curva), border-color .2s var(--curva), box-shadow .2s var(--curva);
 }
-.boton:hover { transform: translateY(-2px); }
 /* hover de Figma: un subrayado rojo a mano que se dibuja debajo del botón */
 .boton { position: relative; }
 .boton::after {
@@ -43,7 +42,7 @@ img { display: block; }
 .boton--secundario { background: transparent; color: var(--base-tinta); border: 1px solid var(--borde-fuerte); }
 .boton--secundario:hover { background: var(--base-hoja); border-color: var(--base-tinta); }
 .boton--resaltador { background: var(--acento-resaltador); color: var(--base-tinta); }
-.boton--resaltador:hover { box-shadow: 0 10px 28px 0 rgb(174 214 0 / .4); }
+.boton--resaltador:hover { box-shadow: 0 10px 28px 0 rgb(22 21 15 / .12); }
 .boton--oscuro { background: transparent; color: var(--base-hoja); border: 1px solid rgb(204 242 255 / .5); }
 .boton--oscuro:hover { background: rgb(255 255 255 / .08); }
 .boton--oscuro:focus-visible { border-color: var(--acento-resaltador); }
@@ -71,7 +70,6 @@ img { display: block; }
 }
 
 .opcion-elegible { cursor: pointer; transition: background-color .2s var(--curva), border-color .2s var(--curva), transform .2s var(--curva); }
-.opcion-elegible:hover { transform: translateY(-1px); }
 .opcion-elegible:focus-visible { outline: 2px solid var(--base-tinta-azul); outline-offset: 2px; }
 [aria-disabled="true"][class*="__"] { cursor: not-allowed; }
 .campo-real { border: 0; background: transparent; padding: 0; margin: 0; width: 100%; min-width: 0; font: inherit; color: inherit; outline: none; }
@@ -101,7 +99,7 @@ select.campo-real { cursor: pointer; }
 .carrusel::-webkit-scrollbar { display: none; }
 .carrusel > * { flex-shrink: 0 !important; scroll-snap-align: start; }
 .carrusel__boton { cursor: pointer; transition: border-color .2s var(--curva), opacity .2s var(--curva), transform .2s var(--curva); }
-.carrusel__boton:hover { border-color: var(--base-tinta) !important; transform: translateY(-2px); }
+.carrusel__boton:hover { border-color: var(--base-tinta) !important; }
 .carrusel__boton:focus-visible { outline: 2px solid var(--base-tinta-azul); outline-offset: 2px; }
 .carrusel__boton[aria-disabled="true"] { opacity: .35; cursor: default; transform: none; }
 @media (prefers-reduced-motion: reduce) { .carrusel { scroll-behavior: auto; } }
@@ -137,19 +135,21 @@ select.campo-real { cursor: pointer; }
 .menu-celular[hidden] { display: none; }
 .menu-celular__navegacion { display: flex; flex-direction: column; }
 .menu-celular__enlace {
-  display: flex; justify-content: space-between; align-items: center; padding: 18px 0; border-bottom: 1px solid var(--borde-suave);
+  display: flex; justify-content: space-between; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--borde-suave);
   font-family: "EB Garamond"; font-weight: 500; font-size: 30px; line-height: 1.12; letter-spacing: -0.015em; color: var(--base-tinta);
 }
 .menu-celular__enlace span:last-child { width: 24px; height: 26px; flex-shrink: 0; }
 .menu-celular__boton { width: 100%; }
-.menu-celular__contacto { margin-top: auto; display: flex; flex-direction: column; gap: 10px; }
+.menu-celular__contacto { margin-top: auto; display: flex; flex-direction: column; gap: 8px; }
 .menu-celular__frase { font-family: "Kalam"; font-weight: 700; font-size: 20px; color: var(--hoja-lapiz-rojo); }
-.menu-celular__datos { font-family: "Lexend Mega"; font-weight: 500; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--texto-secundario); }
+.menu-celular__datos { font-family: "Public Sans"; font-weight: 500; font-size: 13px; letter-spacing: 0; color: var(--texto-secundario); }
 @media (min-width: 1024px) { .menu-celular { display: none !important; } }
 
-/* Aviso superior: cinta que corre */
-.aviso-superior__cinta { width: max-content; animation: cinta 40s linear infinite; }
-@keyframes cinta { to { transform: translateX(-50%); } }
+/* Aviso superior: queda quieto, alineado al margen */
+.aviso-superior__cinta { width: max-content; left: 24px !important; }
+
+/* Tilde dibujado en lugar del carácter ✓ */
+.trazo.tilde-texto { display: inline-block; width: .9em; height: .8em; vertical-align: -.05em; }
 
 /* Entrada de contenido: sube 18 px y aparece (0,7 s) */
 .mov-entra { opacity: 0; translate: 0 18px; transition: opacity .7s var(--curva), translate .7s var(--curva); }
@@ -166,9 +166,6 @@ select.campo-real { cursor: pointer; }
 
 /* ===== Movimiento de las piezas (06 · Movimiento). Se reconocen por el nombre de la capa en Figma. ===== */
 @media (prefers-reduced-motion: no-preference) {
-  /* Cinta de materias: 55 s por vuelta, se frena al pasar el mouse */
-  .mov-pista { width: max-content; align-self: flex-start; animation: cinta 55s linear infinite; } /* arranca del borde: si queda centrada, al final de la vuelta sobra media pantalla vacía */
-  .mov-pista:hover { animation-play-state: paused; }
 
   /* Resaltador que pinta de izquierda a derecha (0,6 s) */
   .mov-resaltador {
@@ -179,32 +176,6 @@ select.campo-real { cursor: pointer; }
   }
   .mov-resaltador.visto { background-size: 100% 100%; }
 
-  /* Gotas de tinta del hero: caen en 2,4 s; después el arte sigue suave al mouse */
-  .mov-gota { animation: gota 2.4s var(--curva) both; }
-  @keyframes gota { from { translate: 0 -48px; opacity: 0; } to { translate: 0 0; opacity: 1; } }
-
-  /* Fichas: entran giradas y se enderezan al pasar el mouse (0,5 s) */
-  .mov-ficha { animation: ficha .7s var(--curva) backwards; transition: transform .5s var(--curva), translate .8s var(--curva); }
-  .mov-ficha:hover { transform: none; }
-  @keyframes ficha { from { translate: -24px 16px; opacity: 0; } to { translate: 0 0; opacity: 1; } }
-
-  /* Notas de la cartelera: aparecen escalonadas (0,08 s) y se levantan 6 px */
-  .mov-nota { opacity: 0; scale: .9; transition: opacity .45s var(--curva), scale .45s var(--curva), translate .2s var(--curva); }
-  .mov-nota.visto { opacity: 1; scale: 1; }
-  .mov-nota:hover { translate: 0 -6px; }
-
-  /* Puntito que late (1,6 s) */
-  /* el anillo es una capa aparte que crece y se apaga (transform + opacity): no repinta la página en cada cuadro */
-  .mov-late { position: relative; }
-  .mov-late::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: inherit; animation: late 1.6s ease-out infinite; }
-  @keyframes late { 0% { transform: scale(1); opacity: .6; } 70%, 100% { transform: scale(3); opacity: 0; } }
-
-  /* Tarjetas que se levantan al pasar el mouse (0,2 s) */
-  .mov-levanta { transition: translate .2s var(--curva), box-shadow .2s var(--curva); }
-  .mov-levanta:hover { translate: 0 -4px; box-shadow: var(--sombra-elevada); }
-
-  /* Mazo de clases que rota cada 4 s */
-  .mov-mazo > * { transition: left .6s var(--curva), top .6s var(--curva), width .6s var(--curva), opacity .6s var(--curva), transform .6s var(--curva); }
 }
 /* Carruseles de celular: se deslizan con el dedo */
 @media (max-width: 1023px) {
@@ -224,3 +195,19 @@ select.campo-real { cursor: pointer; }
 .acordeon__caja--abierta { grid-template-rows: 1fr; }
 .acordeon__interior { min-height: 0; overflow: hidden; }
 .acordeon__interior > *, .acordeon__interior p { height: auto !important; }
+
+/* Íconos dibujados: solo junto a datos (Figma, Íconos) */
+.icono { display: inline-block; flex-shrink: 0; width: 18px; height: 18px; margin-right: 6px; vertical-align: -4px; }
+.icono svg { display: block; width: 100%; height: 100%; }
+.icono--titulo { width: 30px; height: 30px; margin-right: 10px; vertical-align: -6px; }
+.datos-reserva { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-direction: column; gap: 8px; font: 400 14px/1.3 "Public Sans", sans-serif; color: color-mix(in srgb, var(--base-tinta) 75%, transparent); }
+.datos-reserva li { display: flex; align-items: center; gap: 8px; }
+.datos-reserva .icono { margin: 0; vertical-align: 0; }
+
+/* Opción elegida (Figma, Opción/Seleccionada): fondo blanco, sin tilde en el círculo y un tilde rojo grande arriba a la derecha.
+   El fondo lima sigue en la clase generada porque reserva.js lo usa para saber cuál viene elegida. */
+[class*="__opcion"].opcion-elegible { position: relative; }
+[class*="__opcion"].opcion-elegible[aria-checked="true"] { background-color: var(--base-hoja); }
+[class*="__opcion"].opcion-elegible [class*="__marca"] .trazo { position: absolute; top: -9px; right: -4px; width: 48px; height: 40px; }
+/* La ficha creció con los datos en renglones: que tome la altura del contenido */
+[class*="__resumen-de-la-reserva"]:has(.datos-reserva), [class*="__clase"]:has(> .datos-reserva) { height: auto !important; }

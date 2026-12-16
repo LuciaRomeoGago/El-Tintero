@@ -1,7 +1,9 @@
+import Trazo from "../componentes/Trazo.jsx";
 // Generado desde Figma (r4). Los cambios de diseño se hacen en Figma y se vuelve a generar.
 import A from "../componentes/A.jsx";
 import Boton from "../componentes/Boton.jsx";
 import "./ReservaPaso4.css";
+import Icono from "../componentes/Icono.jsx";
 
 export default function ReservaPaso4() {
   return (
@@ -12,21 +14,21 @@ export default function ReservaPaso4() {
         <div className="r4-pasos__pasos">
           <div className="r4-pasos__paso-1">
             <div className="r4-pasos__numero">
-              <p className="r4-pasos__x">✓</p>
+              <p className="r4-pasos__x"><Trazo forma="tilde" className="tilde-texto" /></p>
             </div>
             <p className="r4-pasos__que-necesitas">Qué necesitás</p>
           </div>
           <div className="r4-pasos__rectangle" />
           <div className="r4-pasos__paso-2">
             <div className="r4-pasos__numero-2">
-              <p className="r4-pasos__x-2">✓</p>
+              <p className="r4-pasos__x-2"><Trazo forma="tilde" className="tilde-texto" /></p>
             </div>
             <p className="r4-pasos__materia-y-modalidad">Materia y modalidad</p>
           </div>
           <div className="r4-pasos__rectangle-2" />
           <div className="r4-pasos__paso-3">
             <div className="r4-pasos__numero-3">
-              <p className="r4-pasos__x-3">✓</p>
+              <p className="r4-pasos__x-3"><Trazo forma="tilde" className="tilde-texto" /></p>
             </div>
             <p className="r4-pasos__horario">Horario</p>
           </div>
@@ -38,10 +40,10 @@ export default function ReservaPaso4() {
             <p className="r4-pasos__datos-y-sena">Datos y seña</p>
           </div>
         </div>
-        <p className="r4-pasos__reserva-sin-cuenta">RESERVA SIN CUENTA</p>
+        <p className="r4-pasos__reserva-sin-cuenta">Reserva sin cuenta</p>
         <div className="r4-pasos__t">
           <A href="/reservar/horario" className="r4-pasos__volver-2">← Volver</A>
-          <p className="r4-pasos__paso-4-de-4-datos-y-sena">PASO 4 DE 4</p>
+          <p className="r4-pasos__paso-4-de-4-datos-y-sena">Paso 4 de 4</p>
         </div>
         <div className="r4-pasos__progreso">
           <div className="r4-pasos__rectangle-4" />
@@ -70,7 +72,7 @@ export default function ReservaPaso4() {
               </div>
               <div className="r4-cuerpo__opcion-2">
                 <div className="r4-cuerpo__marca-2">
-                  <p className="r4-cuerpo__x">✓</p>
+                  <p className="r4-cuerpo__x"><Trazo forma="tilde" className="tilde-texto" /></p>
                 </div>
                 <div className="r4-cuerpo__textos-2">
                   <p className="r4-cuerpo__secundaria-2">Para otra persona</p>
@@ -125,7 +127,7 @@ export default function ReservaPaso4() {
           </div>
           <div className="r4-cuerpo__acepto">
             <div className="r4-cuerpo__casilla">
-              <p className="r4-cuerpo__x-2">✓</p>
+              <p className="r4-cuerpo__x-2"><Trazo forma="tilde" className="tilde-texto" /></p>
             </div>
             <p className="r4-cuerpo__lei-como-funciona-la-sena-el">Leí cómo funciona la seña: el 50% se paga ahora y el resto en el instituto el día de la clase.</p>
           </div>
@@ -133,11 +135,11 @@ export default function ReservaPaso4() {
         <div className="r4-cuerpo__lateral">
           <div className="r4-cuerpo__resumen-de-la-reserva">
             <div className="r4-cuerpo__arriba">
-              <p className="r4-cuerpo__tu-reserva">TU RESERVA</p>
+              <p className="r4-cuerpo__tu-reserva">Tu reserva</p>
             </div>
             <div className="r4-cuerpo__clase">
-              <p className="r4-cuerpo__matematica-2-ano">Matemática · 2.º año</p>
-              <p className="r4-cuerpo__mar-14-oct-17-00-presencia">MAR 14 OCT · 17:00 · PRESENCIAL · CAROLINA T.</p>
+              <p className="r4-cuerpo__matematica-2-ano">Matemática, 2.º año</p>
+              <ul className="datos-reserva"><li><Icono nombre="calendario" />Martes 14 de octubre, 17:00</li><li><Icono nombre="presencial" />Presencial, Chacabuco 1180</li><li><Icono nombre="docente" />Carolina T.</li></ul>
             </div>
             <div className="r4-cuerpo__rectangle" />
             <div className="r4-cuerpo__montos">
@@ -184,7 +186,7 @@ export default function ReservaPaso4() {
           </div>
           <div className="r4-cuerpo__opcion-4">
             <div className="r4-cuerpo__marca-4">
-              <p className="r4-cuerpo__x-3">✓</p>
+              <p className="r4-cuerpo__x-3"><Trazo forma="tilde" className="tilde-texto" /></p>
             </div>
             <div className="r4-cuerpo__textos-5">
               <p className="r4-cuerpo__secundaria-4">Para otra persona</p>
@@ -218,11 +220,11 @@ export default function ReservaPaso4() {
         </div>
         <div className="r4-cuerpo__resumen-de-la-reserva-2">
           <div className="r4-cuerpo__arriba-2">
-            <p className="r4-cuerpo__tu-reserva-2">TU RESERVA</p>
+            <p className="r4-cuerpo__tu-reserva-2">Tu reserva</p>
           </div>
           <div className="r4-cuerpo__clase-2">
-            <p className="r4-cuerpo__matematica-2-ano-2">Matemática · 2.º año</p>
-            <p className="r4-cuerpo__mar-14-oct-17-00-presencia-2">MAR 14 OCT · 17:00 · PRESENCIAL · CAROLINA T.</p>
+            <p className="r4-cuerpo__matematica-2-ano-2">Matemática, 2.º año</p>
+            <ul className="datos-reserva"><li><Icono nombre="calendario" />Martes 14 de octubre, 17:00</li><li><Icono nombre="presencial" />Presencial, Chacabuco 1180</li><li><Icono nombre="docente" />Carolina T.</li></ul>
           </div>
           <div className="r4-cuerpo__rectangle-2" />
           <div className="r4-cuerpo__montos-2">
@@ -251,7 +253,7 @@ export default function ReservaPaso4() {
         </div>
         <div className="r4-cuerpo__acepto-2">
           <div className="r4-cuerpo__casilla-2">
-            <p className="r4-cuerpo__x-4">✓</p>
+            <p className="r4-cuerpo__x-4"><Trazo forma="tilde" className="tilde-texto" /></p>
           </div>
           <p className="r4-cuerpo__el-50-se-paga-ahora-y-el-rest">El 50% se paga ahora y el resto en el instituto.</p>
         </div>

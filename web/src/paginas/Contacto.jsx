@@ -9,7 +9,7 @@ export default function Contacto() {
         <div className="contacto-pila__hero">
           <div className="contacto-pila__renglones" />
           <div className="contacto-pila__margen" />
-          <p className="contacto-pila__niveles">CONTACTO</p>
+          <p className="contacto-pila__niveles">Contacto</p>
           <div className="contacto-pila__t">
             <p className="contacto-pila__de-la-primera-tabla">Escribinos,</p>
           </div>
@@ -26,19 +26,19 @@ export default function Contacto() {
               <Boton tipo="secundario" className="contacto-pila__boton-2" href="https://www.instagram.com/eltintero.apoyoescolar/">Ver en Instagram</Boton>
             </div>
             <p className="contacto-pila__pasa-por-la-sede">Pasá por la sede</p>
-            <p className="contacto-pila__chacabuco-1180-tandil-lun-a-vie-14-a-20-eltintero-apoyoescolar">CHACABUCO 1180 · TANDIL · LUN A VIE 14 A 20 · @ELTINTERO.APOYOESCOLAR</p>
+            <p className="contacto-pila__chacabuco-1180-tandil-lun-a-vie-14-a-20-eltintero-apoyoescolar">CHACABUCO 1180, TANDIL, LUN A VIE 14 A 20, @ELTINTERO.APOYOESCOLAR</p>
           </div>
         </div>
         <div className="contacto-pila__preguntas">
           <div className="contacto-pila__renglones-2" />
           <div className="contacto-pila__margen-2" />
           <div className="contacto-pila__texto">
-            <p className="contacto-pila__preguntas-2">PREGUNTAS</p>
+            <p className="contacto-pila__preguntas-2">Preguntas</p>
             <p className="contacto-pila__lo-que-siempre-nos-preguntan">Lo que siempre nos preguntan.</p>
             <p className="contacto-pila__te-queda-otra-duda-escribino">¿Te queda otra duda? Escribinos por WhatsApp y te responde secretaría.</p>
             <Boton tipo="secundario" className="contacto-pila__boton-3">Escribir por WhatsApp</Boton>
           </div>
-          <p className="contacto-pila__preguntas-3">PREGUNTAS</p>
+          <p className="contacto-pila__preguntas-3">Preguntas</p>
           <p className="contacto-pila__lo-que-siempre-nos-preguntan-2">Lo que siempre nos preguntan.</p>
           <div className="contacto-pila__acordeon">
             <div className="contacto-pila__pregunta">

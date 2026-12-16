@@ -40,25 +40,25 @@ export default function PanelClases() {
           <div className="a3-pantalla__tabla">
             <div className="a3-pantalla__encabezado-de-tabla">
               <div className="a3-pantalla__celda">
-                <p className="a3-pantalla__fecha">FECHA</p>
+                <p className="a3-pantalla__fecha">Fecha</p>
               </div>
               <div className="a3-pantalla__celda-2">
-                <p className="a3-pantalla__clase">CLASE</p>
+                <p className="a3-pantalla__clase">Clase</p>
               </div>
               <div className="a3-pantalla__celda-3">
-                <p className="a3-pantalla__docente">DOCENTE</p>
+                <p className="a3-pantalla__docente">Docente</p>
               </div>
               <div className="a3-pantalla__celda-4">
-                <p className="a3-pantalla__modalidad">MODALIDAD</p>
+                <p className="a3-pantalla__modalidad">Modalidad</p>
               </div>
               <div className="a3-pantalla__celda-5">
-                <p className="a3-pantalla__lugares">LUGARES</p>
+                <p className="a3-pantalla__lugares">Lugares</p>
               </div>
               <div className="a3-pantalla__celda-6">
-                <p className="a3-pantalla__precio">PRECIO</p>
+                <p className="a3-pantalla__precio">Precio</p>
               </div>
               <div className="a3-pantalla__celda-7">
-                <p className="a3-pantalla__estado">ESTADO</p>
+                <p className="a3-pantalla__estado">Estado</p>
               </div>
               <div className="a3-pantalla__celda-8" />
             </div>
@@ -69,7 +69,7 @@ export default function PanelClases() {
               </div>
               <div className="a3-pantalla__celda-10">
                 <p className="a3-pantalla__matematica">Matemática</p>
-                <p className="a3-pantalla__n2-ano-grupo">2.º año · Grupo</p>
+                <p className="a3-pantalla__n2-ano-grupo">2.º año, Grupo</p>
               </div>
               <div className="a3-pantalla__celda-11">
                 <p className="a3-pantalla__carolina-t">Carolina T.</p>
@@ -102,7 +102,7 @@ export default function PanelClases() {
               </div>
               <div className="a3-pantalla__celda-18">
                 <p className="a3-pantalla__fisica">Física</p>
-                <p className="a3-pantalla__n5-ano-individual">5.º año · Individual</p>
+                <p className="a3-pantalla__n5-ano-individual">5.º año, Individual</p>
               </div>
               <div className="a3-pantalla__celda-19">
                 <p className="a3-pantalla__carolina-t-2">Carolina T.</p>
@@ -135,7 +135,7 @@ export default function PanelClases() {
               </div>
               <div className="a3-pantalla__celda-26">
                 <p className="a3-pantalla__practicas-del-lenguaje">Prácticas del lenguaje</p>
-                <p className="a3-pantalla__n5-grado-grupo">5.º grado · Grupo</p>
+                <p className="a3-pantalla__n5-grado-grupo">5.º grado, Grupo</p>
               </div>
               <div className="a3-pantalla__celda-27">
                 <p className="a3-pantalla__laura-m">Laura M.</p>
@@ -168,7 +168,7 @@ export default function PanelClases() {
               </div>
               <div className="a3-pantalla__celda-34">
                 <p className="a3-pantalla__biologia">Biología</p>
-                <p className="a3-pantalla__ingreso-a-veterinaria-individual-90-min">Ingreso a Veterinaria · Individual · 90 min</p>
+                <p className="a3-pantalla__ingreso-a-veterinaria-individual-90-min">Ingreso a Veterinaria, Individual, 90 min</p>
               </div>
               <div className="a3-pantalla__celda-35">
                 <p className="a3-pantalla__pollo-s">“Pollo” S.</p>
@@ -201,7 +201,7 @@ export default function PanelClases() {
               </div>
               <div className="a3-pantalla__celda-42">
                 <p className="a3-pantalla__quimica">Química</p>
-                <p className="a3-pantalla__n4-ano-grupo">4.º año · Grupo</p>
+                <p className="a3-pantalla__n4-ano-grupo">4.º año, Grupo</p>
               </div>
               <div className="a3-pantalla__celda-43">
                 <p className="a3-pantalla__pollo-s-2">“Pollo” S.</p>
@@ -234,7 +234,7 @@ export default function PanelClases() {
               </div>
               <div className="a3-pantalla__celda-50">
                 <p className="a3-pantalla__matematica-2">Matemática</p>
-                <p className="a3-pantalla__ingreso-grupo">Ingreso · Grupo</p>
+                <p className="a3-pantalla__ingreso-grupo">Ingreso, Grupo</p>
               </div>
               <div className="a3-pantalla__celda-51">
                 <p className="a3-pantalla__carolina-t-3">Carolina T.</p>
@@ -268,7 +268,7 @@ export default function PanelClases() {
             <Logo className="a3-pantalla__marca-logo" />
             <div className="a3-pantalla__t-2">
               <p className="a3-pantalla__el-tintero">El Tintero</p>
-              <p className="a3-pantalla__panel">PANEL</p>
+              <p className="a3-pantalla__panel">Panel</p>
             </div>
           </div>
           <A className="a3-pantalla__item-agenda" href="/panel/agenda">

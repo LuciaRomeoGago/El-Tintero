@@ -45,7 +45,7 @@
 .a7-pantalla__t {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
   overflow: hidden;
@@ -163,7 +163,7 @@
 
 .a7-pantalla__materias {
   display: flex;
-  gap: 6px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
   overflow: hidden;
@@ -171,7 +171,7 @@
 
 .a7-pantalla__estado-todas-las-materias {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -191,7 +191,7 @@
 
 .a7-pantalla__estado-tareas-y-carpetas {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -232,7 +232,7 @@
 
 .a7-pantalla__estado-activa {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--estado-disponible-fondo);
@@ -344,7 +344,7 @@
 
 .a7-pantalla__materias-2 {
   display: flex;
-  gap: 6px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
   overflow: hidden;
@@ -352,7 +352,7 @@
 
 .a7-pantalla__estado-biologia {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -372,7 +372,7 @@
 
 .a7-pantalla__estado-quimica {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -413,7 +413,7 @@
 
 .a7-pantalla__estado-activo {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--estado-disponible-fondo);
@@ -525,7 +525,7 @@
 
 .a7-pantalla__materias-3 {
   display: flex;
-  gap: 6px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
   overflow: hidden;
@@ -533,7 +533,7 @@
 
 .a7-pantalla__estado-matematica {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -553,7 +553,7 @@
 
 .a7-pantalla__estado-fisica {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -594,7 +594,7 @@
 
 .a7-pantalla__estado-activa-2 {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--estado-disponible-fondo);
@@ -705,7 +705,7 @@
 
 .a7-pantalla__materias-4 {
   display: flex;
-  gap: 6px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
   overflow: hidden;
@@ -713,7 +713,7 @@
 
 .a7-pantalla__estado-todas-las-materias-2 {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -733,7 +733,7 @@
 
 .a7-pantalla__estado-tareas-y-carpetas-2 {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -774,7 +774,7 @@
 
 .a7-pantalla__estado-activa-3 {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--estado-disponible-fondo);
@@ -886,7 +886,7 @@
 
 .a7-pantalla__materias-5 {
   display: flex;
-  gap: 6px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
   overflow: hidden;
@@ -894,7 +894,7 @@
 
 .a7-pantalla__estado-todas-las-materias-3 {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -914,7 +914,7 @@
 
 .a7-pantalla__estado-tareas-y-carpetas-3 {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -955,7 +955,7 @@
 
 .a7-pantalla__estado-activa-4 {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--estado-disponible-fondo);
@@ -1067,7 +1067,7 @@
 
 .a7-pantalla__materias-6 {
   display: flex;
-  gap: 6px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
   overflow: hidden;
@@ -1075,7 +1075,7 @@
 
 .a7-pantalla__estado-todas-las-materias-4 {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -1095,7 +1095,7 @@
 
 .a7-pantalla__estado-tareas-y-carpetas-4 {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -1136,7 +1136,7 @@
 
 .a7-pantalla__estado-activa-5 {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--estado-disponible-fondo);
@@ -1193,7 +1193,7 @@
 
 .a7-pantalla__marca {
   display: flex;
-  gap: 10px;
+  gap: 8px;
   padding: 0px 0px 24px 0px;
   align-items: center;
   box-sizing: border-box;
@@ -1229,13 +1229,12 @@
 
 .a7-pantalla__panel {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -1243,7 +1242,7 @@
   align-self: stretch;
   display: flex;
   gap: 8px;
-  padding: 10px 12px 10px 12px;
+  padding: 8px 12px 8px 12px;
   justify-content: space-between;
   align-items: center;
   box-sizing: border-box;
@@ -1265,7 +1264,7 @@
   align-self: stretch;
   display: flex;
   gap: 8px;
-  padding: 10px 12px 10px 12px;
+  padding: 8px 12px 8px 12px;
   justify-content: space-between;
   align-items: center;
   box-sizing: border-box;
@@ -1287,7 +1286,7 @@
   align-self: stretch;
   display: flex;
   gap: 8px;
-  padding: 10px 12px 10px 12px;
+  padding: 8px 12px 8px 12px;
   justify-content: space-between;
   align-items: center;
   box-sizing: border-box;
@@ -1307,7 +1306,7 @@
 
 .a7-pantalla__estado-2 {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--estado-pendiente-fondo);
@@ -1329,7 +1328,7 @@
   align-self: stretch;
   display: flex;
   gap: 8px;
-  padding: 10px 12px 10px 12px;
+  padding: 8px 12px 8px 12px;
   justify-content: space-between;
   align-items: center;
   box-sizing: border-box;

@@ -54,7 +54,7 @@ export default function Encabezado() {
         <Boton tipo="primario" href="/reservar" className="menu-celular__boton">Reservar una clase</Boton>
         <div className="menu-celular__contacto">
           <p className="menu-celular__frase">¡Que no te quede nada en el tintero!</p>
-          <p className="menu-celular__datos">WhatsApp · Instagram · Tandil</p>
+          <p className="menu-celular__datos">WhatsApp, Instagram, Tandil</p>
         </div>
       </div>
     </>

@@ -82,20 +82,19 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 16px;
   align-items: flex-start;
   box-sizing: border-box;
 }
 
 .pie__propuesta-2 {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -144,20 +143,19 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 16px;
   align-items: flex-start;
   box-sizing: border-box;
 }
 
 .pie__instituto-2 {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -206,20 +204,19 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 16px;
   align-items: flex-start;
   box-sizing: border-box;
 }
 
 .pie__contacto-2 {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -574,7 +571,7 @@
     flex-shrink: 0;
     min-width: 0;
     flex-direction: column;
-    gap: 14px;
+    gap: 16px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -582,13 +579,12 @@
   .pie__propuesta-4 {
     display: block;
     white-space: nowrap;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
   }
 
@@ -642,7 +638,7 @@
     flex-shrink: 0;
     min-width: 0;
     flex-direction: column;
-    gap: 14px;
+    gap: 16px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -650,13 +646,12 @@
   .pie__instituto-4 {
     display: block;
     white-space: nowrap;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
   }
 
@@ -710,7 +705,7 @@
     flex-shrink: 0;
     min-width: 0;
     flex-direction: column;
-    gap: 14px;
+    gap: 16px;
     align-items: flex-start;
     box-sizing: border-box;
   }
@@ -718,13 +713,12 @@
   .pie__contacto-4 {
     display: block;
     white-space: nowrap;
-    font-family: "Lexend Mega";
+    font-family: "Public Sans";
     font-weight: 500;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 1.3;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     color: var(--texto-secundario);
-    text-transform: uppercase;
     margin: 0;
   }
 
@@ -776,7 +770,7 @@
     padding: 16px 0px 0px 0px;
     justify-content: unset;
     flex-direction: column;
-    gap: 6px;
+    gap: 8px;
   }
 }
 

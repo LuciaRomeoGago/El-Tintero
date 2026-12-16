@@ -7,7 +7,7 @@ export default function NivelesHero({ nivel, elegir }) {
       <section className="p2-hero">
         <div className="p2-hero__renglones" />
         <div className="p2-hero__margen" />
-        <p className="p2-hero__niveles">NIVELES</p>
+        <p className="p2-hero__niveles">Niveles</p>
         <div className="p2-hero__t">
           <p className="p2-hero__de-la-primera-tabla">De la primera tabla</p>
         </div>

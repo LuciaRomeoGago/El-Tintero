@@ -16,7 +16,7 @@ export default function NivelTerciario() {
           </div>
           <div className="p2t-pila__texto">
             <div className="p2t-pila__t">
-              <p className="p2t-pila__terciario-e-ingreso">TERCIARIO E INGRESO</p>
+              <p className="p2t-pila__terciario-e-ingreso">Terciario e ingreso</p>
               <p className="p2t-pila__n03">03</p>
             </div>
             <p className="p2t-pila__parciales-finales-y-el-curso">Parciales, finales y el curso de ingreso.</p>
@@ -61,13 +61,13 @@ export default function NivelTerciario() {
             </div>
             <div className="p2t-pila__pie">
               <Boton tipo="primario" className="p2t-pila__boton">Ver clases de terciario</Boton>
-              <p className="p2t-pila__lun-a-sab-horarios-a-conveni">LUN A SÁB · HORARIOS A CONVENIR</p>
+              <p className="p2t-pila__lun-a-sab-horarios-a-conveni">LUN A SÁB, HORARIOS A CONVENIR</p>
             </div>
           </div>
         </div>
         <div className="p2t-pila__profes-terciario-e-ingreso">
           <div className="p2t-pila__encabezado">
-            <p className="p2t-pila__terciario-e-ingreso-2">QUIÉN TE ACOMPAÑA</p>
+            <p className="p2t-pila__terciario-e-ingreso-2">Quién te acompaña</p>
             <p className="p2t-pila__parciales-finales-y-el-curso-2">Los profes de terciario e ingreso.</p>
           </div>
           <div className="p2t-pila__tarjetas">
@@ -79,7 +79,7 @@ export default function NivelTerciario() {
                     <p className="p2t-pila__almendra-s-2">Almendra S.</p>
                   </div>
                   <div className="p2t-pila__container-3">
-                    <p className="p2t-pila__profesora-de-informatica-isfd-n-10">Profesora de Informática · ISFD N.° 10</p>
+                    <p className="p2t-pila__profesora-de-informatica-isfd-n-10">Profesora de Informática, ISFD N.° 10</p>
                   </div>
                 </div>
                 <p className="p2t-pila__clases-focalizadas-en-materias-2">Desarma cada ejercicio en pasos chicos y lo prueban en la compu en la misma clase. Acompaña la programación de las tecnicaturas y el ingreso a Sistemas.</p>
@@ -101,11 +101,11 @@ export default function NivelTerciario() {
                   </div>
                 </div>
                 <div className="p2t-pila__container-7">
-                  <p className="p2t-pila__lun-a-sab-horarios-a-conveni-2">MAR Y JUE · 18:00 A 21:00</p>
+                  <p className="p2t-pila__lun-a-sab-horarios-a-conveni-2">MAR Y JUE, 18:00 A 21:00</p>
                 </div>
                 <div className="p2t-pila__horizontalborder">
                   <div className="p2t-pila__container-8">
-                    <p className="p2t-pila__online-presencial">Online · Presencial</p>
+                    <p className="p2t-pila__online-presencial">Online, Presencial</p>
                   </div>
                 </div>
               </div>
@@ -118,7 +118,7 @@ export default function NivelTerciario() {
                     <p className="p2t-pila__chico-p-2">“Chico” P.</p>
                   </div>
                   <div className="p2t-pila__container-11">
-                    <p className="p2t-pila__lic-en-ciencias-politicas-unicen">Lic. en Ciencias Políticas · UNICEN</p>
+                    <p className="p2t-pila__lic-en-ciencias-politicas-unicen">Lic. en Ciencias Políticas, UNICEN</p>
                   </div>
                 </div>
                 <p className="p2t-pila__clases-focalizadas-en-materias-3">Prepara parciales y finales de sociales con esquemas y preguntas de examen reales. Ayuda a ordenar la bibliografía para llegar con todo leído.</p>
@@ -140,7 +140,7 @@ export default function NivelTerciario() {
                   </div>
                 </div>
                 <div className="p2t-pila__container-15">
-                  <p className="p2t-pila__lun-a-sab-horarios-a-conveni-3">LUN Y MIÉ · 17:00 A 20:00</p>
+                  <p className="p2t-pila__lun-a-sab-horarios-a-conveni-3">LUN Y MIÉ, 17:00 A 20:00</p>
                 </div>
                 <div className="p2t-pila__horizontalborder-2">
                   <div className="p2t-pila__container-16">
@@ -153,7 +153,7 @@ export default function NivelTerciario() {
         </div>
         <div className="p2t-pila__cierre">
           <div className="p2t-pila__t-4">
-            <p className="p2t-pila__proximo-paso">PRÓXIMO PASO</p>
+            <p className="p2t-pila__proximo-paso">Próximo paso</p>
             <p className="p2t-pila__reserva-una-clase-o-escribinos">Reservá una clase o escribinos.</p>
             <p className="p2t-pila__que-no-te-quede-nada-en-el-ti">¡Que no te quede nada en el tintero!</p>
           </div>

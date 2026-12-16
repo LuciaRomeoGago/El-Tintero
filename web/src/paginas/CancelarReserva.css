@@ -46,7 +46,7 @@
 
 .t2-cuerpo__listo {
   display: flex;
-  gap: 10px;
+  gap: 8px;
   align-items: center;
   box-sizing: border-box;
 }
@@ -92,8 +92,8 @@
   align-self: stretch;
   display: flex;
   flex-direction: column;
-  gap: 18px;
-  padding: 26px 26px 26px 26px;
+  gap: 16px;
+  padding: 24px 24px 24px 24px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -112,20 +112,19 @@
 
 .t2-cuerpo__tu-reserva {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
 .t2-cuerpo__insignia {
   display: flex;
-  gap: 6px;
-  padding: 5px 11px 5px 11px;
+  gap: 8px;
+  padding: 4px 12px 4px 12px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--estado-disponible-fondo);
@@ -194,7 +193,7 @@
   align-self: stretch;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
 }

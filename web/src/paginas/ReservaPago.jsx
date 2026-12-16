@@ -1,7 +1,9 @@
+import Trazo from "../componentes/Trazo.jsx";
 // Generado desde Figma (r5). Los cambios de diseño se hacen en Figma y se vuelve a generar.
 import A from "../componentes/A.jsx";
 import Boton from "../componentes/Boton.jsx";
 import "./ReservaPago.css";
+import Icono from "../componentes/Icono.jsx";
 
 export default function ReservaPago() {
   return (
@@ -12,21 +14,21 @@ export default function ReservaPago() {
         <div className="r5-pasos__pasos">
           <div className="r5-pasos__paso-1">
             <div className="r5-pasos__numero">
-              <p className="r5-pasos__x">✓</p>
+              <p className="r5-pasos__x"><Trazo forma="tilde" className="tilde-texto" /></p>
             </div>
             <p className="r5-pasos__que-necesitas">Qué necesitás</p>
           </div>
           <div className="r5-pasos__rectangle" />
           <div className="r5-pasos__paso-2">
             <div className="r5-pasos__numero-2">
-              <p className="r5-pasos__x-2">✓</p>
+              <p className="r5-pasos__x-2"><Trazo forma="tilde" className="tilde-texto" /></p>
             </div>
             <p className="r5-pasos__materia-y-modalidad">Materia y modalidad</p>
           </div>
           <div className="r5-pasos__rectangle-2" />
           <div className="r5-pasos__paso-3">
             <div className="r5-pasos__numero-3">
-              <p className="r5-pasos__x-3">✓</p>
+              <p className="r5-pasos__x-3"><Trazo forma="tilde" className="tilde-texto" /></p>
             </div>
             <p className="r5-pasos__horario">Horario</p>
           </div>
@@ -38,10 +40,10 @@ export default function ReservaPago() {
             <p className="r5-pasos__datos-y-sena">Datos y seña</p>
           </div>
         </div>
-        <p className="r5-pasos__reserva-sin-cuenta">RESERVA SIN CUENTA</p>
+        <p className="r5-pasos__reserva-sin-cuenta">Reserva sin cuenta</p>
         <div className="r5-pasos__t">
           <A href="/reservar/datos" className="r5-pasos__volver-2">← Volver</A>
-          <p className="r5-pasos__paso-4-de-4-datos-y-sena">PASO 4 DE 4</p>
+          <p className="r5-pasos__paso-4-de-4-datos-y-sena">Paso 4 de 4</p>
         </div>
         <div className="r5-pasos__progreso">
           <div className="r5-pasos__rectangle-4" />
@@ -70,7 +72,7 @@ export default function ReservaPago() {
               </div>
               <div className="r5-cuerpo__opcion-2">
                 <div className="r5-cuerpo__marca-2">
-                  <p className="r5-cuerpo__x">✓</p>
+                  <p className="r5-cuerpo__x"><Trazo forma="tilde" className="tilde-texto" /></p>
                 </div>
                 <div className="r5-cuerpo__textos-2">
                   <p className="r5-cuerpo__secundaria-2">Para otra persona</p>
@@ -125,7 +127,7 @@ export default function ReservaPago() {
           </div>
           <div className="r5-cuerpo__acepto">
             <div className="r5-cuerpo__casilla">
-              <p className="r5-cuerpo__x-2">✓</p>
+              <p className="r5-cuerpo__x-2"><Trazo forma="tilde" className="tilde-texto" /></p>
             </div>
             <p className="r5-cuerpo__lei-como-funciona-la-sena-el">Leí cómo funciona la seña: el 50% se paga ahora y el resto en el instituto el día de la clase.</p>
           </div>
@@ -133,11 +135,11 @@ export default function ReservaPago() {
         <div className="r5-cuerpo__lateral">
           <div className="r5-cuerpo__resumen-de-la-reserva">
             <div className="r5-cuerpo__arriba">
-              <p className="r5-cuerpo__tu-reserva">TU RESERVA</p>
+              <p className="r5-cuerpo__tu-reserva">Tu reserva</p>
             </div>
             <div className="r5-cuerpo__clase">
-              <p className="r5-cuerpo__matematica-2-ano">Matemática · 2.º año</p>
-              <p className="r5-cuerpo__mar-14-oct-17-00-presencia">MAR 14 OCT · 17:00 · PRESENCIAL · CAROLINA T.</p>
+              <p className="r5-cuerpo__matematica-2-ano">Matemática, 2.º año</p>
+              <ul className="datos-reserva"><li><Icono nombre="calendario" />Martes 14 de octubre, 17:00</li><li><Icono nombre="presencial" />Presencial, Chacabuco 1180</li><li><Icono nombre="docente" />Carolina T.</li></ul>
             </div>
             <div className="r5-cuerpo__rectangle" />
             <div className="r5-cuerpo__montos">
@@ -184,7 +186,7 @@ export default function ReservaPago() {
           </div>
           <div className="r5-cuerpo__opcion-4">
             <div className="r5-cuerpo__marca-4">
-              <p className="r5-cuerpo__x-3">✓</p>
+              <p className="r5-cuerpo__x-3"><Trazo forma="tilde" className="tilde-texto" /></p>
             </div>
             <div className="r5-cuerpo__textos-5">
               <p className="r5-cuerpo__secundaria-4">Para otra persona</p>
@@ -218,11 +220,11 @@ export default function ReservaPago() {
         </div>
         <div className="r5-cuerpo__resumen-de-la-reserva-2">
           <div className="r5-cuerpo__arriba-2">
-            <p className="r5-cuerpo__tu-reserva-2">TU RESERVA</p>
+            <p className="r5-cuerpo__tu-reserva-2">Tu reserva</p>
           </div>
           <div className="r5-cuerpo__clase-2">
-            <p className="r5-cuerpo__matematica-2-ano-2">Matemática · 2.º año</p>
-            <p className="r5-cuerpo__mar-14-oct-17-00-presencia-2">MAR 14 OCT · 17:00 · PRESENCIAL · CAROLINA T.</p>
+            <p className="r5-cuerpo__matematica-2-ano-2">Matemática, 2.º año</p>
+            <ul className="datos-reserva"><li><Icono nombre="calendario" />Martes 14 de octubre, 17:00</li><li><Icono nombre="presencial" />Presencial, Chacabuco 1180</li><li><Icono nombre="docente" />Carolina T.</li></ul>
           </div>
           <div className="r5-cuerpo__rectangle-2" />
           <div className="r5-cuerpo__montos-2">
@@ -251,7 +253,7 @@ export default function ReservaPago() {
         </div>
         <div className="r5-cuerpo__acepto-2">
           <div className="r5-cuerpo__casilla-2">
-            <p className="r5-cuerpo__x-4">✓</p>
+            <p className="r5-cuerpo__x-4"><Trazo forma="tilde" className="tilde-texto" /></p>
           </div>
           <p className="r5-cuerpo__el-50-se-paga-ahora-y-el-rest">El 50% se paga ahora y el resto en el instituto.</p>
         </div>
@@ -259,20 +261,20 @@ export default function ReservaPago() {
       <section className="r5-velo" />
       <section className="r5-pago">
         <div className="r5-pago__arriba">
-          <p className="r5-pago__pago-con-mercado-pago">PAGO CON MERCADO PAGO</p>
+          <p className="r5-pago__pago-con-mercado-pago">Pago con Mercado Pago</p>
           <A href="/reservar/datos" className="r5-pago__x">✕</A>
         </div>
         <div className="r5-pago__tirador">
           <div className="r5-pago__rectangle" />
         </div>
-        <p className="r5-pago__pago-con-mercado-pago-2">PAGO CON MERCADO PAGO</p>
+        <p className="r5-pago__pago-con-mercado-pago-2">Pago con Mercado Pago</p>
         <div className="r5-pago__demo">
           <p className="r5-pago__i">i</p>
           <p className="r5-pago__es-una-demo-de-portfolio-no-s">Es una demo de portfolio: no se cobra nada y no se piden datos de tarjeta.</p>
           <p className="r5-pago__demo-de-portfolio-no-se-cobra">Demo de portfolio: no se cobra nada ni se piden datos de tarjeta.</p>
         </div>
-        <p className="r5-pago__sena-matematica-2-ano">Seña · Matemática 2.º año</p>
-        <p className="r5-pago__mar-14-oct-17-00-carolina">MAR 14 OCT · 17:00 · CAROLINA T.</p>
+        <p className="r5-pago__sena-matematica-2-ano">Seña, Matemática 2.º año</p>
+        <p className="r5-pago__mar-14-oct-17-00-carolina">MAR 14 OCT, 17:00, CAROLINA T.</p>
         <div className="r5-pago__cuenta-regresiva">
           <div className="r5-pago__icono">
             <p className="r5-pago__x-2">!</p>

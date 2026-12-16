@@ -100,18 +100,18 @@ export default function Profesores() {
         </div>
       </section>
       <section className="p5-materias-en-movimiento">
-        <p className="p5-materias-en-movimiento__materias-que-acompanamos">MATERIAS QUE ACOMPAÑAMOS</p>
+        <p className="p5-materias-en-movimiento__materias-que-acompanamos">Materias que acompañamos</p>
         <div className="p5-materias-en-movimiento__pista">
           <p className="p5-materias-en-movimiento__matematica">Matemática</p>
-          <p className="p5-materias-en-movimiento__fisica">FÍSICA</p>
+          <p className="p5-materias-en-movimiento__fisica">Física</p>
           <p className="p5-materias-en-movimiento__lengua-y-literatura">Lengua y Literatura</p>
-          <p className="p5-materias-en-movimiento__ingles">INGLÉS</p>
+          <p className="p5-materias-en-movimiento__ingles">Inglés</p>
           <p className="p5-materias-en-movimiento__quimica">Química</p>
           <p className="p5-materias-en-movimiento__historia">Historia</p>
-          <p className="p5-materias-en-movimiento__geografia">GEOGRAFÍA</p>
+          <p className="p5-materias-en-movimiento__geografia">Geografía</p>
           <p className="p5-materias-en-movimiento__biologia">Biología</p>
           <p className="p5-materias-en-movimiento__derecho">Derecho</p>
-          <p className="p5-materias-en-movimiento__sociologia">SOCIOLOGÍA</p>
+          <p className="p5-materias-en-movimiento__sociologia">Sociología</p>
           <p className="p5-materias-en-movimiento__ciudadania">Ciudadanía</p>
           <p className="p5-materias-en-movimiento__tecnicas-de-estudio">Técnicas de estudio</p>
         </div>
@@ -275,7 +275,7 @@ export default function Profesores() {
                     <p className="p5-pila__laura-m">Laura M.</p>
                   </div>
                   <div className="p5-pila__container-15">
-                    <p className="p5-pila__maestra-de-educacion-primaria-isfd-n-10">Maestra de Educación Primaria · ISFD N.° 10</p>
+                    <p className="p5-pila__maestra-de-educacion-primaria-isfd-n-10">Maestra de Educación Primaria, ISFD N.° 10</p>
                   </div>
                 </div>
                 <div className="p5-pila__container-16">
@@ -310,7 +310,7 @@ export default function Profesores() {
                     <p className="p5-pila__pollo-s">“Pollo” S.</p>
                   </div>
                   <div className="p5-pila__container-23">
-                    <p className="p5-pila__lic-en-ciencias-biologicas-unicen">Lic. en Ciencias Biológicas · UNICEN</p>
+                    <p className="p5-pila__lic-en-ciencias-biologicas-unicen">Lic. en Ciencias Biológicas, UNICEN</p>
                   </div>
                 </div>
                 <div className="p5-pila__container-24">
@@ -328,11 +328,11 @@ export default function Profesores() {
                   </div>
                 </div>
                 <div className="p5-pila__container-27">
-                  <p className="p5-pila__secundaria-ingreso-a-veterinaria">Secundaria · Ingreso a Veterinaria</p>
+                  <p className="p5-pila__secundaria-ingreso-a-veterinaria">Secundaria, Ingreso a Veterinaria</p>
                 </div>
                 <div className="p5-pila__horizontalborder-2">
                   <div className="p5-pila__container-28">
-                    <p className="p5-pila__presencial-online">Presencial · Online</p>
+                    <p className="p5-pila__presencial-online">Presencial, Online</p>
                   </div>
                 </div>
               </div>
@@ -345,7 +345,7 @@ export default function Profesores() {
                     <p className="p5-pila__carolina-t">Carolina T.</p>
                   </div>
                   <div className="p5-pila__container-31">
-                    <p className="p5-pila__profesora-de-matematica-isfd-n-10">Profesora de Matemática · ISFD N.° 10</p>
+                    <p className="p5-pila__profesora-de-matematica-isfd-n-10">Profesora de Matemática, ISFD N.° 10</p>
                   </div>
                 </div>
                 <div className="p5-pila__container-32">
@@ -363,11 +363,11 @@ export default function Profesores() {
                   </div>
                 </div>
                 <div className="p5-pila__container-35">
-                  <p className="p5-pila__secundaria-ingreso">Secundaria · Ingreso</p>
+                  <p className="p5-pila__secundaria-ingreso">Secundaria, Ingreso</p>
                 </div>
                 <div className="p5-pila__horizontalborder-3">
                   <div className="p5-pila__container-36">
-                    <p className="p5-pila__presencial-online-2">Presencial · Online</p>
+                    <p className="p5-pila__presencial-online-2">Presencial, Online</p>
                   </div>
                 </div>
               </div>
@@ -380,7 +380,7 @@ export default function Profesores() {
                     <p className="p5-pila__fausto-i">Fausto I.</p>
                   </div>
                   <div className="p5-pila__container-39">
-                    <p className="p5-pila__maestro-de-educacion-primaria-isfd-n-166">Maestro de Educación Primaria · ISFD N.° 166</p>
+                    <p className="p5-pila__maestro-de-educacion-primaria-isfd-n-166">Maestro de Educación Primaria, ISFD N.° 166</p>
                   </div>
                 </div>
                 <div className="p5-pila__container-40">
@@ -415,7 +415,7 @@ export default function Profesores() {
                     <p className="p5-pila__almendra-s">Almendra S.</p>
                   </div>
                   <div className="p5-pila__container-47">
-                    <p className="p5-pila__profesora-de-informatica-isfd-n-10">Profesora de Informática · ISFD N.° 10</p>
+                    <p className="p5-pila__profesora-de-informatica-isfd-n-10">Profesora de Informática, ISFD N.° 10</p>
                   </div>
                 </div>
                 <div className="p5-pila__container-48">
@@ -433,11 +433,11 @@ export default function Profesores() {
                   </div>
                 </div>
                 <div className="p5-pila__container-51">
-                  <p className="p5-pila__terciario-ingreso-a-sistemas">Terciario · Ingreso a Sistemas</p>
+                  <p className="p5-pila__terciario-ingreso-a-sistemas">Terciario, Ingreso a Sistemas</p>
                 </div>
                 <div className="p5-pila__horizontalborder-5">
                   <div className="p5-pila__container-52">
-                    <p className="p5-pila__online-presencial">Online · Presencial</p>
+                    <p className="p5-pila__online-presencial">Online, Presencial</p>
                   </div>
                 </div>
               </div>
@@ -450,7 +450,7 @@ export default function Profesores() {
                     <p className="p5-pila__chico-p">“Chico” P.</p>
                   </div>
                   <div className="p5-pila__container-55">
-                    <p className="p5-pila__lic-en-ciencias-politicas-unicen">Lic. en Ciencias Políticas · UNICEN</p>
+                    <p className="p5-pila__lic-en-ciencias-politicas-unicen">Lic. en Ciencias Políticas, UNICEN</p>
                   </div>
                 </div>
                 <div className="p5-pila__container-56">
@@ -468,7 +468,7 @@ export default function Profesores() {
                   </div>
                 </div>
                 <div className="p5-pila__container-59">
-                  <p className="p5-pila__terciario-ingreso">Terciario · Ingreso</p>
+                  <p className="p5-pila__terciario-ingreso">Terciario, Ingreso</p>
                 </div>
                 <div className="p5-pila__horizontalborder-6">
                   <div className="p5-pila__container-60">
@@ -510,7 +510,7 @@ export default function Profesores() {
                 <div className="p5-pila__container-67">
                   <p className="p5-pila__strong-14-2">14</p>
                   <div className="p5-pila__container-68">
-                    <p className="p5-pila__anos-ensenando-6-en-el-tintero">años enseñando · <br /><span className="p5-pila__anos-ensenando-6-en-el-tintero-s1">6</span>  en El Tintero</p>
+                    <p className="p5-pila__anos-ensenando-6-en-el-tintero">años enseñando, <br /><span className="p5-pila__anos-ensenando-6-en-el-tintero-s1">6</span>  en El Tintero</p>
                   </div>
                 </div>
                 <div className="p5-pila__container-69">
@@ -606,8 +606,8 @@ export default function Profesores() {
                   <div className="p5-pila__container-79">
                     <div className="p5-pila__border">
                       <div className="p5-pila__paragraph">
-                        <p className="p5-pila__matematica-2-ano-grupo">Matemática · 2.º año · Grupo</p>
-                        <p className="p5-pila__martes-14-10-17-00-a-18-00-presencial">Martes 14/10 · 17:00 a 18:00 · Presencial</p>
+                        <p className="p5-pila__matematica-2-ano-grupo">Matemática, 2.º año, Grupo</p>
+                        <p className="p5-pila__martes-14-10-17-00-a-18-00-presencial">Martes 14/10, 17:00 a 18:00, Presencial</p>
                       </div>
                       <div className="p5-pila__background-8">
                         <p className="p5-pila__quedan-3-de-6">Quedan 3 de 6</p>
@@ -615,8 +615,8 @@ export default function Profesores() {
                     </div>
                     <div className="p5-pila__border-2">
                       <div className="p5-pila__paragraph-2">
-                        <p className="p5-pila__fisica-5-ano-individual">Física · 5.º año · Individual</p>
-                        <p className="p5-pila__miercoles-15-10-18-30-a-19-30-online">Miércoles 15/10 · 18:30 a 19:30 · Online</p>
+                        <p className="p5-pila__fisica-5-ano-individual">Física, 5.º año, Individual</p>
+                        <p className="p5-pila__miercoles-15-10-18-30-a-19-30-online">Miércoles 15/10, 18:30 a 19:30, Online</p>
                       </div>
                       <div className="p5-pila__background-9">
                         <p className="p5-pila__n1-lugar">1 lugar</p>
@@ -624,8 +624,8 @@ export default function Profesores() {
                     </div>
                     <div className="p5-pila__border-3">
                       <div className="p5-pila__paragraph-3">
-                        <p className="p5-pila__matematica-ingreso-grupo">Matemática · Ingreso · Grupo</p>
-                        <p className="p5-pila__jueves-16-10-16-00-a-17-30-online">Jueves 16/10 · 16:00 a 17:30 · Online</p>
+                        <p className="p5-pila__matematica-ingreso-grupo">Matemática, Ingreso, Grupo</p>
+                        <p className="p5-pila__jueves-16-10-16-00-a-17-30-online">Jueves 16/10, 16:00 a 17:30, Online</p>
                       </div>
                       <div className="p5-pila__background-10">
                         <p className="p5-pila__quedan-5-de-6">Quedan 5 de 6</p>
@@ -725,7 +725,7 @@ export default function Profesores() {
                   <p className="p5-pila__laura-m-2">Laura M.</p>
                 </div>
                 <div className="p5-pila__container-94">
-                  <p className="p5-pila__maestra-de-educacion-primaria-isfd-n-10-2">Maestra de Educación Primaria · ISFD N.° 10</p>
+                  <p className="p5-pila__maestra-de-educacion-primaria-isfd-n-10-2">Maestra de Educación Primaria, ISFD N.° 10</p>
                 </div>
               </div>
               <div className="p5-pila__container-95">
@@ -760,7 +760,7 @@ export default function Profesores() {
                   <p className="p5-pila__pollo-s-2">“Pollo” S.</p>
                 </div>
                 <div className="p5-pila__container-102">
-                  <p className="p5-pila__lic-en-ciencias-biologicas-unicen-2">Lic. en Ciencias Biológicas · UNICEN</p>
+                  <p className="p5-pila__lic-en-ciencias-biologicas-unicen-2">Lic. en Ciencias Biológicas, UNICEN</p>
                 </div>
               </div>
               <div className="p5-pila__container-103">
@@ -778,11 +778,11 @@ export default function Profesores() {
                 </div>
               </div>
               <div className="p5-pila__container-106">
-                <p className="p5-pila__secundaria-ingreso-a-veterinaria-2">Secundaria · Ingreso a Veterinaria</p>
+                <p className="p5-pila__secundaria-ingreso-a-veterinaria-2">Secundaria, Ingreso a Veterinaria</p>
               </div>
               <div className="p5-pila__horizontalborder-8">
                 <div className="p5-pila__container-107">
-                  <p className="p5-pila__presencial-online-3">Presencial · Online</p>
+                  <p className="p5-pila__presencial-online-3">Presencial, Online</p>
                 </div>
               </div>
             </div>
@@ -795,7 +795,7 @@ export default function Profesores() {
                   <p className="p5-pila__carolina-t-3">Carolina T.</p>
                 </div>
                 <div className="p5-pila__container-110">
-                  <p className="p5-pila__profesora-de-matematica-isfd-n-10-2">Profesora de Matemática · ISFD N.° 10</p>
+                  <p className="p5-pila__profesora-de-matematica-isfd-n-10-2">Profesora de Matemática, ISFD N.° 10</p>
                 </div>
               </div>
               <div className="p5-pila__container-111">
@@ -813,11 +813,11 @@ export default function Profesores() {
                 </div>
               </div>
               <div className="p5-pila__container-114">
-                <p className="p5-pila__secundaria-ingreso-2">Secundaria · Ingreso</p>
+                <p className="p5-pila__secundaria-ingreso-2">Secundaria, Ingreso</p>
               </div>
               <div className="p5-pila__horizontalborder-9">
                 <div className="p5-pila__container-115">
-                  <p className="p5-pila__presencial-online-4">Presencial · Online</p>
+                  <p className="p5-pila__presencial-online-4">Presencial, Online</p>
                 </div>
               </div>
             </div>
@@ -830,7 +830,7 @@ export default function Profesores() {
                   <p className="p5-pila__fausto-i-2">Fausto I.</p>
                 </div>
                 <div className="p5-pila__container-118">
-                  <p className="p5-pila__maestro-de-educacion-primaria-isfd-n-166-2">Maestro de Educación Primaria · ISFD N.° 166</p>
+                  <p className="p5-pila__maestro-de-educacion-primaria-isfd-n-166-2">Maestro de Educación Primaria, ISFD N.° 166</p>
                 </div>
               </div>
               <div className="p5-pila__container-119">
@@ -865,7 +865,7 @@ export default function Profesores() {
                   <p className="p5-pila__almendra-s-2">Almendra S.</p>
                 </div>
                 <div className="p5-pila__container-126">
-                  <p className="p5-pila__profesora-de-informatica-isfd-n-10-2">Profesora de Informática · ISFD N.° 10</p>
+                  <p className="p5-pila__profesora-de-informatica-isfd-n-10-2">Profesora de Informática, ISFD N.° 10</p>
                 </div>
               </div>
               <div className="p5-pila__container-127">
@@ -883,11 +883,11 @@ export default function Profesores() {
                 </div>
               </div>
               <div className="p5-pila__container-130">
-                <p className="p5-pila__terciario-ingreso-a-sistemas-2">Terciario · Ingreso a Sistemas</p>
+                <p className="p5-pila__terciario-ingreso-a-sistemas-2">Terciario, Ingreso a Sistemas</p>
               </div>
               <div className="p5-pila__horizontalborder-11">
                 <div className="p5-pila__container-131">
-                  <p className="p5-pila__online-presencial-2">Online · Presencial</p>
+                  <p className="p5-pila__online-presencial-2">Online, Presencial</p>
                 </div>
               </div>
             </div>
@@ -900,7 +900,7 @@ export default function Profesores() {
                   <p className="p5-pila__chico-p-2">“Chico” P.</p>
                 </div>
                 <div className="p5-pila__container-134">
-                  <p className="p5-pila__lic-en-ciencias-politicas-unicen-2">Lic. en Ciencias Políticas · UNICEN</p>
+                  <p className="p5-pila__lic-en-ciencias-politicas-unicen-2">Lic. en Ciencias Políticas, UNICEN</p>
                 </div>
               </div>
               <div className="p5-pila__container-135">
@@ -918,7 +918,7 @@ export default function Profesores() {
                 </div>
               </div>
               <div className="p5-pila__container-138">
-                <p className="p5-pila__terciario-ingreso-2">Terciario · Ingreso</p>
+                <p className="p5-pila__terciario-ingreso-2">Terciario, Ingreso</p>
               </div>
               <div className="p5-pila__horizontalborder-12">
                 <div className="p5-pila__container-139">
@@ -1055,7 +1055,7 @@ export default function Profesores() {
               <div className="p5-section-2__container-7">
                 <p className="p5-section-2__strong-14">14</p>
                 <div className="p5-section-2__container-8">
-                  <p className="p5-section-2__anos-ensenando-6-en-el-tintero">años enseñando · 6 en El Tintero</p>
+                  <p className="p5-section-2__anos-ensenando-6-en-el-tintero">años enseñando, 6 en El Tintero</p>
                 </div>
               </div>
               <div className="p5-section-2__container-9">
@@ -1151,9 +1151,9 @@ export default function Profesores() {
                 <div className="p5-section-2__container-19">
                   <div className="p5-section-2__border">
                     <div className="p5-section-2__paragraph">
-                      <p className="p5-section-2__matematica-2-ano-grupo">Matemática · 2.º<br />año · Grupo</p>
-                      <p className="p5-section-2__martes-14-10-17-00-a">Martes 14/10 · 17:00 a</p>
-                      <p className="p5-section-2__n18-00-presencial">18:00 · Presencial</p>
+                      <p className="p5-section-2__matematica-2-ano-grupo">Matemática, 2.º<br />año, Grupo</p>
+                      <p className="p5-section-2__martes-14-10-17-00-a">Martes 14/10, 17:00 a</p>
+                      <p className="p5-section-2__n18-00-presencial">18:00, Presencial</p>
                     </div>
                     <div className="p5-section-2__background-2">
                       <p className="p5-section-2__quedan-3-de-6">Quedan 3 de 6</p>
@@ -1161,9 +1161,9 @@ export default function Profesores() {
                   </div>
                   <div className="p5-section-2__border-2">
                     <div className="p5-section-2__paragraph-2">
-                      <p className="p5-section-2__fisica-5-ano-individual">Física · 5.º año · Individual</p>
-                      <p className="p5-section-2__miercoles-15-10-18-30-a-19-30">Miércoles 15/10 · 18:30 a 19:30</p>
-                      <p className="p5-section-2__online-2">· Online</p>
+                      <p className="p5-section-2__fisica-5-ano-individual">Física, 5.º año, Individual</p>
+                      <p className="p5-section-2__miercoles-15-10-18-30-a-19-30">Miércoles 15/10, 18:30 a 19:30</p>
+                      <p className="p5-section-2__online-2">Online</p>
                     </div>
                     <div className="p5-section-2__background-3">
                       <p className="p5-section-2__n1-lugar">1 lugar</p>
@@ -1171,9 +1171,9 @@ export default function Profesores() {
                   </div>
                   <div className="p5-section-2__border-3">
                     <div className="p5-section-2__paragraph-3">
-                      <p className="p5-section-2__matematica-ingreso-grupo">Matemática ·<br />Ingreso · Grupo</p>
-                      <p className="p5-section-2__jueves-16-10-16-00-a">Jueves 16/10 · 16:00 a</p>
-                      <p className="p5-section-2__n17-30-online">17:30 · Online</p>
+                      <p className="p5-section-2__matematica-ingreso-grupo">Matemática,<br />Ingreso, Grupo</p>
+                      <p className="p5-section-2__jueves-16-10-16-00-a">Jueves 16/10, 16:00 a</p>
+                      <p className="p5-section-2__n17-30-online">17:30, Online</p>
                     </div>
                     <div className="p5-section-2__background-4">
                       <p className="p5-section-2__quedan-5-de-6">Quedan 5 de 6</p>

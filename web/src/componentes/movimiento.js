@@ -72,45 +72,6 @@ export function activarMovimiento(raiz) {
   q(raiz, "[class*='__resaltador']").forEach((el) => observar(el, "mov-resaltador", false));
   cambios.forEach((f) => f());
 
-  // Cinta de materias: se duplica el contenido para que la vuelta no tenga corte
-  q(raiz, "[class*='__pista']").forEach((pista) => {
-    if (pista.dataset.mov) return;
-    pista.dataset.mov = "1";
-    [...pista.children].forEach((c) => { const d = c.cloneNode(true); d.setAttribute("aria-hidden", "true"); pista.appendChild(d); });
-    pista.classList.add("mov-pista");
-  });
-
-  // Gotas de tinta del hero
-  q(raiz, "[class*='__gota']").filter(visible).forEach((g, i) => { g.classList.add("mov-gota"); g.style.animationDelay = `${i * 0.12}s`; });
-
-  // Fichas: entran giradas; después solo ellas siguen suave al mouse (el logo queda quieto)
-  // (en las otras páginas, las polaroids y fotos del hero hacen de papelitos)
-  const fichas = q(raiz, "[class*='__ficha'], main > section:first-child [class*='__polaroid'], main > section:first-child [class*='__figure']").filter((e) => visible(e) && !e.parentElement.closest("[class*='__polaroid'], [class*='__figure']"));
-  fichas.forEach((f, i) => { f.classList.add("mov-ficha"); f.style.animationDelay = `${0.6 + i * 0.12}s`; });
-  if (fichas.length) {
-    const mover = (e) => {
-      const x = e.clientX / window.innerWidth - 0.5, y = e.clientY / window.innerHeight - 0.5;
-      fichas.forEach((f, i) => { const k = 10 + (i % 3) * 6; f.style.translate = `${(x * k).toFixed(1)}px ${(y * k).toFixed(1)}px`; });
-    };
-    window.addEventListener("mousemove", mover, { passive: true });
-    limpiar.push(() => window.removeEventListener("mousemove", mover));
-  }
-
-  // Notas de la cartelera, escalonadas
-  q(raiz, "[class*='__notas']").forEach((grupo) => {
-    const notas = q(grupo, ":scope > [class*='__nota-adhesiva']").filter(visible);
-    notas.forEach((n, i) => { n.style.transitionDelay = `${i * 0.08}s, ${i * 0.08}s, 0s`; n.classList.add("mov-nota"); });
-    if (!notas.length) return;
-    const g = new IntersectionObserver(([e]) => { if (e.isIntersecting) { notas.forEach((n) => n.classList.add("visto")); g.disconnect(); } }, { rootMargin: "0px 0px -8% 0px" });
-    g.observe(grupo); limpiar.push(() => g.disconnect());
-  });
-
-  // Puntito que late (insignias de "hay lugar")
-  q(raiz, "[class*='__insignia'] [class*='__punto'], [class*='__hay-lugares'] [class*='__punto']").forEach((p) => p.classList.add("mov-late"));
-
-  // Tarjetas que se levantan
-  q(raiz, "[class*='__tarjeta-de-clase'], [class*='__polaroid-']").forEach((t) => { if (getComputedStyle(t).position !== "absolute") t.classList.add("mov-levanta"); });
-
   // Números que cuentan (1,2 s)
   q(raiz, "[class*='numeros'] p, main > section:first-child p").forEach((p) => {
     const m = p.textContent.trim().match(/^(\d+)(%?)$/);
@@ -125,26 +86,6 @@ export function activarMovimiento(raiz) {
       requestAnimationFrame(paso);
     }, { once: true });
     io.observe(p);
-  });
-
-  // Mazo de clases: cada 4 s la de adelante pasa al fondo del mazo (queda detrás enseguida, sin transparencias) y las otras avanzan
-  q(raiz, "[class*='__visual']").forEach((v) => {
-    const cartas = q(v, ":scope > [class*='__tarjeta-de-clase']");
-    if (cartas.length < 3 || !visible(v)) return;
-    // cada lugar del mazo tiene su posición, tamaño y transparencia (las de atrás asoman apenas): la carta toma los del lugar al que va
-    const props = ["left", "top", "width", "height", "opacity", "transform", "boxShadow"];
-    const lugares = cartas.map((c) => { const cs = getComputedStyle(c); return Object.fromEntries(props.map((p) => [p, cs[p]])); });
-    v.classList.add("mov-mazo");
-    const n = cartas.length; let k = 0;
-    const rotar = () => {
-      k = (k + 1) % n;
-      cartas.forEach((c, j) => { const l = (j + k) % n; c.style.zIndex = l; Object.assign(c.style, lugares[l]); });
-    };
-    // solo gira mientras se ve: fuera de pantalla no gasta (mueve posición y tamaño, que recalculan la página)
-    let id = null;
-    const ojo = new IntersectionObserver(([e]) => { if (e.isIntersecting && !id) id = setInterval(rotar, 4000); else if (!e.isIntersecting && id) { clearInterval(id); id = null; } });
-    ojo.observe(v);
-    limpiar.push(() => { ojo.disconnect(); clearInterval(id); });
   });
 
   // Hojas apiladas: en escritorio cada hoja queda pegada abajo del encabezado mientras pasa la siguiente

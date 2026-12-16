@@ -55,7 +55,7 @@
 .a8-pantalla__t {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
   overflow: hidden;
@@ -128,7 +128,7 @@
 .a8-pantalla__caja {
   align-self: stretch;
   display: flex;
-  padding: 15px 16px 15px 16px;
+  padding: 16px 16px 16px 16px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -169,7 +169,7 @@
 .a8-pantalla__caja-2 {
   align-self: stretch;
   display: flex;
-  padding: 15px 16px 15px 16px;
+  padding: 16px 16px 16px 16px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -219,7 +219,7 @@
 .a8-pantalla__caja-3 {
   align-self: stretch;
   display: flex;
-  padding: 15px 16px 15px 16px;
+  padding: 16px 16px 16px 16px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -260,7 +260,7 @@
 .a8-pantalla__caja-4 {
   align-self: stretch;
   display: flex;
-  padding: 15px 16px 15px 16px;
+  padding: 16px 16px 16px 16px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -310,7 +310,7 @@
 .a8-pantalla__caja-5 {
   align-self: stretch;
   display: flex;
-  padding: 15px 16px 15px 16px;
+  padding: 16px 16px 16px 16px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -351,7 +351,7 @@
 .a8-pantalla__caja-6 {
   align-self: stretch;
   display: flex;
-  padding: 15px 16px 15px 16px;
+  padding: 16px 16px 16px 16px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -401,7 +401,7 @@
 .a8-pantalla__caja-7 {
   align-self: stretch;
   display: flex;
-  padding: 15px 16px 15px 16px;
+  padding: 16px 16px 16px 16px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -442,7 +442,7 @@
 .a8-pantalla__caja-8 {
   align-self: stretch;
   display: flex;
-  padding: 15px 16px 15px 16px;
+  padding: 16px 16px 16px 16px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -492,7 +492,7 @@
 .a8-pantalla__caja-9 {
   align-self: stretch;
   display: flex;
-  padding: 15px 16px 15px 16px;
+  padding: 16px 16px 16px 16px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -552,7 +552,7 @@
 .a8-pantalla__caja-10 {
   align-self: stretch;
   display: flex;
-  padding: 15px 16px 15px 16px;
+  padding: 16px 16px 16px 16px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -583,8 +583,8 @@
 .a8-pantalla__aviso {
   align-self: stretch;
   display: flex;
-  gap: 14px;
-  padding: 16px 18px 16px 18px;
+  gap: 16px;
+  padding: 16px 16px 16px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--apoyo-celeste);
@@ -681,13 +681,12 @@
 
 .a8-pantalla__asi-lo-ve-una-familia {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -707,7 +706,7 @@
   align-self: stretch;
   height: 240px;
   display: flex;
-  padding: 200.81px 14px 14px 14px;
+  padding: 200px 16px 16px 16px;
   align-items: flex-end;
   box-sizing: border-box;
   background-color: #F1EEE7;
@@ -718,8 +717,8 @@
   align-self: stretch;
   display: flex;
   flex-direction: column;
-  gap: 14px;
-  padding: 23px 24px 24px 24px;
+  gap: 16px;
+  padding: 24px 24px 24px 24px;
   align-items: flex-start;
   box-sizing: border-box;
 }
@@ -728,7 +727,7 @@
   align-self: stretch;
   display: flex;
   flex-direction: column;
-  gap: 3px;
+  gap: 4px;
   align-items: flex-start;
   box-sizing: border-box;
 }
@@ -830,7 +829,7 @@
 .a8-pantalla__background-border {
   height: 30px;
   display: flex;
-  padding: 2.92px 12px 4.08px 12px;
+  padding: 4px 12px 4px 12px;
   align-items: center;
   box-sizing: border-box;
   background-color: #F5F2ED;
@@ -851,7 +850,7 @@
 .a8-pantalla__background-border-2 {
   height: 30px;
   display: flex;
-  padding: 2.92px 12px 4.08px 12px;
+  padding: 4px 12px 4px 12px;
   align-items: center;
   box-sizing: border-box;
   background-color: #F5F2ED;
@@ -894,7 +893,7 @@
 .a8-pantalla__horizontalborder {
   align-self: stretch;
   display: flex;
-  gap: 146.85px;
+  gap: 148px;
   padding: 16px 0px 0px 0px;
   justify-content: space-between;
   align-items: center;
@@ -937,7 +936,7 @@
 
 .a8-pantalla__marca {
   display: flex;
-  gap: 10px;
+  gap: 8px;
   padding: 0px 0px 24px 0px;
   align-items: center;
   box-sizing: border-box;
@@ -973,13 +972,12 @@
 
 .a8-pantalla__panel {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -987,7 +985,7 @@
   align-self: stretch;
   display: flex;
   gap: 8px;
-  padding: 10px 12px 10px 12px;
+  padding: 8px 12px 8px 12px;
   justify-content: space-between;
   align-items: center;
   box-sizing: border-box;
@@ -1009,7 +1007,7 @@
   align-self: stretch;
   display: flex;
   gap: 8px;
-  padding: 10px 12px 10px 12px;
+  padding: 8px 12px 8px 12px;
   justify-content: space-between;
   align-items: center;
   box-sizing: border-box;
@@ -1031,7 +1029,7 @@
   align-self: stretch;
   display: flex;
   gap: 8px;
-  padding: 10px 12px 10px 12px;
+  padding: 8px 12px 8px 12px;
   justify-content: space-between;
   align-items: center;
   box-sizing: border-box;
@@ -1051,7 +1049,7 @@
 
 .a8-pantalla__estado-2 {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--estado-pendiente-fondo);
@@ -1073,7 +1071,7 @@
   align-self: stretch;
   display: flex;
   gap: 8px;
-  padding: 10px 12px 10px 12px;
+  padding: 8px 12px 8px 12px;
   justify-content: space-between;
   align-items: center;
   box-sizing: border-box;

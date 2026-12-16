@@ -55,7 +55,7 @@
 .a6-pantalla__t {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
   overflow: hidden;
@@ -63,13 +63,12 @@
 
 .a6-pantalla__reserva-0417 {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -86,8 +85,8 @@
 
 .a6-pantalla__insignia {
   display: flex;
-  gap: 6px;
-  padding: 5px 11px 5px 11px;
+  gap: 8px;
+  padding: 4px 12px 4px 12px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--estado-disponible-fondo);
@@ -153,7 +152,7 @@
   align-self: stretch;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 16px;
   padding: 24px 24px 24px 24px;
   align-items: flex-start;
   box-sizing: border-box;
@@ -176,13 +175,12 @@
   width: 140px;
   flex-shrink: 1;
   min-width: 0;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
   white-space: nowrap;
 }
@@ -212,13 +210,12 @@
   width: 140px;
   flex-shrink: 1;
   min-width: 0;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
   white-space: nowrap;
 }
@@ -248,13 +245,12 @@
   width: 140px;
   flex-shrink: 1;
   min-width: 0;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
   white-space: nowrap;
 }
@@ -284,13 +280,12 @@
   width: 140px;
   flex-shrink: 1;
   min-width: 0;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
   white-space: nowrap;
 }
@@ -320,13 +315,12 @@
   width: 140px;
   flex-shrink: 1;
   min-width: 0;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
   white-space: nowrap;
 }
@@ -474,7 +468,7 @@
   align-self: stretch;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 16px;
   padding: 24px 24px 24px 24px;
   align-items: flex-start;
   box-sizing: border-box;
@@ -555,7 +549,7 @@
 
 .a6-pantalla__estado-entregado {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--estado-disponible-fondo);
@@ -577,7 +571,7 @@
   align-self: stretch;
   display: flex;
   flex-direction: column;
-  padding: 14px 14px 14px 14px;
+  padding: 16px 16px 16px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -628,7 +622,7 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 16px;
   padding: 24px 24px 24px 24px;
   align-items: flex-start;
   box-sizing: border-box;
@@ -832,7 +826,7 @@
 
 .a6-pantalla__marca {
   display: flex;
-  gap: 10px;
+  gap: 8px;
   padding: 0px 0px 24px 0px;
   align-items: center;
   box-sizing: border-box;
@@ -868,13 +862,12 @@
 
 .a6-pantalla__panel {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -882,7 +875,7 @@
   align-self: stretch;
   display: flex;
   gap: 8px;
-  padding: 10px 12px 10px 12px;
+  padding: 8px 12px 8px 12px;
   justify-content: space-between;
   align-items: center;
   box-sizing: border-box;
@@ -904,7 +897,7 @@
   align-self: stretch;
   display: flex;
   gap: 8px;
-  padding: 10px 12px 10px 12px;
+  padding: 8px 12px 8px 12px;
   justify-content: space-between;
   align-items: center;
   box-sizing: border-box;
@@ -926,7 +919,7 @@
   align-self: stretch;
   display: flex;
   gap: 8px;
-  padding: 10px 12px 10px 12px;
+  padding: 8px 12px 8px 12px;
   justify-content: space-between;
   align-items: center;
   box-sizing: border-box;
@@ -947,7 +940,7 @@
 
 .a6-pantalla__estado-2 {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--estado-pendiente-fondo);
@@ -969,7 +962,7 @@
   align-self: stretch;
   display: flex;
   gap: 8px;
-  padding: 10px 12px 10px 12px;
+  padding: 8px 12px 8px 12px;
   justify-content: space-between;
   align-items: center;
   box-sizing: border-box;

@@ -41,7 +41,7 @@ export default function PanelReservasDia() {
               <p className="a5d-pantalla__todas">Todas</p>
             </div>
             <div className="a5d-pantalla__filtro-esperando-pago-2">
-              <p className="a5d-pantalla__esperando-pago-0">Esperando pago · 0</p>
+              <p className="a5d-pantalla__esperando-pago-0">Esperando pago, 0</p>
             </div>
             <div className="a5d-pantalla__filtro-confirmadas">
               <p className="a5d-pantalla__confirmadas">Confirmadas</p>
@@ -60,19 +60,19 @@ export default function PanelReservasDia() {
           <div className="a5d-pantalla__tabla">
             <div className="a5d-pantalla__encabezado-de-tabla">
               <div className="a5d-pantalla__celda">
-                <p className="a5d-pantalla__estudiante">ESTUDIANTE</p>
+                <p className="a5d-pantalla__estudiante">Estudiante</p>
               </div>
               <div className="a5d-pantalla__celda-2">
-                <p className="a5d-pantalla__clase">CLASE</p>
+                <p className="a5d-pantalla__clase">Clase</p>
               </div>
               <div className="a5d-pantalla__celda-3">
-                <p className="a5d-pantalla__sena">SEÑA</p>
+                <p className="a5d-pantalla__sena">Seña</p>
               </div>
               <div className="a5d-pantalla__celda-4">
-                <p className="a5d-pantalla__saldo">SALDO</p>
+                <p className="a5d-pantalla__saldo">Saldo</p>
               </div>
               <div className="a5d-pantalla__celda-5">
-                <p className="a5d-pantalla__reserva">RESERVA</p>
+                <p className="a5d-pantalla__reserva">Reserva</p>
               </div>
               <div className="a5d-pantalla__celda-6" />
             </div>
@@ -83,11 +83,11 @@ export default function PanelReservasDia() {
             <div className="a5d-pantalla__fila">
               <div className="a5d-pantalla__celda-7">
                 <p className="a5d-pantalla__sol-ibarra">Sol Ibarra</p>
-                <p className="a5d-pantalla__gabriela-ibarra-whatsapp">Gabriela Ibarra · WhatsApp</p>
+                <p className="a5d-pantalla__gabriela-ibarra-whatsapp">Gabriela Ibarra, WhatsApp</p>
               </div>
               <div className="a5d-pantalla__celda-8">
-                <p className="a5d-pantalla__tareas-y-carpetas-4-grado">Tareas y carpetas · 4.º grado</p>
-                <p className="a5d-pantalla__mar-14-10-16-00">Mar 14/10 · 16:00</p>
+                <p className="a5d-pantalla__tareas-y-carpetas-4-grado">Tareas y carpetas, 4.º grado</p>
+                <p className="a5d-pantalla__mar-14-10-16-00">Mar 14/10, 16:00</p>
               </div>
               <div className="a5d-pantalla__celda-9">
                 <div className="a5d-pantalla__estado-aprobada">
@@ -112,11 +112,11 @@ export default function PanelReservasDia() {
             <div className="a5d-pantalla__fila-2">
               <div className="a5d-pantalla__celda-13">
                 <p className="a5d-pantalla__juli-rios">Juli Ríos</p>
-                <p className="a5d-pantalla__ana-rios-whatsapp">Ana Ríos · WhatsApp</p>
+                <p className="a5d-pantalla__ana-rios-whatsapp">Ana Ríos, WhatsApp</p>
               </div>
               <div className="a5d-pantalla__celda-14">
-                <p className="a5d-pantalla__matematica-2-ano">Matemática · 2.º año</p>
-                <p className="a5d-pantalla__mar-14-10-17-00">Mar 14/10 · 17:00</p>
+                <p className="a5d-pantalla__matematica-2-ano">Matemática, 2.º año</p>
+                <p className="a5d-pantalla__mar-14-10-17-00">Mar 14/10, 17:00</p>
               </div>
               <div className="a5d-pantalla__celda-15">
                 <div className="a5d-pantalla__estado-aprobada-2">
@@ -141,11 +141,11 @@ export default function PanelReservasDia() {
             <div className="a5d-pantalla__fila-3">
               <div className="a5d-pantalla__celda-19">
                 <p className="a5d-pantalla__lucia-gomez">Lucía Gómez</p>
-                <p className="a5d-pantalla__lucia-gomez-whatsapp">Lucía Gómez · WhatsApp</p>
+                <p className="a5d-pantalla__lucia-gomez-whatsapp">Lucía Gómez, WhatsApp</p>
               </div>
               <div className="a5d-pantalla__celda-20">
-                <p className="a5d-pantalla__fisica-5-ano">Física · 5.º año</p>
-                <p className="a5d-pantalla__mar-14-10-18-30">Mar 14/10 · 18:30</p>
+                <p className="a5d-pantalla__fisica-5-ano">Física, 5.º año</p>
+                <p className="a5d-pantalla__mar-14-10-18-30">Mar 14/10, 18:30</p>
               </div>
               <div className="a5d-pantalla__celda-21">
                 <div className="a5d-pantalla__estado-aprobada-3">
@@ -175,7 +175,7 @@ export default function PanelReservasDia() {
             <Logo className="a5d-pantalla__marca-logo" />
             <div className="a5d-pantalla__t-2">
               <p className="a5d-pantalla__el-tintero">El Tintero</p>
-              <p className="a5d-pantalla__panel">PANEL</p>
+              <p className="a5d-pantalla__panel">Panel</p>
             </div>
           </div>
           <A className="a5d-pantalla__item-agenda" href="/panel/agenda">

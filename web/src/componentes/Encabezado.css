@@ -13,7 +13,7 @@
 
 .encabezado__marca {
   display: flex;
-  gap: 10px;
+  gap: 8px;
   align-items: center;
   box-sizing: border-box;
 }
@@ -144,7 +144,7 @@
   .encabezado__menu {
     display: flex;
     flex-direction: column;
-    gap: 5px;
+    gap: 4px;
     padding: 8px 8px 8px 8px;
     align-items: flex-end;
     box-sizing: border-box;

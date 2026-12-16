@@ -3,6 +3,7 @@ import A from "../componentes/A.jsx";
 import Boton from "../componentes/Boton.jsx";
 import Trazo from "../componentes/Trazo.jsx";
 import "./ReservaConfirmada.css";
+import Icono from "../componentes/Icono.jsx";
 
 export default function ReservaConfirmada() {
   return (
@@ -30,15 +31,15 @@ export default function ReservaConfirmada() {
         <div className="r6-cuerpo__ficha">
           <div className="r6-cuerpo__resumen-de-la-reserva">
             <div className="r6-cuerpo__arriba">
-              <p className="r6-cuerpo__tu-reserva">TU RESERVA</p>
+              <p className="r6-cuerpo__tu-reserva">Tu reserva</p>
               <div className="r6-cuerpo__insignia">
                 <div className="r6-cuerpo__punto" />
                 <p className="r6-cuerpo__confirmada">Confirmada</p>
               </div>
             </div>
             <div className="r6-cuerpo__clase">
-              <p className="r6-cuerpo__matematica-2-ano">Matemática · 2.º año</p>
-              <p className="r6-cuerpo__mar-14-oct-17-00-presencia">MAR 14 OCT · 17:00 · PRESENCIAL · CAROLINA T.</p>
+              <p className="r6-cuerpo__matematica-2-ano">Matemática, 2.º año</p>
+              <ul className="datos-reserva"><li><Icono nombre="calendario" />Martes 14 de octubre, 17:00</li><li><Icono nombre="presencial" />Presencial, Chacabuco 1180</li><li><Icono nombre="docente" />Carolina T.</li></ul>
             </div>
             <div className="r6-cuerpo__rectangle" />
             <div className="r6-cuerpo__montos">
@@ -48,7 +49,7 @@ export default function ReservaConfirmada() {
               </div>
               <div className="r6-cuerpo__sena-online-50">
                 <p className="r6-cuerpo__sena-online-50-2">Seña online (50%)</p>
-                <p className="r6-cuerpo__n4-000-pagado">$ 20.000 ✓</p>
+                <p className="r6-cuerpo__n4-000-pagado">$ 20.000 <Trazo forma="tilde" className="tilde-texto" /></p>
               </div>
               <div className="r6-cuerpo__saldo-en-el-instituto">
                 <p className="r6-cuerpo__saldo-en-el-instituto-2">Saldo en el instituto</p>
@@ -61,7 +62,7 @@ export default function ReservaConfirmada() {
             <p className="r6-cuerpo__texto-2">Primera clase: traé la carpeta y la última evaluación.</p>
             <div className="r6-cuerpo__pie">
               <p className="r6-cuerpo__aviso-nov">PARA EL MARTES</p>
-              <p className="r6-cuerpo__reserva">✓</p>
+              <p className="r6-cuerpo__reserva"><Trazo forma="tilde" className="tilde-texto" /></p>
             </div>
             <div className="r6-cuerpo__chinche" />
           </div>
@@ -74,15 +75,15 @@ export default function ReservaConfirmada() {
         <A href="/tu-reserva" className="r6-cuerpo__te-mandamos-el-detalle-por-wha-2">Te mandamos el detalle por WhatsApp. El saldo de $ 20.000 se paga en el instituto el día de la clase.</A>
         <div className="r6-cuerpo__resumen-de-la-reserva-2">
           <div className="r6-cuerpo__arriba-2">
-            <p className="r6-cuerpo__tu-reserva-2">TU RESERVA</p>
+            <p className="r6-cuerpo__tu-reserva-2">Tu reserva</p>
             <div className="r6-cuerpo__insignia-2">
               <div className="r6-cuerpo__punto-2" />
               <p className="r6-cuerpo__confirmada-2">Confirmada</p>
             </div>
           </div>
           <div className="r6-cuerpo__clase-2">
-            <p className="r6-cuerpo__matematica-2-ano-2">Matemática · 2.º año</p>
-            <p className="r6-cuerpo__mar-14-oct-17-00-presencia-2">MAR 14 OCT · 17:00 · PRESENCIAL · CAROLINA T.</p>
+            <p className="r6-cuerpo__matematica-2-ano-2">Matemática, 2.º año</p>
+            <ul className="datos-reserva"><li><Icono nombre="calendario" />Martes 14 de octubre, 17:00</li><li><Icono nombre="presencial" />Presencial, Chacabuco 1180</li><li><Icono nombre="docente" />Carolina T.</li></ul>
           </div>
           <div className="r6-cuerpo__rectangle-2" />
           <div className="r6-cuerpo__montos-2">
@@ -92,7 +93,7 @@ export default function ReservaConfirmada() {
             </div>
             <div className="r6-cuerpo__sena-online-50-3">
               <p className="r6-cuerpo__sena-online-50-4">Seña online (50%)</p>
-              <p className="r6-cuerpo__n4-000-pagado-2">$ 20.000 ✓</p>
+              <p className="r6-cuerpo__n4-000-pagado-2">$ 20.000 <Trazo forma="tilde" className="tilde-texto" /></p>
             </div>
             <div className="r6-cuerpo__saldo-en-el-instituto-3">
               <p className="r6-cuerpo__saldo-en-el-instituto-4">Saldo en el instituto</p>

@@ -1,6 +1,8 @@
+import Trazo from "../componentes/Trazo.jsx";
 // Generado desde Figma (t2). Los cambios de diseño se hacen en Figma y se vuelve a generar.
 import Boton from "../componentes/Boton.jsx";
 import "./CancelarReserva.css";
+import Icono from "../componentes/Icono.jsx";
 
 export default function CancelarReserva() {
   return (
@@ -15,15 +17,15 @@ export default function CancelarReserva() {
         <p className="t2-cuerpo__te-mandamos-el-detalle-por-wha">Faltan más de 48 horas, así que te devolvemos la seña de $ 20.000 por Mercado Pago.</p>
         <div className="t2-cuerpo__resumen-de-la-reserva">
           <div className="t2-cuerpo__arriba">
-            <p className="t2-cuerpo__tu-reserva">TU RESERVA</p>
+            <p className="t2-cuerpo__tu-reserva">Tu reserva</p>
             <div className="t2-cuerpo__insignia">
               <div className="t2-cuerpo__punto" />
               <p className="t2-cuerpo__confirmada">Confirmada</p>
             </div>
           </div>
           <div className="t2-cuerpo__clase">
-            <p className="t2-cuerpo__matematica-2-ano">Matemática · 2.º año</p>
-            <p className="t2-cuerpo__mar-14-oct-17-00-presencia">MAR 14 OCT · 17:00 · PRESENCIAL · CAROLINA T.</p>
+            <p className="t2-cuerpo__matematica-2-ano">Matemática, 2.º año</p>
+            <ul className="datos-reserva"><li><Icono nombre="calendario" />Martes 14 de octubre, 17:00</li><li><Icono nombre="presencial" />Presencial, Chacabuco 1180</li><li><Icono nombre="docente" />Carolina T.</li></ul>
           </div>
           <div className="t2-cuerpo__rectangle" />
           <div className="t2-cuerpo__montos">
@@ -33,7 +35,7 @@ export default function CancelarReserva() {
             </div>
             <div className="t2-cuerpo__sena-online-50">
               <p className="t2-cuerpo__sena-online-50-2">Seña online (50%)</p>
-              <p className="t2-cuerpo__n4-000-pagado">$ 20.000 ✓</p>
+              <p className="t2-cuerpo__n4-000-pagado">$ 20.000 <Trazo forma="tilde" className="tilde-texto" /></p>
             </div>
             <div className="t2-cuerpo__saldo-en-el-instituto">
               <p className="t2-cuerpo__saldo-en-el-instituto-2">Saldo en el instituto</p>

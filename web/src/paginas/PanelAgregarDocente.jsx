@@ -28,7 +28,7 @@ export default function PanelAgregarDocente() {
                 <div className="a8-pantalla__campo-2">
                   <p className="a8-pantalla__nombre-del-estudiante-2">Título</p>
                   <div className="a8-pantalla__caja-2">
-                    <p className="a8-pantalla__valor-2">Profesora de Lengua · ISFD N.° 10</p>
+                    <p className="a8-pantalla__valor-2">Profesora de Lengua, ISFD N.° 10</p>
                   </div>
                 </div>
               </div>
@@ -42,7 +42,7 @@ export default function PanelAgregarDocente() {
                 <div className="a8-pantalla__campo-4">
                   <p className="a8-pantalla__nombre-del-estudiante-4">Modalidad</p>
                   <div className="a8-pantalla__caja-4">
-                    <p className="a8-pantalla__valor-4">Presencial · Online ▾</p>
+                    <p className="a8-pantalla__valor-4">Presencial, Online ▾</p>
                   </div>
                 </div>
               </div>
@@ -107,7 +107,7 @@ export default function PanelAgregarDocente() {
               </div>
             </div>
             <div className="a8-pantalla__vista-previa">
-              <p className="a8-pantalla__asi-lo-ve-una-familia">ASÍ LO VE UNA FAMILIA</p>
+              <p className="a8-pantalla__asi-lo-ve-una-familia">Así lo ve una familia</p>
               <div className="a8-pantalla__article">
                 <div className="a8-pantalla__foto-vacia" />
                 <div className="a8-pantalla__container">
@@ -116,7 +116,7 @@ export default function PanelAgregarDocente() {
                       <p className="a8-pantalla__martina-r">Martina R.</p>
                     </div>
                     <div className="a8-pantalla__container-3">
-                      <p className="a8-pantalla__profesora-de-lengua-isfd-n-10">Profesora de Lengua · ISFD N.° 10</p>
+                      <p className="a8-pantalla__profesora-de-lengua-isfd-n-10">Profesora de Lengua, ISFD N.° 10</p>
                     </div>
                   </div>
                   <div className="a8-pantalla__container-4">
@@ -138,7 +138,7 @@ export default function PanelAgregarDocente() {
                   </div>
                   <div className="a8-pantalla__horizontalborder">
                     <div className="a8-pantalla__container-8">
-                      <p className="a8-pantalla__presencial-online">Presencial · Online</p>
+                      <p className="a8-pantalla__presencial-online">Presencial, Online</p>
                     </div>
                   </div>
                 </div>
@@ -151,7 +151,7 @@ export default function PanelAgregarDocente() {
             <Logo className="a8-pantalla__marca-logo" />
             <div className="a8-pantalla__t-2">
               <p className="a8-pantalla__el-tintero">El Tintero</p>
-              <p className="a8-pantalla__panel">PANEL</p>
+              <p className="a8-pantalla__panel">Panel</p>
             </div>
           </div>
           <A className="a8-pantalla__item-agenda" href="/panel/agenda">

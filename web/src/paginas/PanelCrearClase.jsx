@@ -113,18 +113,18 @@ export default function PanelCrearClase() {
               </div>
             </div>
             <div className="a4-pantalla__vista-previa">
-              <p className="a4-pantalla__asi-la-ve-una-familia">ASÍ LA VE UNA FAMILIA</p>
+              <p className="a4-pantalla__asi-la-ve-una-familia">Así la ve una familia</p>
               <div className="a4-pantalla__tarjeta-de-clase">
                 <div className="a4-pantalla__arriba">
-                  <p className="a4-pantalla__secundaria">SECUNDARIA</p>
+                  <p className="a4-pantalla__secundaria">Secundaria</p>
                   <div className="a4-pantalla__insignia">
                     <div className="a4-pantalla__punto" />
                     <p className="a4-pantalla__hay-lugar">Hay lugar</p>
                   </div>
                 </div>
                 <h1 className="a4-pantalla__titulo">
-                  <span className="a4-pantalla__matematica-2-ano">Matemática · 2.º año</span>
-                  <span className="a4-pantalla__mar-14-oct-17-00-60-min">MAR 14 OCT · 17:00 · 60 MIN</span>
+                  <span className="a4-pantalla__matematica-2-ano">Matemática, 2.º año</span>
+                  <span className="a4-pantalla__mar-14-oct-17-00-60-min">MAR 14 OCT, 17:00, 60 MIN</span>
                 </h1>
                 <div className="a4-pantalla__detalle">
                   <div className="a4-pantalla__docente">
@@ -137,7 +137,7 @@ export default function PanelCrearClase() {
                   </div>
                   <div className="a4-pantalla__clase">
                     <p className="a4-pantalla__clase-2">Clase</p>
-                    <p className="a4-pantalla__grupal-hasta-6">Grupal · hasta 6</p>
+                    <p className="a4-pantalla__grupal-hasta-6">Grupal, hasta 6</p>
                   </div>
                 </div>
                 <div className="a4-pantalla__lugares">
@@ -169,7 +169,7 @@ export default function PanelCrearClase() {
             <Logo className="a4-pantalla__marca-logo" />
             <div className="a4-pantalla__t-2">
               <p className="a4-pantalla__el-tintero">El Tintero</p>
-              <p className="a4-pantalla__panel">PANEL</p>
+              <p className="a4-pantalla__panel">Panel</p>
             </div>
           </div>
           <A className="a4-pantalla__item-agenda" href="/panel/agenda">

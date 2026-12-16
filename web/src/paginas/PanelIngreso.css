@@ -31,7 +31,7 @@
   width: 153.3px;
   height: 40px;
   display: flex;
-  gap: 10px;
+  gap: 8px;
   align-items: center;
   box-sizing: border-box;
   overflow: hidden;
@@ -186,7 +186,7 @@
 .a1-pantalla__caja {
   align-self: stretch;
   display: flex;
-  padding: 15px 16px 15px 16px;
+  padding: 16px 16px 16px 16px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -226,7 +226,7 @@
 .a1-pantalla__caja-2 {
   align-self: stretch;
   display: flex;
-  padding: 15px 16px 15px 16px;
+  padding: 16px 16px 16px 16px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--base-hoja);

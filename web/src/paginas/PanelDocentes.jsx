@@ -24,7 +24,7 @@ export default function PanelDocentes() {
                 </div>
                 <div className="a7-pantalla__n">
                   <p className="a7-pantalla__laura-m">Laura M.</p>
-                  <p className="a7-pantalla__maestra-de-educacion-primaria-isfd-n-10">Maestra de Educación Primaria · ISFD N.° 10</p>
+                  <p className="a7-pantalla__maestra-de-educacion-primaria-isfd-n-10">Maestra de Educación Primaria, ISFD N.° 10</p>
                 </div>
               </div>
               <div className="a7-pantalla__materias">
@@ -50,7 +50,7 @@ export default function PanelDocentes() {
                 </div>
                 <div className="a7-pantalla__n-2">
                   <p className="a7-pantalla__pollo-s">“Pollo” S.</p>
-                  <p className="a7-pantalla__lic-en-ciencias-biologicas-unicen">Lic. en Ciencias Biológicas · UNICEN</p>
+                  <p className="a7-pantalla__lic-en-ciencias-biologicas-unicen">Lic. en Ciencias Biológicas, UNICEN</p>
                 </div>
               </div>
               <div className="a7-pantalla__materias-2">
@@ -61,7 +61,7 @@ export default function PanelDocentes() {
                   <p className="a7-pantalla__quimica">Química</p>
                 </div>
               </div>
-              <p className="a7-pantalla__secundaria-ingreso-a-veterinaria">Secundaria · Ingreso a Veterinaria</p>
+              <p className="a7-pantalla__secundaria-ingreso-a-veterinaria">Secundaria, Ingreso a Veterinaria</p>
               <div className="a7-pantalla__pie-de-tarjeta-2">
                 <div className="a7-pantalla__estado-activo">
                   <p className="a7-pantalla__activo">Activo</p>
@@ -76,7 +76,7 @@ export default function PanelDocentes() {
                 </div>
                 <div className="a7-pantalla__n-3">
                   <p className="a7-pantalla__carolina-t">Carolina T.</p>
-                  <p className="a7-pantalla__profesora-de-matematica-isfd-n-10">Profesora de Matemática · ISFD N.° 10</p>
+                  <p className="a7-pantalla__profesora-de-matematica-isfd-n-10">Profesora de Matemática, ISFD N.° 10</p>
                 </div>
               </div>
               <div className="a7-pantalla__materias-3">
@@ -87,7 +87,7 @@ export default function PanelDocentes() {
                   <p className="a7-pantalla__fisica">Física</p>
                 </div>
               </div>
-              <p className="a7-pantalla__secundaria-ingreso">Secundaria · Ingreso</p>
+              <p className="a7-pantalla__secundaria-ingreso">Secundaria, Ingreso</p>
               <div className="a7-pantalla__pie-de-tarjeta-3">
                 <div className="a7-pantalla__estado-activa-2">
                   <p className="a7-pantalla__activa-2">Activa</p>
@@ -102,7 +102,7 @@ export default function PanelDocentes() {
                 </div>
                 <div className="a7-pantalla__n-4">
                   <p className="a7-pantalla__fausto-i">Fausto I.</p>
-                  <p className="a7-pantalla__maestro-de-educacion-primaria-isfd-n-166">Maestro de Educación Primaria · ISFD N.° 166</p>
+                  <p className="a7-pantalla__maestro-de-educacion-primaria-isfd-n-166">Maestro de Educación Primaria, ISFD N.° 166</p>
                 </div>
               </div>
               <div className="a7-pantalla__materias-4">
@@ -113,7 +113,7 @@ export default function PanelDocentes() {
                   <p className="a7-pantalla__practicas-del-lenguaje">Prácticas del lenguaje</p>
                 </div>
               </div>
-              <p className="a7-pantalla__primaria-1-a-3">Primaria · 1.º a 3.º</p>
+              <p className="a7-pantalla__primaria-1-a-3">Primaria, 1.º a 3.º</p>
               <div className="a7-pantalla__pie-de-tarjeta-4">
                 <div className="a7-pantalla__estado-activa-3">
                   <p className="a7-pantalla__activa-3">Activa</p>
@@ -128,7 +128,7 @@ export default function PanelDocentes() {
                 </div>
                 <div className="a7-pantalla__n-5">
                   <p className="a7-pantalla__almendra-s">Almendra S.</p>
-                  <p className="a7-pantalla__profesora-de-informatica-isfd-n-10">Profesora de Informática · ISFD N.° 10</p>
+                  <p className="a7-pantalla__profesora-de-informatica-isfd-n-10">Profesora de Informática, ISFD N.° 10</p>
                 </div>
               </div>
               <div className="a7-pantalla__materias-5">
@@ -139,7 +139,7 @@ export default function PanelDocentes() {
                   <p className="a7-pantalla__bases-de-datos">Bases de datos</p>
                 </div>
               </div>
-              <p className="a7-pantalla__terciario-ingreso-a-sistemas">Terciario · Ingreso a Sistemas</p>
+              <p className="a7-pantalla__terciario-ingreso-a-sistemas">Terciario, Ingreso a Sistemas</p>
               <div className="a7-pantalla__pie-de-tarjeta-5">
                 <div className="a7-pantalla__estado-activa-4">
                   <p className="a7-pantalla__activa-4">Activa</p>
@@ -154,7 +154,7 @@ export default function PanelDocentes() {
                 </div>
                 <div className="a7-pantalla__n-6">
                   <p className="a7-pantalla__chico-p">“Chico” P.</p>
-                  <p className="a7-pantalla__lic-en-ciencias-politicas-unicen">Lic. en Ciencias Políticas · UNICEN</p>
+                  <p className="a7-pantalla__lic-en-ciencias-politicas-unicen">Lic. en Ciencias Políticas, UNICEN</p>
                 </div>
               </div>
               <div className="a7-pantalla__materias-6">
@@ -165,7 +165,7 @@ export default function PanelDocentes() {
                   <p className="a7-pantalla__historia">Historia</p>
                 </div>
               </div>
-              <p className="a7-pantalla__terciario-ingreso">Terciario · Ingreso</p>
+              <p className="a7-pantalla__terciario-ingreso">Terciario, Ingreso</p>
               <div className="a7-pantalla__pie-de-tarjeta-6">
                 <div className="a7-pantalla__estado-activa-5">
                   <p className="a7-pantalla__activa-5">Activa</p>
@@ -181,7 +181,7 @@ export default function PanelDocentes() {
             <Logo className="a7-pantalla__marca-logo" />
             <div className="a7-pantalla__t-8">
               <p className="a7-pantalla__el-tintero">El Tintero</p>
-              <p className="a7-pantalla__panel">PANEL</p>
+              <p className="a7-pantalla__panel">Panel</p>
             </div>
           </div>
           <A className="a7-pantalla__item-agenda" href="/panel/agenda">

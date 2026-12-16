@@ -16,7 +16,7 @@ export default function NivelPrimaria() {
           </div>
           <div className="p2-pila__texto">
             <div className="p2-pila__t">
-              <p className="p2-pila__primaria">PRIMARIA</p>
+              <p className="p2-pila__primaria">Primaria</p>
               <p className="p2-pila__n01">01</p>
             </div>
             <p className="p2-pila__para-que-las-tareas-dejen-de-s">Para que las tareas dejen de ser una pelea.</p>
@@ -61,13 +61,13 @@ export default function NivelPrimaria() {
             </div>
             <div className="p2-pila__pie">
               <Boton tipo="primario" className="p2-pila__boton">Ver clases de primaria</Boton>
-              <p className="p2-pila__lun-a-vie-14-00-a-18-00">LUN A VIE · 14:00 A 18:00</p>
+              <p className="p2-pila__lun-a-vie-14-00-a-18-00">LUN A VIE, 14:00 A 18:00</p>
             </div>
           </div>
         </div>
         <div className="p2-pila__profes-primaria">
           <div className="p2-pila__encabezado">
-            <p className="p2-pila__primaria-2">QUIÉN TE ACOMPAÑA</p>
+            <p className="p2-pila__primaria-2">Quién te acompaña</p>
             <p className="p2-pila__para-que-las-tareas-dejen-de-s-2">Los profes de primaria.</p>
           </div>
           <div className="p2-pila__tarjetas">
@@ -79,7 +79,7 @@ export default function NivelPrimaria() {
                     <p className="p2-pila__laura-m-4">Laura M.</p>
                   </div>
                   <div className="p2-pila__container-3">
-                    <p className="p2-pila__maestra-de-educacion-primaria-isfd-n-10">Maestra de Educación Primaria · ISFD N.° 10</p>
+                    <p className="p2-pila__maestra-de-educacion-primaria-isfd-n-10">Maestra de Educación Primaria, ISFD N.° 10</p>
                   </div>
                 </div>
                 <p className="p2-pila__de-1-a-6-grado-acompanamo-2">Acompaña a chicos de primaria hace 16 años. Arranca por la tarea del día, ordena la carpeta con ellos y deja un hábito chico para sostener en casa.</p>
@@ -98,7 +98,7 @@ export default function NivelPrimaria() {
                   </div>
                 </div>
                 <div className="p2-pila__container-7">
-                  <p className="p2-pila__lun-a-vie-14-00-a-18-00-2">LUN A VIE · 14:00 A 18:00</p>
+                  <p className="p2-pila__lun-a-vie-14-00-a-18-00-2">LUN A VIE, 14:00 A 18:00</p>
                 </div>
                 <div className="p2-pila__horizontalborder">
                   <div className="p2-pila__container-8">
@@ -115,7 +115,7 @@ export default function NivelPrimaria() {
                     <p className="p2-pila__fausto-i-2">Fausto I.</p>
                   </div>
                   <div className="p2-pila__container-11">
-                    <p className="p2-pila__maestro-de-educacion-primaria-isfd-n-166">Maestro de Educación Primaria · ISFD N.° 166</p>
+                    <p className="p2-pila__maestro-de-educacion-primaria-isfd-n-166">Maestro de Educación Primaria, ISFD N.° 166</p>
                   </div>
                 </div>
                 <p className="p2-pila__de-1-a-6-grado-acompanamo-3">Trabaja con juegos y material concreto para que las cuentas y la lectura se entiendan antes de memorizarse. Ideal para los primeros grados.</p>
@@ -137,7 +137,7 @@ export default function NivelPrimaria() {
                   </div>
                 </div>
                 <div className="p2-pila__container-15">
-                  <p className="p2-pila__lun-a-vie-14-00-a-18-00-3">LUN A JUE · 14:00 A 17:00</p>
+                  <p className="p2-pila__lun-a-vie-14-00-a-18-00-3">LUN A JUE, 14:00 A 17:00</p>
                 </div>
                 <div className="p2-pila__horizontalborder-2">
                   <div className="p2-pila__container-16">
@@ -150,7 +150,7 @@ export default function NivelPrimaria() {
         </div>
         <div className="p2-pila__cierre">
           <div className="p2-pila__t-4">
-            <p className="p2-pila__proximo-paso">PRÓXIMO PASO</p>
+            <p className="p2-pila__proximo-paso">Próximo paso</p>
             <p className="p2-pila__reserva-una-clase-o-escribinos">Reservá una clase o escribinos.</p>
             <p className="p2-pila__que-no-te-quede-nada-en-el-ti">¡Que no te quede nada en el tintero!</p>
           </div>

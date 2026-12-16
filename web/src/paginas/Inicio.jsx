@@ -4,6 +4,7 @@ import EnlaceFlecha from "../componentes/EnlaceFlecha.jsx";
 import Logo from "../componentes/Logo.jsx";
 import Trazo from "../componentes/Trazo.jsx";
 import "./Inicio.css";
+import Icono from "../componentes/Icono.jsx";
 
 export default function Inicio() {
   return (
@@ -12,7 +13,7 @@ export default function Inicio() {
         <div className="home-hero__renglones" />
         <div className="home-hero__margen" />
         <div className="home-hero__texto">
-          <p className="home-hero__apoyo-escolar-en-tandil-desd">APOYO ESCOLAR EN TANDIL · DESDE 2001</p>
+          <p className="home-hero__apoyo-escolar-en-tandil-desd">Apoyo escolar en Tandil desde 2001</p>
           <h1 className="home-hero__titulo">
             <span className="home-hero__linea-1">
               <span className="home-hero__apoyo-escolar">Apoyo escolar</span>
@@ -80,11 +81,11 @@ export default function Inicio() {
             <div className="home-hero__linea-roja" />
             <div className="home-hero__nivel">
               <p className="home-hero__nivel-2">Nivel:</p>
-              <p className="home-hero__nivel-3">Ingreso · Veterinaria</p>
+              <p className="home-hero__nivel-3">Ingreso, Veterinaria</p>
             </div>
             <div className="home-hero__dia">
               <p className="home-hero__dia-2">Día:</p>
-              <p className="home-hero__dia-3">Miércoles · 18:30 h</p>
+              <p className="home-hero__dia-3">Miércoles, 18:30 h</p>
             </div>
             <div className="home-hero__modalidad">
               <p className="home-hero__modalidad-2">Modalidad:</p>
@@ -100,11 +101,11 @@ export default function Inicio() {
             <div className="home-hero__linea-roja-2" />
             <div className="home-hero__nivel-4">
               <p className="home-hero__nivel-5">Nivel:</p>
-              <p className="home-hero__nivel-6">Secundaria · 2.º año</p>
+              <p className="home-hero__nivel-6">Secundaria, 2.º año</p>
             </div>
             <div className="home-hero__dia-4">
               <p className="home-hero__dia-5">Día:</p>
-              <p className="home-hero__dia-6">Martes y jueves · 17 h</p>
+              <p className="home-hero__dia-6">Martes y jueves, 17 h</p>
             </div>
             <div className="home-hero__modalidad-4">
               <p className="home-hero__modalidad-5">Modalidad:</p>
@@ -120,11 +121,11 @@ export default function Inicio() {
             <div className="home-hero__linea-roja-3" />
             <div className="home-hero__nivel-7">
               <p className="home-hero__nivel-8">Nivel:</p>
-              <p className="home-hero__nivel-9">Primaria · 5.º grado</p>
+              <p className="home-hero__nivel-9">Primaria, 5.º grado</p>
             </div>
             <div className="home-hero__dia-7">
               <p className="home-hero__dia-8">Día:</p>
-              <p className="home-hero__dia-9">Lunes · 16 h</p>
+              <p className="home-hero__dia-9">Lunes, 16 h</p>
             </div>
             <div className="home-hero__modalidad-7">
               <p className="home-hero__modalidad-8">Modalidad:</p>
@@ -133,9 +134,9 @@ export default function Inicio() {
           </div>
           <p className="home-hero__desde-2001">desde 2001</p>
           <Trazo forma="flecha" className="home-hero__trazo-4" />
-          <p className="home-hero__leer-escribir-entender">LEER · ESCRIBIR · ENTENDER</p>
+          <p className="home-hero__leer-escribir-entender">Leer, escribir, entender</p>
         </div>
-        <p className="home-hero__apoyo-escolar-en-tandil-desd-2">APOYO ESCOLAR EN TANDIL · DESDE 2001</p>
+        <p className="home-hero__apoyo-escolar-en-tandil-desd-2">Apoyo escolar en Tandil desde 2001</p>
         <h2 className="home-hero__titulo-2">
           <span className="home-hero__apoyo-escolar-2">Apoyo escolar</span>
           <span className="home-hero__l2">
@@ -199,11 +200,11 @@ export default function Inicio() {
               <div className="home-hero__linea-roja-4" />
               <div className="home-hero__nivel-10">
                 <p className="home-hero__nivel-11">Nivel:</p>
-                <p className="home-hero__nivel-12">Ingreso · Veterinaria</p>
+                <p className="home-hero__nivel-12">Ingreso, Veterinaria</p>
               </div>
               <div className="home-hero__dia-10">
                 <p className="home-hero__dia-11">Día:</p>
-                <p className="home-hero__dia-12">Miércoles · 18:30 h</p>
+                <p className="home-hero__dia-12">Miércoles, 18:30 h</p>
               </div>
               <div className="home-hero__modalidad-10">
                 <p className="home-hero__modalidad-11">Modalidad:</p>
@@ -219,11 +220,11 @@ export default function Inicio() {
               <div className="home-hero__linea-roja-5" />
               <div className="home-hero__nivel-13">
                 <p className="home-hero__nivel-14">Nivel:</p>
-                <p className="home-hero__nivel-15">Secundaria · 2.º año</p>
+                <p className="home-hero__nivel-15">Secundaria, 2.º año</p>
               </div>
               <div className="home-hero__dia-13">
                 <p className="home-hero__dia-14">Día:</p>
-                <p className="home-hero__dia-15">Martes y jueves · 17 h</p>
+                <p className="home-hero__dia-15">Martes y jueves, 17 h</p>
               </div>
               <div className="home-hero__modalidad-13">
                 <p className="home-hero__modalidad-14">Modalidad:</p>
@@ -239,11 +240,11 @@ export default function Inicio() {
               <div className="home-hero__linea-roja-6" />
               <div className="home-hero__nivel-16">
                 <p className="home-hero__nivel-17">Nivel:</p>
-                <p className="home-hero__nivel-18">Primaria · 5.º grado</p>
+                <p className="home-hero__nivel-18">Primaria, 5.º grado</p>
               </div>
               <div className="home-hero__dia-16">
                 <p className="home-hero__dia-17">Día:</p>
-                <p className="home-hero__dia-18">Lunes · 16 h</p>
+                <p className="home-hero__dia-18">Lunes, 16 h</p>
               </div>
               <div className="home-hero__modalidad-16">
                 <p className="home-hero__modalidad-17">Modalidad:</p>
@@ -253,22 +254,22 @@ export default function Inicio() {
             <p className="home-hero__desde-2001-2">desde 2001</p>
             <Trazo forma="flecha" className="home-hero__trazo-8" />
           </div>
-          <p className="home-hero__leer-escribir-entender-2">LEER · ESCRIBIR · ENTENDER</p>
+          <p className="home-hero__leer-escribir-entender-2">Leer, escribir, entender</p>
         </div>
       </section>
       <section className="home-materias-en-movimiento">
-        <p className="home-materias-en-movimiento__materias-que-acompanamos">MATERIAS QUE ACOMPAÑAMOS</p>
+        <p className="home-materias-en-movimiento__materias-que-acompanamos">Materias que acompañamos</p>
         <div className="home-materias-en-movimiento__pista">
           <p className="home-materias-en-movimiento__matematica">Matemática</p>
-          <p className="home-materias-en-movimiento__fisica">FÍSICA</p>
+          <p className="home-materias-en-movimiento__fisica">Física</p>
           <p className="home-materias-en-movimiento__lengua-y-literatura">Lengua y Literatura</p>
-          <p className="home-materias-en-movimiento__ingles">INGLÉS</p>
+          <p className="home-materias-en-movimiento__ingles">Inglés</p>
           <p className="home-materias-en-movimiento__quimica">Química</p>
           <p className="home-materias-en-movimiento__historia">Historia</p>
-          <p className="home-materias-en-movimiento__geografia">GEOGRAFÍA</p>
+          <p className="home-materias-en-movimiento__geografia">Geografía</p>
           <p className="home-materias-en-movimiento__biologia">Biología</p>
           <p className="home-materias-en-movimiento__derecho">Derecho</p>
-          <p className="home-materias-en-movimiento__sociologia">SOCIOLOGÍA</p>
+          <p className="home-materias-en-movimiento__sociologia">Sociología</p>
           <p className="home-materias-en-movimiento__ciudadania">Ciudadanía</p>
           <p className="home-materias-en-movimiento__tecnicas-de-estudio">Técnicas de estudio</p>
         </div>
@@ -278,7 +279,7 @@ export default function Inicio() {
       <section className="home-sobre-el-tintero">
         <div className="home-sobre-el-tintero__grilla">
           <div className="home-sobre-el-tintero__texto">
-            <p className="home-sobre-el-tintero__sobre-el-tintero">SOBRE EL TINTERO</p>
+            <p className="home-sobre-el-tintero__sobre-el-tintero">Sobre El Tintero</p>
             <h2 className="home-sobre-el-tintero__titulo">
               <span className="home-sobre-el-tintero__una-casa-de-estudio">Una casa de estudio</span>
               <span className="home-sobre-el-tintero__l2">
@@ -333,7 +334,7 @@ export default function Inicio() {
             </div>
           </div>
         </div>
-        <p className="home-sobre-el-tintero__sobre-el-tintero-2">SOBRE EL TINTERO</p>
+        <p className="home-sobre-el-tintero__sobre-el-tintero-2">Sobre El Tintero</p>
         <h2 className="home-sobre-el-tintero__titulo-2">
           <span className="home-sobre-el-tintero__una-casa-de-estudio-2">Una casa de estudio</span>
           <span className="home-sobre-el-tintero__l2-2">
@@ -390,24 +391,24 @@ export default function Inicio() {
         </div>
         <div className="home-sobre-el-tintero__principios">
           <div className="home-sobre-el-tintero__principio-01">
-            <p className="home-sobre-el-tintero__principio-01-2">Principio · 01</p>
+            <p className="home-sobre-el-tintero__principio-01-2">Principio, 01</p>
             <p className="home-sobre-el-tintero__acompanar-de-cerca">Acompañar de cerca</p>
             <p className="home-sobre-el-tintero__cada-estudiante-con-su-ritmo">Cada estudiante con su ritmo, su materia y un docente que lo conoce.</p>
           </div>
           <div className="home-sobre-el-tintero__principio-02">
-            <p className="home-sobre-el-tintero__principio-02-2">Principio · 02</p>
+            <p className="home-sobre-el-tintero__principio-02-2">Principio, 02</p>
             <p className="home-sobre-el-tintero__grupos-chicos">Grupos chicos</p>
             <p className="home-sobre-el-tintero__clases-individuales-o-en-grupo"><span className="solo-escritorio">Clases individuales o en grupos de hasta 6 por nivel, nunca un aula llena.</span><span className="solo-celular">Clases individuales o en grupos de hasta 6 por nivel.</span></p>
           </div>
           <div className="home-sobre-el-tintero__principio-03">
-            <p className="home-sobre-el-tintero__principio-03-2">Principio · 03</p>
+            <p className="home-sobre-el-tintero__principio-03-2">Principio, 03</p>
             <p className="home-sobre-el-tintero__todo-a-la-vista">Todo a la vista</p>
             <p className="home-sobre-el-tintero__el-horario-los-lugares-libres">El horario, los lugares libres y el precio se ven antes de pagar.</p>
           </div>
         </div>
       </section>
       <section className="home-niveles-intro">
-        <p className="home-niveles-intro__tres-niveles">TRES NIVELES</p>
+        <p className="home-niveles-intro__tres-niveles">Tres niveles</p>
         <h2 className="home-niveles-intro__titulo">
           <span className="home-niveles-intro__un-lugar-para-cada">Un lugar para cada</span>
           <span className="home-niveles-intro__resaltador">
@@ -421,7 +422,7 @@ export default function Inicio() {
           <div className="home-niveles-pila__renglones" />
           <div className="home-niveles-pila__margen" />
           <div className="home-niveles-pila__texto">
-            <p className="home-niveles-pila__primaria">PRIMARIA</p>
+            <p className="home-niveles-pila__primaria">Primaria</p>
             <p className="home-niveles-pila__tareas-que-se-terminan-entendi">Tareas que se terminan entendiendo.</p>
             <p className="home-niveles-pila__acompanamos-las-tareas-de-todo">Acompañamos las tareas de todos los días y lo que cuesta entender en clase, con paciencia y en grupos chicos por grado.</p>
             <div className="home-niveles-pila__lista">
@@ -446,7 +447,7 @@ export default function Inicio() {
               <Boton tipo="primario" className="home-niveles-pila__boton" href="/reservar">Ver clases de primaria</Boton>
             </div>
           </div>
-          <p className="home-niveles-pila__primaria-2">PRIMARIA</p>
+          <p className="home-niveles-pila__primaria-2">Primaria</p>
           <p className="home-niveles-pila__tareas-que-se-terminan-entendi-2">Tareas que se terminan entendiendo.</p>
           <p className="home-niveles-pila__acompanamos-las-tareas-de-todo-2">Acompañamos las tareas de todos los días y lo que cuesta entender en clase, con paciencia y en grupos chicos por grado.</p>
           <div className="home-niveles-pila__lista-2">
@@ -501,7 +502,7 @@ export default function Inicio() {
               <p className="home-niveles-pila__texto-2">Traé el cuaderno de comunicaciones y la última evaluación.</p>
               <div className="home-niveles-pila__pie">
                 <p className="home-niveles-pila__aviso-nov">PRIMERA CLASE</p>
-                <p className="home-niveles-pila__reserva">✓ listo</p>
+                <p className="home-niveles-pila__reserva"><Trazo forma="tilde" className="tilde-texto" /> listo</p>
               </div>
               <div className="home-niveles-pila__chinche" />
             </div>
@@ -538,7 +539,7 @@ export default function Inicio() {
                 <p className="home-niveles-pila__texto-3">Traé el cuaderno de comunicaciones y la última evaluación.</p>
                 <div className="home-niveles-pila__pie-2">
                   <p className="home-niveles-pila__aviso-nov-2">PRIMERA CLASE</p>
-                  <p className="home-niveles-pila__reserva-2">✓ listo</p>
+                  <p className="home-niveles-pila__reserva-2"><Trazo forma="tilde" className="tilde-texto" /> listo</p>
                 </div>
                 <div className="home-niveles-pila__chinche-2" />
               </div>
@@ -548,7 +549,7 @@ export default function Inicio() {
         </div>
         <div className="home-niveles-pila__panel-02">
           <div className="home-niveles-pila__texto-4">
-            <p className="home-niveles-pila__secundaria">SECUNDARIA</p>
+            <p className="home-niveles-pila__secundaria">Secundaria</p>
             <p className="home-niveles-pila__la-materia-que-se-complico-o">La materia que se complicó, <br />o todo el año.</p>
             <p className="home-niveles-pila__clases-individuales-o-en-grupo">Clases individuales o en grupo, con docentes de cada área. Para llegar a la prueba, terminar la carpeta o no llevarse la materia.</p>
             <div className="home-niveles-pila__lista-3">
@@ -573,7 +574,7 @@ export default function Inicio() {
               <Boton tipo="primario" className="home-niveles-pila__boton-3" href="/reservar">Ver clases de secundaria</Boton>
             </div>
           </div>
-          <p className="home-niveles-pila__secundaria-2">SECUNDARIA</p>
+          <p className="home-niveles-pila__secundaria-2">Secundaria</p>
           <p className="home-niveles-pila__la-materia-que-se-complico-o-2">La materia que se complicó, o todo el año.</p>
           <p className="home-niveles-pila__clases-individuales-o-en-grupo-2">Clases individuales o en grupo, con docentes de cada área. Para llegar a la prueba, terminar la carpeta o no llevarse la materia.</p>
           <div className="home-niveles-pila__lista-4">
@@ -598,15 +599,15 @@ export default function Inicio() {
           <div className="home-niveles-pila__visual-3">
             <div className="home-niveles-pila__tarjeta-de-clase">
               <div className="home-niveles-pila__arriba">
-                <p className="home-niveles-pila__secundaria-3">SECUNDARIA</p>
+                <p className="home-niveles-pila__secundaria-3">Secundaria</p>
                 <div className="home-niveles-pila__insignia">
                   <div className="home-niveles-pila__punto" />
                   <p className="home-niveles-pila__hay-lugar">Hay lugar</p>
                 </div>
               </div>
               <h2 className="home-niveles-pila__titulo">
-                <span className="home-niveles-pila__matematica-2-ano">Química · 4.º año</span>
-                <span className="home-niveles-pila__mar-14-oct-17-00-60-min">VIE 17 OCT · 18:00 · 60 MIN</span>
+                <span className="home-niveles-pila__matematica-2-ano">Química, 4.º año</span>
+                <span className="home-niveles-pila__mar-14-oct-17-00-60-min">VIE 17 OCT, 18:00, 60 MIN</span>
               </h2>
               <div className="home-niveles-pila__detalle">
                 <div className="home-niveles-pila__docente">
@@ -619,7 +620,7 @@ export default function Inicio() {
                 </div>
                 <div className="home-niveles-pila__clase">
                   <p className="home-niveles-pila__clase-2">Clase</p>
-                  <p className="home-niveles-pila__grupal-hasta-6">Grupal · hasta 6</p>
+                  <p className="home-niveles-pila__grupal-hasta-6">Grupal, hasta 6</p>
                 </div>
               </div>
               <div className="home-niveles-pila__lugares">
@@ -645,15 +646,15 @@ export default function Inicio() {
             </div>
             <div className="home-niveles-pila__tarjeta-de-clase-2">
               <div className="home-niveles-pila__arriba-2">
-                <p className="home-niveles-pila__secundaria-4">SECUNDARIA</p>
+                <p className="home-niveles-pila__secundaria-4">Secundaria</p>
                 <div className="home-niveles-pila__insignia-2">
                   <div className="home-niveles-pila__punto-2" />
                   <p className="home-niveles-pila__hay-lugar-2">Hay lugar</p>
                 </div>
               </div>
               <h2 className="home-niveles-pila__titulo-2">
-                <span className="home-niveles-pila__matematica-2-ano-2">Álgebra · 5.º año</span>
-                <span className="home-niveles-pila__mar-14-oct-17-00-60-min-2">JUE 16 OCT · 16:30 · 60 MIN</span>
+                <span className="home-niveles-pila__matematica-2-ano-2">Álgebra, 5.º año</span>
+                <span className="home-niveles-pila__mar-14-oct-17-00-60-min-2">JUE 16 OCT, 16:30, 60 MIN</span>
               </h2>
               <div className="home-niveles-pila__detalle-2">
                 <div className="home-niveles-pila__docente-3">
@@ -687,15 +688,15 @@ export default function Inicio() {
             </div>
             <div className="home-niveles-pila__tarjeta-de-clase-3">
               <div className="home-niveles-pila__arriba-3">
-                <p className="home-niveles-pila__secundaria-5">SECUNDARIA</p>
+                <p className="home-niveles-pila__secundaria-5">Secundaria</p>
                 <div className="home-niveles-pila__insignia-3">
                   <div className="home-niveles-pila__punto-3" />
                   <p className="home-niveles-pila__hay-lugar-3">Hay lugar</p>
                 </div>
               </div>
               <h2 className="home-niveles-pila__titulo-3">
-                <span className="home-niveles-pila__matematica-2-ano-3">Matemática · 2.º año</span>
-                <span className="home-niveles-pila__mar-14-oct-17-00-60-min-3">MAR 14 OCT · 17:00 · 60 MIN</span>
+                <span className="home-niveles-pila__matematica-2-ano-3">Matemática, 2.º año</span>
+                <span className="home-niveles-pila__mar-14-oct-17-00-60-min-3">MAR 14 OCT, 17:00, 60 MIN</span>
               </h2>
               <div className="home-niveles-pila__detalle-3">
                 <div className="home-niveles-pila__docente-5">
@@ -708,7 +709,7 @@ export default function Inicio() {
                 </div>
                 <div className="home-niveles-pila__clase-5">
                   <p className="home-niveles-pila__clase-6">Clase</p>
-                  <p className="home-niveles-pila__grupal-hasta-6-3">Grupal · hasta 6</p>
+                  <p className="home-niveles-pila__grupal-hasta-6-3">Grupal, hasta 6</p>
                 </div>
               </div>
               <div className="home-niveles-pila__lugares-3">
@@ -735,15 +736,15 @@ export default function Inicio() {
             <div className="home-niveles-pila__visual-4">
               <div className="home-niveles-pila__tarjeta-de-clase-4">
                 <div className="home-niveles-pila__arriba-4">
-                  <p className="home-niveles-pila__secundaria-6">SECUNDARIA</p>
+                  <p className="home-niveles-pila__secundaria-6">Secundaria</p>
                   <div className="home-niveles-pila__insignia-4">
                     <div className="home-niveles-pila__punto-4" />
                     <p className="home-niveles-pila__hay-lugar-4">Hay lugar</p>
                   </div>
                 </div>
                 <h2 className="home-niveles-pila__titulo-4">
-                  <span className="home-niveles-pila__matematica-2-ano-4">Química · 4.º año</span>
-                  <span className="home-niveles-pila__mar-14-oct-17-00-60-min-4">VIE 17 OCT · 18:00 · 60 MIN</span>
+                  <span className="home-niveles-pila__matematica-2-ano-4">Química, 4.º año</span>
+                  <span className="home-niveles-pila__mar-14-oct-17-00-60-min-4">VIE 17 OCT, 18:00, 60 MIN</span>
                 </h2>
                 <div className="home-niveles-pila__detalle-4">
                   <div className="home-niveles-pila__docente-7">
@@ -756,7 +757,7 @@ export default function Inicio() {
                   </div>
                   <div className="home-niveles-pila__clase-7">
                     <p className="home-niveles-pila__clase-8">Clase</p>
-                    <p className="home-niveles-pila__grupal-hasta-6-4">Grupal · hasta 6</p>
+                    <p className="home-niveles-pila__grupal-hasta-6-4">Grupal, hasta 6</p>
                   </div>
                 </div>
                 <div className="home-niveles-pila__lugares-4">
@@ -782,15 +783,15 @@ export default function Inicio() {
               </div>
               <div className="home-niveles-pila__tarjeta-de-clase-5">
                 <div className="home-niveles-pila__arriba-5">
-                  <p className="home-niveles-pila__secundaria-7">SECUNDARIA</p>
+                  <p className="home-niveles-pila__secundaria-7">Secundaria</p>
                   <div className="home-niveles-pila__insignia-5">
                     <div className="home-niveles-pila__punto-5" />
                     <p className="home-niveles-pila__hay-lugar-5">Hay lugar</p>
                   </div>
                 </div>
                 <h2 className="home-niveles-pila__titulo-5">
-                  <span className="home-niveles-pila__matematica-2-ano-5">Álgebra · 5.º año</span>
-                  <span className="home-niveles-pila__mar-14-oct-17-00-60-min-5">JUE 16 OCT · 16:30 · 60 MIN</span>
+                  <span className="home-niveles-pila__matematica-2-ano-5">Álgebra, 5.º año</span>
+                  <span className="home-niveles-pila__mar-14-oct-17-00-60-min-5">JUE 16 OCT, 16:30, 60 MIN</span>
                 </h2>
                 <div className="home-niveles-pila__detalle-5">
                   <div className="home-niveles-pila__docente-9">
@@ -824,15 +825,15 @@ export default function Inicio() {
               </div>
               <div className="home-niveles-pila__tarjeta-de-clase-6">
                 <div className="home-niveles-pila__arriba-6">
-                  <p className="home-niveles-pila__secundaria-8">SECUNDARIA</p>
+                  <p className="home-niveles-pila__secundaria-8">Secundaria</p>
                   <div className="home-niveles-pila__insignia-6">
                     <div className="home-niveles-pila__punto-6" />
                     <p className="home-niveles-pila__hay-lugar-6">Hay lugar</p>
                   </div>
                 </div>
                 <h2 className="home-niveles-pila__titulo-6">
-                  <span className="home-niveles-pila__matematica-2-ano-6">Matemática · 2.º año</span>
-                  <span className="home-niveles-pila__mar-14-oct-17-00-60-min-6">MAR 14 OCT · 17:00 · 60 MIN</span>
+                  <span className="home-niveles-pila__matematica-2-ano-6">Matemática, 2.º año</span>
+                  <span className="home-niveles-pila__mar-14-oct-17-00-60-min-6">MAR 14 OCT, 17:00, 60 MIN</span>
                 </h2>
                 <div className="home-niveles-pila__detalle-6">
                   <div className="home-niveles-pila__docente-11">
@@ -845,7 +846,7 @@ export default function Inicio() {
                   </div>
                   <div className="home-niveles-pila__clase-11">
                     <p className="home-niveles-pila__clase-12">Clase</p>
-                    <p className="home-niveles-pila__grupal-hasta-6-6">Grupal · hasta 6</p>
+                    <p className="home-niveles-pila__grupal-hasta-6-6">Grupal, hasta 6</p>
                   </div>
                 </div>
                 <div className="home-niveles-pila__lugares-6">
@@ -875,7 +876,7 @@ export default function Inicio() {
         </div>
         <div className="home-niveles-pila__panel-03">
           <div className="home-niveles-pila__texto-5">
-            <p className="home-niveles-pila__terciario-e-ingreso">TERCIARIO E INGRESO</p>
+            <p className="home-niveles-pila__terciario-e-ingreso">Terciario e ingreso</p>
             <p className="home-niveles-pila__parciales-finales-y-el-curso">El curso de ingreso , parciales <br />y finales.</p>
             <p className="home-niveles-pila__clases-focalizadas-para-llegar">Clases focalizadas para llegar con los temas claros. La oferta depende de los docentes disponibles en cada cuatrimestre.</p>
             <div className="home-niveles-pila__lista-5">
@@ -901,7 +902,7 @@ export default function Inicio() {
               <Boton tipo="oscuro" className="home-niveles-pila__boton-sobre-oscuro">Escribir a secretaría</Boton>
             </div>
           </div>
-          <p className="home-niveles-pila__terciario-e-ingreso-2">TERCIARIO E INGRESO</p>
+          <p className="home-niveles-pila__terciario-e-ingreso-2">Terciario e ingreso</p>
           <p className="home-niveles-pila__parciales-finales-y-el-curso-2">Parciales, finales y el curso de ingreso.</p>
           <p className="home-niveles-pila__clases-focalizadas-para-llegar-2">Clases focalizadas para llegar con los temas claros. La oferta depende de los docentes disponibles en cada cuatrimestre.</p>
           <div className="home-niveles-pila__lista-6">
@@ -926,7 +927,7 @@ export default function Inicio() {
           <Boton tipo="oscuro" className="home-niveles-pila__boton-sobre-oscuro-2">Escribir a secretaría</Boton>
           <div className="home-niveles-pila__visual-5">
             <div className="home-niveles-pila__materias">
-              <p className="home-niveles-pila__algunas-materias">ALGUNAS MATERIAS</p>
+              <p className="home-niveles-pila__algunas-materias">Algunas materias</p>
               <div className="home-niveles-pila__chips">
                 <div className="home-niveles-pila__chip">
                   <p className="home-niveles-pila__analisis-matematico-i">Análisis matemático I</p>
@@ -983,7 +984,7 @@ export default function Inicio() {
             </div>
             <div className="home-niveles-pila__visual-6">
               <div className="home-niveles-pila__materias-2">
-                <p className="home-niveles-pila__algunas-materias-2">ALGUNAS MATERIAS</p>
+                <p className="home-niveles-pila__algunas-materias-2">Algunas materias</p>
                 <div className="home-niveles-pila__chips-2">
                   <div className="home-niveles-pila__chip-11">
                     <p className="home-niveles-pila__analisis-matematico-i-2">Análisis matemático I</p>
@@ -1046,7 +1047,7 @@ export default function Inicio() {
       <section className="home-como-se-reserva">
         <div className="home-como-se-reserva__renglones" />
         <div className="home-como-se-reserva__texto">
-          <p className="home-como-se-reserva__como-se-reserva">CÓMO SE RESERVA</p>
+          <p className="home-como-se-reserva__como-se-reserva">Cómo se reserva</p>
           <p className="home-como-se-reserva__cuatro-pasos-y-el-lugar-queda">Cuatro pasos y el lugar queda guardado.</p>
           <div className="home-como-se-reserva__pasos">
             <div className="home-como-se-reserva__paso-1">
@@ -1085,18 +1086,18 @@ export default function Inicio() {
         </div>
         <div className="home-como-se-reserva__turnero">
           <div className="home-como-se-reserva__buscador">
-            <p className="home-como-se-reserva__matematica-secundaria">Matemática · Secundaria</p>
+            <p className="home-como-se-reserva__matematica-secundaria">Matemática, Secundaria</p>
             <div className="home-como-se-reserva__pasos-2">
               <div className="home-como-se-reserva__paso-1-2">
                 <div className="home-como-se-reserva__numero">
-                  <p className="home-como-se-reserva__x">✓</p>
+                  <p className="home-como-se-reserva__x"><Trazo forma="tilde" className="tilde-texto" /></p>
                 </div>
                 <p className="home-como-se-reserva__que-necesitas">Qué necesitás</p>
               </div>
               <div className="home-como-se-reserva__rectangle" />
               <div className="home-como-se-reserva__paso-2-2">
                 <div className="home-como-se-reserva__numero-2">
-                  <p className="home-como-se-reserva__x-2">✓</p>
+                  <p className="home-como-se-reserva__x-2"><Trazo forma="tilde" className="tilde-texto" /></p>
                 </div>
                 <p className="home-como-se-reserva__materia-y-modalidad-2">Materia y modalidad</p>
               </div>
@@ -1147,11 +1148,11 @@ export default function Inicio() {
           </div>
           <div className="home-como-se-reserva__resumen-de-la-reserva">
             <div className="home-como-se-reserva__arriba">
-              <p className="home-como-se-reserva__tu-reserva">TU RESERVA</p>
+              <p className="home-como-se-reserva__tu-reserva">Tu reserva</p>
             </div>
             <div className="home-como-se-reserva__clase">
-              <p className="home-como-se-reserva__matematica-2-ano">Matemática · 2.º año</p>
-              <p className="home-como-se-reserva__mar-14-oct-17-00-presencia">MAR 14 OCT · 17:00 · PRESENCIAL · CAROLINA T.</p>
+              <p className="home-como-se-reserva__matematica-2-ano">Matemática, 2.º año</p>
+              <ul className="datos-reserva"><li><Icono nombre="calendario" />Martes 14 de octubre, 17:00</li><li><Icono nombre="presencial" />Presencial, Chacabuco 1180</li><li><Icono nombre="docente" />Carolina T.</li></ul>
             </div>
             <div className="home-como-se-reserva__rectangle-4" />
             <div className="home-como-se-reserva__montos">
@@ -1172,7 +1173,7 @@ export default function Inicio() {
             <p className="home-como-se-reserva__te-guardamos-el-lugar-15-minut">Te guardamos el lugar 20 minutos mientras pagás.</p>
           </div>
         </div>
-        <p className="home-como-se-reserva__como-se-reserva-2">CÓMO SE RESERVA</p>
+        <p className="home-como-se-reserva__como-se-reserva-2">Cómo se reserva</p>
         <p className="home-como-se-reserva__cuatro-pasos-y-el-lugar-queda-2">Cuatro pasos y el lugar queda guardado.</p>
         <div className="home-como-se-reserva__pasos-3">
           <div className="home-como-se-reserva__paso-1-3">
@@ -1209,8 +1210,8 @@ export default function Inicio() {
           <p className="home-como-se-reserva__sin-crear-cuenta-ni-contrasena-2">sin crear cuenta ni contraseña</p>
         </div>
         <div className="home-como-se-reserva__buscador-2">
-          <p className="home-como-se-reserva__matematica-secundaria-2">Matemática · Secundaria</p>
-          <p className="home-como-se-reserva__paso-3-de-4-horario">PASO 3 DE 4 · HORARIO</p>
+          <p className="home-como-se-reserva__matematica-secundaria-2">Matemática, Secundaria</p>
+          <p className="home-como-se-reserva__paso-3-de-4-horario">Paso 3 de 4, horario</p>
           <p className="home-como-se-reserva__martes-14-de-octubre-2">Martes 14 de octubre</p>
           <div className="home-como-se-reserva__horarios-2">
             <div className="home-como-se-reserva__horario-6">
@@ -1233,11 +1234,11 @@ export default function Inicio() {
         </div>
         <div className="home-como-se-reserva__resumen-de-la-reserva-2">
           <div className="home-como-se-reserva__arriba-2">
-            <p className="home-como-se-reserva__tu-reserva-2">TU RESERVA</p>
+            <p className="home-como-se-reserva__tu-reserva-2">Tu reserva</p>
           </div>
           <div className="home-como-se-reserva__clase-2">
-            <p className="home-como-se-reserva__matematica-2-ano-2">Matemática · 2.º año</p>
-            <p className="home-como-se-reserva__mar-14-oct-17-00-presencia-2">MAR 14 OCT · 17:00 · PRESENCIAL · CAROLINA T.</p>
+            <p className="home-como-se-reserva__matematica-2-ano-2">Matemática, 2.º año</p>
+            <ul className="datos-reserva"><li><Icono nombre="calendario" />Martes 14 de octubre, 17:00</li><li><Icono nombre="presencial" />Presencial, Chacabuco 1180</li><li><Icono nombre="docente" />Carolina T.</li></ul>
           </div>
           <div className="home-como-se-reserva__rectangle-5" />
           <div className="home-como-se-reserva__montos-2">
@@ -1261,7 +1262,7 @@ export default function Inicio() {
       <section className="home-areas">
         <div className="home-areas__encabezado">
           <div className="home-areas__t">
-            <p className="home-areas__las-materias">LAS MATERIAS</p>
+            <p className="home-areas__las-materias">Las materias</p>
             <p className="home-areas__seis-areas-y-una-consulta-para">Seis áreas y una consulta para lo que no está.</p>
           </div>
           <p className="home-areas__toca-un-area-para-ver-sus-mate">Tocá un área para ver sus materias. La oferta cambia con los docentes de cada período.</p>
@@ -1275,7 +1276,7 @@ export default function Inicio() {
             <p className="home-areas__matematica-y-fisica-2">Matemática y física</p>
             <p className="home-areas__n7-materias">7 materias</p>
             <div className="home-areas__ver">
-              <p className="home-areas__ocultar">OCULTAR</p>
+              <p className="home-areas__ocultar">Ocultar</p>
               <Trazo forma="flechita" className="home-areas__trazo" />
             </div>
             <div className="home-areas__chips">
@@ -1310,7 +1311,7 @@ export default function Inicio() {
             <p className="home-areas__lengua-y-escritura-2">Lengua y escritura</p>
             <p className="home-areas__n5-materias">5 materias</p>
             <div className="home-areas__ver-2">
-              <p className="home-areas__ver-materias">VER MATERIAS</p>
+              <p className="home-areas__ver-materias">Ver materias</p>
               <Trazo forma="flechita" className="home-areas__trazo-2" />
             </div>
           </div>
@@ -1322,7 +1323,7 @@ export default function Inicio() {
             <p className="home-areas__ingles-y-otros-idiomas-2">Inglés y otros idiomas</p>
             <p className="home-areas__n3-materias">3 materias</p>
             <div className="home-areas__ver-3">
-              <p className="home-areas__ver-materias-2">VER MATERIAS</p>
+              <p className="home-areas__ver-materias-2">Ver materias</p>
               <Trazo forma="flechita" className="home-areas__trazo-3" />
             </div>
           </div>
@@ -1334,7 +1335,7 @@ export default function Inicio() {
             <p className="home-areas__ciencias-naturales-2">Ciencias naturales</p>
             <p className="home-areas__n4-materias">4 materias</p>
             <div className="home-areas__ver-4">
-              <p className="home-areas__ver-materias-3">VER MATERIAS</p>
+              <p className="home-areas__ver-materias-3">Ver materias</p>
               <Trazo forma="flechita" className="home-areas__trazo-4" />
             </div>
           </div>
@@ -1346,7 +1347,7 @@ export default function Inicio() {
             <p className="home-areas__ciencias-sociales-2">Ciencias sociales</p>
             <p className="home-areas__n6-materias">6 materias</p>
             <div className="home-areas__ver-5">
-              <p className="home-areas__ver-materias-4">VER MATERIAS</p>
+              <p className="home-areas__ver-materias-4">Ver materias</p>
               <Trazo forma="flechita" className="home-areas__trazo-5" />
             </div>
           </div>
@@ -1358,13 +1359,13 @@ export default function Inicio() {
             <p className="home-areas__tecnicas-de-estudio-2">Técnicas de estudio</p>
             <p className="home-areas__para-todos-los-niveles">para todos los niveles</p>
             <div className="home-areas__ver-6">
-              <p className="home-areas__ver-materias-5">VER MATERIAS</p>
+              <p className="home-areas__ver-materias-5">Ver materias</p>
               <Trazo forma="flechita" className="home-areas__trazo-6" />
             </div>
           </div>
         </div>
         <div className="home-areas__tambien">
-          <p className="home-areas__tambien-trabajamos">TAMBIÉN TRABAJAMOS</p>
+          <p className="home-areas__tambien-trabajamos">También trabajamos</p>
           <div className="home-areas__fila">
             <div className="home-areas__chip-8">
               <p className="home-areas__trabajos-practicos">Trabajos prácticos</p>
@@ -1392,7 +1393,7 @@ export default function Inicio() {
             </div>
           </div>
         </div>
-        <p className="home-areas__las-materias-2">LAS MATERIAS</p>
+        <p className="home-areas__las-materias-2">Las materias</p>
         <p className="home-areas__seis-areas-y-una-consulta-para-2">Seis áreas y una consulta para lo que no está.</p>
         <div className="home-areas__lista">
           <div className="home-areas__matematica-y-fisica-3">
@@ -1491,7 +1492,7 @@ export default function Inicio() {
       </section>
       <section className="home-numeros">
         <div className="home-numeros__t">
-          <p className="home-numeros__en-numeros">EN NÚMEROS</p>
+          <p className="home-numeros__en-numeros">En números</p>
           <p className="home-numeros__lo-que-hay-detras-de-cada-clas">Lo que hay detrás de cada clase.</p>
         </div>
         <div className="home-numeros__fila">
@@ -1511,7 +1512,7 @@ export default function Inicio() {
             <p className="home-numeros__el-resto-se-paga-en-el-institu">El resto se paga en el instituto el día de la clase.</p>
           </div>
         </div>
-        <p className="home-numeros__en-numeros-2">EN NÚMEROS</p>
+        <p className="home-numeros__en-numeros-2">En números</p>
         <p className="home-numeros__lo-que-hay-detras-de-cada-clas-2">Lo que hay detrás de cada clase.</p>
         <div className="home-numeros__n2001-3">
           <p className="home-numeros__n2001-4">2001</p>
@@ -1532,7 +1533,7 @@ export default function Inicio() {
       <section className="home-clases-con-lugar">
         <div className="home-clases-con-lugar__cabecera">
           <div className="home-clases-con-lugar__t">
-            <p className="home-clases-con-lugar__esta-semana">ESTA SEMANA</p>
+            <p className="home-clases-con-lugar__esta-semana">Esta semana</p>
             <p className="home-clases-con-lugar__clases-con-lugar">Clases con lugar.</p>
           </div>
           <div className="home-clases-con-lugar__filtros">
@@ -1556,15 +1557,15 @@ export default function Inicio() {
         <div className="home-clases-con-lugar__fila">
           <div className="home-clases-con-lugar__tarjeta-de-clase">
             <div className="home-clases-con-lugar__arriba">
-              <p className="home-clases-con-lugar__secundaria-2">SECUNDARIA</p>
+              <p className="home-clases-con-lugar__secundaria-2">Secundaria</p>
               <div className="home-clases-con-lugar__insignia">
                 <div className="home-clases-con-lugar__punto" />
                 <p className="home-clases-con-lugar__hay-lugar">Hay lugar</p>
               </div>
             </div>
             <h2 className="home-clases-con-lugar__titulo">
-              <span className="home-clases-con-lugar__matematica-2-ano">Matemática · 2.º año</span>
-              <span className="home-clases-con-lugar__mar-14-oct-17-00-60-min">MAR 14 OCT · 17:00 · 60 MIN</span>
+              <span className="home-clases-con-lugar__matematica-2-ano">Matemática, 2.º año</span>
+              <span className="home-clases-con-lugar__mar-14-oct-17-00-60-min">MAR 14 OCT, 17:00, 60 MIN</span>
             </h2>
             <div className="home-clases-con-lugar__detalle">
               <div className="home-clases-con-lugar__docente">
@@ -1577,7 +1578,7 @@ export default function Inicio() {
               </div>
               <div className="home-clases-con-lugar__clase">
                 <p className="home-clases-con-lugar__clase-2">Clase</p>
-                <p className="home-clases-con-lugar__grupal-hasta-6">Grupal · hasta 6</p>
+                <p className="home-clases-con-lugar__grupal-hasta-6">Grupal, hasta 6</p>
               </div>
             </div>
             <div className="home-clases-con-lugar__lugares">
@@ -1603,15 +1604,15 @@ export default function Inicio() {
           </div>
           <div className="home-clases-con-lugar__tarjeta-de-clase-2">
             <div className="home-clases-con-lugar__arriba-2">
-              <p className="home-clases-con-lugar__secundaria-3">PRIMARIA</p>
+              <p className="home-clases-con-lugar__secundaria-3">Primaria</p>
               <div className="home-clases-con-lugar__insignia-2">
                 <div className="home-clases-con-lugar__punto-2" />
                 <p className="home-clases-con-lugar__quedan-2-lugares">Quedan 2 lugares</p>
               </div>
             </div>
             <h2 className="home-clases-con-lugar__titulo-2">
-              <span className="home-clases-con-lugar__matematica-2-ano-2">Prácticas del lenguaje · 5.º</span>
-              <span className="home-clases-con-lugar__mar-14-oct-17-00-60-min-2">MIÉ 15 OCT · 16:00 · 60 MIN</span>
+              <span className="home-clases-con-lugar__matematica-2-ano-2">Prácticas del lenguaje, 5.º</span>
+              <span className="home-clases-con-lugar__mar-14-oct-17-00-60-min-2">MIÉ 15 OCT, 16:00, 60 MIN</span>
             </h2>
             <div className="home-clases-con-lugar__detalle-2">
               <div className="home-clases-con-lugar__docente-3">
@@ -1624,7 +1625,7 @@ export default function Inicio() {
               </div>
               <div className="home-clases-con-lugar__clase-3">
                 <p className="home-clases-con-lugar__clase-4">Clase</p>
-                <p className="home-clases-con-lugar__grupal-hasta-6-2">Grupal · hasta 4</p>
+                <p className="home-clases-con-lugar__grupal-hasta-6-2">Grupal, hasta 4</p>
               </div>
             </div>
             <div className="home-clases-con-lugar__lugares-2">
@@ -1650,15 +1651,15 @@ export default function Inicio() {
           </div>
           <div className="home-clases-con-lugar__tarjeta-de-clase-3">
             <div className="home-clases-con-lugar__arriba-3">
-              <p className="home-clases-con-lugar__secundaria-4">INGRESO</p>
+              <p className="home-clases-con-lugar__secundaria-4">Ingreso</p>
               <div className="home-clases-con-lugar__insignia-3">
                 <div className="home-clases-con-lugar__punto-3" />
                 <p className="home-clases-con-lugar__hay-lugar-2">Hay lugar</p>
               </div>
             </div>
             <h2 className="home-clases-con-lugar__titulo-3">
-              <span className="home-clases-con-lugar__matematica-2-ano-3">Biología · ingreso a Veterinaria</span>
-              <span className="home-clases-con-lugar__mar-14-oct-17-00-60-min-3">JUE 16 OCT · 18:30 · 90 MIN</span>
+              <span className="home-clases-con-lugar__matematica-2-ano-3">Biología, ingreso a Veterinaria</span>
+              <span className="home-clases-con-lugar__mar-14-oct-17-00-60-min-3">JUE 16 OCT, 18:30, 90 MIN</span>
             </h2>
             <div className="home-clases-con-lugar__detalle-3">
               <div className="home-clases-con-lugar__docente-5">
@@ -1692,15 +1693,15 @@ export default function Inicio() {
           </div>
           <div className="home-clases-con-lugar__tarjeta-de-clase-4">
             <div className="home-clases-con-lugar__arriba-4">
-              <p className="home-clases-con-lugar__secundaria-5">SECUNDARIA</p>
+              <p className="home-clases-con-lugar__secundaria-5">Secundaria</p>
               <div className="home-clases-con-lugar__insignia-4">
                 <div className="home-clases-con-lugar__punto-4" />
                 <p className="home-clases-con-lugar__completa">Completa</p>
               </div>
             </div>
             <h2 className="home-clases-con-lugar__titulo-4">
-              <span className="home-clases-con-lugar__matematica-2-ano-4">Química · 4.º año</span>
-              <span className="home-clases-con-lugar__mar-14-oct-17-00-60-min-4">VIE 17 OCT · 17:30 · 60 MIN</span>
+              <span className="home-clases-con-lugar__matematica-2-ano-4">Química, 4.º año</span>
+              <span className="home-clases-con-lugar__mar-14-oct-17-00-60-min-4">VIE 17 OCT, 17:30, 60 MIN</span>
             </h2>
             <div className="home-clases-con-lugar__detalle-4">
               <div className="home-clases-con-lugar__docente-7">
@@ -1713,7 +1714,7 @@ export default function Inicio() {
               </div>
               <div className="home-clases-con-lugar__clase-7">
                 <p className="home-clases-con-lugar__clase-8">Clase</p>
-                <p className="home-clases-con-lugar__grupal-hasta-6-4">Grupal · hasta 6</p>
+                <p className="home-clases-con-lugar__grupal-hasta-6-4">Grupal, hasta 6</p>
               </div>
             </div>
             <div className="home-clases-con-lugar__lugares-4">
@@ -1741,7 +1742,7 @@ export default function Inicio() {
         <div className="home-clases-con-lugar__ver-todo">
           <EnlaceFlecha className="home-clases-con-lugar__enlace-con-flecha" href="/reservar">Ver todos los horarios de la semana</EnlaceFlecha>
         </div>
-        <p className="home-clases-con-lugar__esta-semana-2">ESTA SEMANA</p>
+        <p className="home-clases-con-lugar__esta-semana-2">Esta semana</p>
         <p className="home-clases-con-lugar__clases-con-lugar-2">Clases con lugar.</p>
         <div className="home-clases-con-lugar__filtros-2">
           <div className="home-clases-con-lugar__filtro-6">
@@ -1763,15 +1764,15 @@ export default function Inicio() {
         <div className="home-clases-con-lugar__carrusel">
           <div className="home-clases-con-lugar__tarjeta-de-clase-5">
             <div className="home-clases-con-lugar__arriba-5">
-              <p className="home-clases-con-lugar__secundaria-7">SECUNDARIA</p>
+              <p className="home-clases-con-lugar__secundaria-7">Secundaria</p>
               <div className="home-clases-con-lugar__insignia-5">
                 <div className="home-clases-con-lugar__punto-5" />
                 <p className="home-clases-con-lugar__hay-lugar-3">Hay lugar</p>
               </div>
             </div>
             <h2 className="home-clases-con-lugar__titulo-5">
-              <span className="home-clases-con-lugar__matematica-2-ano-5">Matemática · 2.º año</span>
-              <span className="home-clases-con-lugar__mar-14-oct-17-00-60-min-5">MAR 14 OCT · 17:00 · 60 MIN</span>
+              <span className="home-clases-con-lugar__matematica-2-ano-5">Matemática, 2.º año</span>
+              <span className="home-clases-con-lugar__mar-14-oct-17-00-60-min-5">MAR 14 OCT, 17:00, 60 MIN</span>
             </h2>
             <div className="home-clases-con-lugar__detalle-5">
               <div className="home-clases-con-lugar__docente-9">
@@ -1784,7 +1785,7 @@ export default function Inicio() {
               </div>
               <div className="home-clases-con-lugar__clase-9">
                 <p className="home-clases-con-lugar__clase-10">Clase</p>
-                <p className="home-clases-con-lugar__grupal-hasta-6-5">Grupal · hasta 6</p>
+                <p className="home-clases-con-lugar__grupal-hasta-6-5">Grupal, hasta 6</p>
               </div>
             </div>
             <div className="home-clases-con-lugar__lugares-5">
@@ -1810,15 +1811,15 @@ export default function Inicio() {
           </div>
           <div className="home-clases-con-lugar__tarjeta-de-clase-6">
             <div className="home-clases-con-lugar__arriba-6">
-              <p className="home-clases-con-lugar__secundaria-8">PRIMARIA</p>
+              <p className="home-clases-con-lugar__secundaria-8">Primaria</p>
               <div className="home-clases-con-lugar__insignia-6">
                 <div className="home-clases-con-lugar__punto-6" />
                 <p className="home-clases-con-lugar__quedan-2-lugares-2">Quedan 2 lugares</p>
               </div>
             </div>
             <h2 className="home-clases-con-lugar__titulo-6">
-              <span className="home-clases-con-lugar__matematica-2-ano-6">Prácticas del lenguaje · 5.º</span>
-              <span className="home-clases-con-lugar__mar-14-oct-17-00-60-min-6">MIÉ 15 OCT · 16:00 · 60 MIN</span>
+              <span className="home-clases-con-lugar__matematica-2-ano-6">Prácticas del lenguaje, 5.º</span>
+              <span className="home-clases-con-lugar__mar-14-oct-17-00-60-min-6">MIÉ 15 OCT, 16:00, 60 MIN</span>
             </h2>
             <div className="home-clases-con-lugar__detalle-6">
               <div className="home-clases-con-lugar__docente-11">
@@ -1831,7 +1832,7 @@ export default function Inicio() {
               </div>
               <div className="home-clases-con-lugar__clase-11">
                 <p className="home-clases-con-lugar__clase-12">Clase</p>
-                <p className="home-clases-con-lugar__grupal-hasta-6-6">Grupal · hasta 4</p>
+                <p className="home-clases-con-lugar__grupal-hasta-6-6">Grupal, hasta 4</p>
               </div>
             </div>
             <div className="home-clases-con-lugar__lugares-6">
@@ -1857,15 +1858,15 @@ export default function Inicio() {
           </div>
           <div className="home-clases-con-lugar__tarjeta-de-clase-7">
             <div className="home-clases-con-lugar__arriba-7">
-              <p className="home-clases-con-lugar__secundaria-9">INGRESO</p>
+              <p className="home-clases-con-lugar__secundaria-9">Ingreso</p>
               <div className="home-clases-con-lugar__insignia-7">
                 <div className="home-clases-con-lugar__punto-7" />
                 <p className="home-clases-con-lugar__hay-lugar-4">Hay lugar</p>
               </div>
             </div>
             <h2 className="home-clases-con-lugar__titulo-7">
-              <span className="home-clases-con-lugar__matematica-2-ano-7">Biología · ingreso a Veterinaria</span>
-              <span className="home-clases-con-lugar__mar-14-oct-17-00-60-min-7">JUE 16 OCT · 18:30 · 90 MIN</span>
+              <span className="home-clases-con-lugar__matematica-2-ano-7">Biología, ingreso a Veterinaria</span>
+              <span className="home-clases-con-lugar__mar-14-oct-17-00-60-min-7">JUE 16 OCT, 18:30, 90 MIN</span>
             </h2>
             <div className="home-clases-con-lugar__detalle-7">
               <div className="home-clases-con-lugar__docente-13">
@@ -1908,7 +1909,7 @@ export default function Inicio() {
       <section className="home-aprobados">
         <div className="home-aprobados__fila">
           <div className="home-aprobados__texto">
-            <p className="home-aprobados__los-que-aprobaron">LOS QUE APROBARON</p>
+            <p className="home-aprobados__los-que-aprobaron">Los que aprobaron</p>
             <p className="home-aprobados__el-pizarron-de-los-que-aprobar">El pizarrón de los que aprobaron.</p>
             <p className="home-aprobados__en-la-sede-habia-un-pizarron-e">En la sede había un pizarrón enorme: cada vez que alguien aprobaba, escribíamos su nombre, la materia y la nota. Ahora ese pizarrón también está acá.</p>
             <div className="home-aprobados__hashtag">
@@ -1928,27 +1929,27 @@ export default function Inicio() {
             <div className="home-aprobados__rectangle" />
             <div className="home-aprobados__juli-l">
               <p className="home-aprobados__juli-l-2">Juli L.</p>
-              <p className="home-aprobados__matematica-2-ano">Matemática · 2.º año</p>
+              <p className="home-aprobados__matematica-2-ano">Matemática, 2.º año</p>
               <p className="home-aprobados__n9">9</p>
             </div>
             <div className="home-aprobados__martina-g">
               <p className="home-aprobados__martina-g-2">Martina G.</p>
-              <p className="home-aprobados__biologia-4-ano">Biología · 4.º año</p>
+              <p className="home-aprobados__biologia-4-ano">Biología, 4.º año</p>
               <p className="home-aprobados__n10">10</p>
             </div>
             <div className="home-aprobados__tomas-r">
               <p className="home-aprobados__tomas-r-2">Tomás R.</p>
-              <p className="home-aprobados__fisica-i-ingreso">Física I · ingreso</p>
+              <p className="home-aprobados__fisica-i-ingreso">Física I, ingreso</p>
               <p className="home-aprobados__n8">8</p>
             </div>
             <div className="home-aprobados__bauti-p">
               <p className="home-aprobados__bauti-p-2">Bauti P.</p>
-              <p className="home-aprobados__practicas-del-lenguaje-5">Prácticas del lenguaje · 5.º</p>
+              <p className="home-aprobados__practicas-del-lenguaje-5">Prácticas del lenguaje, 5.º</p>
               <p className="home-aprobados__mb">MB</p>
             </div>
             <div className="home-aprobados__sofi-d">
               <p className="home-aprobados__sofi-d-2">Sofi D.</p>
-              <p className="home-aprobados__quimica-5-ano">Química · 5.º año</p>
+              <p className="home-aprobados__quimica-5-ano">Química, 5.º año</p>
               <p className="home-aprobados__n7">7</p>
             </div>
             <div className="home-aprobados__agus-m">
@@ -1968,7 +1969,7 @@ export default function Inicio() {
         </div>
         <div className="home-aprobados__fotos-de-alumnos">
           <div className="home-aprobados__cabecera">
-            <p className="home-aprobados__las-fotos-que-nos-mandan">LAS FOTOS QUE NOS MANDAN</p>
+            <p className="home-aprobados__las-fotos-que-nos-mandan">Las fotos que nos mandan</p>
             <p className="home-aprobados__con-la-prueba-en-la-mano-com">(con la prueba en la mano, como corresponde)</p>
           </div>
           <div className="home-aprobados__polaroids">
@@ -1982,7 +1983,7 @@ export default function Inicio() {
                   <p className="home-aprobados__martina">Martina</p>
                   <p className="home-aprobados__n10-2">10</p>
                 </div>
-                <p className="home-aprobados__biologia-4-ano-2">Biología · 4.º año</p>
+                <p className="home-aprobados__biologia-4-ano-2">Biología, 4.º año</p>
                 <p className="home-aprobados__nodejesnadaeneltintero-2">#NoDejesNadaEnElTintero</p>
               </div>
             </div>
@@ -1995,7 +1996,7 @@ export default function Inicio() {
                   <p className="home-aprobados__tomas">Tomás</p>
                   <p className="home-aprobados__n8-2">8</p>
                 </div>
-                <p className="home-aprobados__fisica-i-ingreso-2">Física I · ingreso</p>
+                <p className="home-aprobados__fisica-i-ingreso-2">Física I, ingreso</p>
                 <p className="home-aprobados__nodejesnadaeneltintero-3">#NoDejesNadaEnElTintero</p>
               </div>
             </div>
@@ -2009,7 +2010,7 @@ export default function Inicio() {
                   <p className="home-aprobados__juli">Juli</p>
                   <p className="home-aprobados__n9-2">9</p>
                 </div>
-                <p className="home-aprobados__matematica-2-ano-2">Matemática · 2.º año</p>
+                <p className="home-aprobados__matematica-2-ano-2">Matemática, 2.º año</p>
                 <p className="home-aprobados__nodejesnadaeneltintero-4">#NoDejesNadaEnElTintero</p>
               </div>
             </div>
@@ -2028,7 +2029,7 @@ export default function Inicio() {
             </div>
           </div>
         </div>
-        <p className="home-aprobados__los-que-aprobaron-2">LOS QUE APROBARON</p>
+        <p className="home-aprobados__los-que-aprobaron-2">Los que aprobaron</p>
         <p className="home-aprobados__el-pizarron-de-los-que-aprobar-2">El pizarrón de los que aprobaron.</p>
         <p className="home-aprobados__en-la-sede-habia-un-pizarron-e-2">En la sede había un pizarrón enorme: cada vez que alguien aprobaba, escribíamos su nombre, la materia y la nota. Ahora ese pizarrón también está acá.</p>
         <div className="home-aprobados__hashtag-2">
@@ -2046,35 +2047,35 @@ export default function Inicio() {
             <div className="home-aprobados__juli-l-3">
               <div className="home-aprobados__alumno">
                 <p className="home-aprobados__juli-l-4">Juli L.</p>
-                <p className="home-aprobados__matematica-2-ano-3">Matemática · 2.º año</p>
+                <p className="home-aprobados__matematica-2-ano-3">Matemática, 2.º año</p>
               </div>
               <p className="home-aprobados__n9-3">9</p>
             </div>
             <div className="home-aprobados__martina-g-3">
               <div className="home-aprobados__alumno-2">
                 <p className="home-aprobados__martina-g-4">Martina G.</p>
-                <p className="home-aprobados__biologia-4-ano-3">Biología · 4.º año</p>
+                <p className="home-aprobados__biologia-4-ano-3">Biología, 4.º año</p>
               </div>
               <p className="home-aprobados__n10-3">10</p>
             </div>
             <div className="home-aprobados__tomas-r-3">
               <div className="home-aprobados__alumno-3">
                 <p className="home-aprobados__tomas-r-4">Tomás R.</p>
-                <p className="home-aprobados__fisica-i-ingreso-3">Física I · ingreso</p>
+                <p className="home-aprobados__fisica-i-ingreso-3">Física I, ingreso</p>
               </div>
               <p className="home-aprobados__n8-3">8</p>
             </div>
             <div className="home-aprobados__bauti-p-3">
               <div className="home-aprobados__alumno-4">
                 <p className="home-aprobados__bauti-p-4">Bauti P.</p>
-                <p className="home-aprobados__practicas-del-lenguaje-5-2">Prácticas del lenguaje · 5.º</p>
+                <p className="home-aprobados__practicas-del-lenguaje-5-2">Prácticas del lenguaje, 5.º</p>
               </div>
               <p className="home-aprobados__mb-2">MB</p>
             </div>
             <div className="home-aprobados__sofi-d-3">
               <div className="home-aprobados__alumno-5">
                 <p className="home-aprobados__sofi-d-4">Sofi D.</p>
-                <p className="home-aprobados__quimica-5-ano-2">Química · 5.º año</p>
+                <p className="home-aprobados__quimica-5-ano-2">Química, 5.º año</p>
               </div>
               <p className="home-aprobados__n7-2">7</p>
             </div>
@@ -2097,7 +2098,7 @@ export default function Inicio() {
         </div>
         <p className="home-aprobados__aprobaste-subi-la-foto-con-t-2">¿Aprobaste? Subí la foto con tu prueba y etiquetanos.</p>
         <Boton tipo="primario" className="home-aprobados__ver-en-instagram-2" href="https://www.instagram.com/eltintero.apoyoescolar/">Ver en Instagram</Boton>
-        <p className="home-aprobados__las-fotos-que-nos-mandan-2">LAS FOTOS QUE NOS MANDAN</p>
+        <p className="home-aprobados__las-fotos-que-nos-mandan-2">Las fotos que nos mandan</p>
         <div className="home-aprobados__carrusel">
           <div className="home-aprobados__polaroid-martina-2">
             <div className="home-aprobados__foto-alumno-con-su-prueba-5">
@@ -2109,7 +2110,7 @@ export default function Inicio() {
                 <p className="home-aprobados__martina-2">Martina</p>
                 <p className="home-aprobados__n10-4">10</p>
               </div>
-              <p className="home-aprobados__biologia-4-ano-4">Biología · 4.º año</p>
+              <p className="home-aprobados__biologia-4-ano-4">Biología, 4.º año</p>
               <p className="home-aprobados__nodejesnadaeneltintero-7">#NoDejesNadaEnElTintero</p>
             </div>
           </div>
@@ -2122,7 +2123,7 @@ export default function Inicio() {
                 <p className="home-aprobados__tomas-2">Tomás</p>
                 <p className="home-aprobados__n8-4">8</p>
               </div>
-              <p className="home-aprobados__fisica-i-ingreso-4">Física I · ingreso</p>
+              <p className="home-aprobados__fisica-i-ingreso-4">Física I, ingreso</p>
               <p className="home-aprobados__nodejesnadaeneltintero-8">#NoDejesNadaEnElTintero</p>
             </div>
           </div>
@@ -2136,7 +2137,7 @@ export default function Inicio() {
                 <p className="home-aprobados__juli-2">Juli</p>
                 <p className="home-aprobados__n9-4">9</p>
               </div>
-              <p className="home-aprobados__matematica-2-ano-4">Matemática · 2.º año</p>
+              <p className="home-aprobados__matematica-2-ano-4">Matemática, 2.º año</p>
               <p className="home-aprobados__nodejesnadaeneltintero-9">#NoDejesNadaEnElTintero</p>
             </div>
           </div>
@@ -2165,7 +2166,7 @@ export default function Inicio() {
       <section className="home-cartelera">
         <div className="home-cartelera__renglones" />
         <h2 className="home-cartelera__titulo">
-          <span className="home-cartelera__avisos">AVISOS</span>
+          <span className="home-cartelera__avisos">Avisos</span>
           <span className="home-cartelera__t">
             <span className="home-cartelera__l">
               <span className="home-cartelera__lo-que-esta-en-la">Lo que está en la</span>
@@ -2175,7 +2176,7 @@ export default function Inicio() {
           </span>
           <span className="home-cartelera__fechas-cambios-de-horario-y-n">Fechas, cambios de horario y novedades del instituto. Se actualiza todas las semanas.</span>
         </h2>
-        <p className="home-cartelera__avisos-2">AVISOS</p>
+        <p className="home-cartelera__avisos-2">Avisos</p>
         <div className="home-cartelera__t-2">
           <p className="home-cartelera__lo-que-esta-en-la-2">Lo que está en la</p>
           <p className="home-cartelera__cartelera-2">cartelera.</p>
@@ -2185,7 +2186,7 @@ export default function Inicio() {
           <div className="home-cartelera__nota-adhesiva">
             <p className="home-cartelera__texto">Inscripciones abiertas para el segundo cuatrimestre.</p>
             <div className="home-cartelera__pie">
-              <p className="home-cartelera__aviso-nov">AVISO · OCT</p>
+              <p className="home-cartelera__aviso-nov">AVISO, OCT</p>
               <p className="home-cartelera__reserva">→ reservá</p>
             </div>
             <div className="home-cartelera__chinche" />
@@ -2193,8 +2194,8 @@ export default function Inicio() {
           <div className="home-cartelera__nota-adhesiva-2">
             <p className="home-cartelera__texto-2">Mesas de diciembre: armamos grupos de repaso por materia.</p>
             <div className="home-cartelera__pie-2">
-              <p className="home-cartelera__aviso-nov-2">MESAS · DIC</p>
-              <p className="home-cartelera__reserva-2">✓ hay lugar</p>
+              <p className="home-cartelera__aviso-nov-2">MESAS, DIC</p>
+              <p className="home-cartelera__reserva-2"><Trazo forma="tilde" className="tilde-texto" /> hay lugar</p>
             </div>
             <div className="home-cartelera__chinche-2" />
           </div>
@@ -2202,14 +2203,14 @@ export default function Inicio() {
             <p className="home-cartelera__texto-3">Feriado del lunes: no hay clases presenciales, sí online.</p>
             <div className="home-cartelera__pie-3">
               <p className="home-cartelera__aviso-nov-3">FERIADO</p>
-              <p className="home-cartelera__reserva-3">online ✓</p>
+              <p className="home-cartelera__reserva-3">online <Trazo forma="tilde" className="tilde-texto" /></p>
             </div>
             <div className="home-cartelera__chinche-3" />
           </div>
           <div className="home-cartelera__nota-adhesiva-4">
             <p className="home-cartelera__texto-4">Ingreso universitario: grupos desde febrero, presencial y online.</p>
             <div className="home-cartelera__pie-4">
-              <p className="home-cartelera__aviso-nov-4">INGRESO · FEB</p>
+              <p className="home-cartelera__aviso-nov-4">INGRESO, FEB</p>
               <p className="home-cartelera__reserva-4">preguntá</p>
             </div>
             <div className="home-cartelera__chinche-4" />
@@ -2218,7 +2219,7 @@ export default function Inicio() {
             <p className="home-cartelera__texto-5">Primera clase: traé la carpeta y la última evaluación.</p>
             <div className="home-cartelera__pie-5">
               <p className="home-cartelera__aviso-nov-5">PARA EMPEZAR</p>
-              <p className="home-cartelera__reserva-5">✓</p>
+              <p className="home-cartelera__reserva-5"><Trazo forma="tilde" className="tilde-texto" /></p>
             </div>
             <div className="home-cartelera__chinche-5" />
           </div>
@@ -2228,12 +2229,12 @@ export default function Inicio() {
       <section className="home-equipo">
         <div className="home-equipo__encabezado">
           <div className="home-equipo__t">
-            <p className="home-equipo__equipo">EQUIPO</p>
+            <p className="home-equipo__equipo">Equipo</p>
             <p className="home-equipo__quienes-ensenan">Quiénes enseñan.</p>
           </div>
           <p className="home-equipo__docentes-de-cada-area-coordin">Docentes de cada área, coordinados desde el instituto. Cada uno da las materias que conoce de verdad.</p>
         </div>
-        <p className="home-equipo__equipo-2">EQUIPO</p>
+        <p className="home-equipo__equipo-2">Equipo</p>
         <p className="home-equipo__quienes-ensenan-2">Quiénes enseñan.</p>
         <div className="home-equipo__grilla">
           <div className="home-equipo__sandra-gago">
@@ -2246,13 +2247,13 @@ export default function Inicio() {
             <div className="home-equipo__foto-2" />
             <div className="home-equipo__frame-2" />
             <p className="home-equipo__docente-de-matematica-y-fisica">Laura M.</p>
-            <p className="home-equipo__secundaria-terciario-e-ingres">Primaria · todas las materias</p>
+            <p className="home-equipo__secundaria-terciario-e-ingres">Primaria, todas las materias</p>
           </div>
           <div className="home-equipo__fausto-i">
             <div className="home-equipo__foto-3" />
             <div className="home-equipo__frame-3" />
             <p className="home-equipo__docente-de-matematica-y-fisica-2">Fausto I.</p>
-            <p className="home-equipo__secundaria-terciario-e-ingres-2">Primaria · 1.º a 3.º grado</p>
+            <p className="home-equipo__secundaria-terciario-e-ingres-2">Primaria, 1.º a 3.º grado</p>
           </div>
           <div className="home-equipo__pollo-s">
             <div className="home-equipo__foto-4" />
@@ -2295,12 +2296,12 @@ export default function Inicio() {
         <div className="home-preguntas__renglones" />
         <div className="home-preguntas__margen" />
         <div className="home-preguntas__texto">
-          <p className="home-preguntas__preguntas">PREGUNTAS</p>
+          <p className="home-preguntas__preguntas">Preguntas</p>
           <p className="home-preguntas__lo-que-siempre-nos-preguntan">Lo que siempre nos preguntan.</p>
           <p className="home-preguntas__te-queda-otra-duda-escribino">¿Te queda otra duda? Escribinos por WhatsApp y te responde secretaría.</p>
           <Boton tipo="secundario" className="home-preguntas__boton">Escribir por WhatsApp</Boton>
         </div>
-        <p className="home-preguntas__preguntas-2">PREGUNTAS</p>
+        <p className="home-preguntas__preguntas-2">Preguntas</p>
         <p className="home-preguntas__lo-que-siempre-nos-preguntan-2">Lo que siempre nos preguntan.</p>
         <div className="home-preguntas__acordeon">
           <div className="home-preguntas__pregunta">
@@ -2357,7 +2358,7 @@ export default function Inicio() {
       </section>
       <section className="home-cierre">
         <div className="home-cierre__t">
-          <p className="home-cierre__proximo-paso">PRÓXIMO PASO</p>
+          <p className="home-cierre__proximo-paso">Próximo paso</p>
           <div className="home-cierre__l">
             <p className="home-cierre__tres-formas-de">Tres formas de</p>
             <div className="home-cierre__resaltador">
@@ -2367,7 +2368,7 @@ export default function Inicio() {
         </div>
         <div className="home-cierre__tarjetas">
           <div className="home-cierre__reserva-una-clase">
-            <p className="home-cierre__para-empezar-ya">PARA EMPEZAR YA</p>
+            <p className="home-cierre__para-empezar-ya">Para empezar ya</p>
             <p className="home-cierre__reserva-una-clase-2">Reservá una clase</p>
             <p className="home-cierre__elegis-materia-y-horario-paga">Elegís materia y horario, pagás la seña y listo.</p>
             <div className="home-cierre__pildora">
@@ -2378,21 +2379,21 @@ export default function Inicio() {
             <Boton tipo="primario" className="home-cierre__boton" href="/reservar">Reservar una clase</Boton>
           </div>
           <div className="home-cierre__algo-mas-especifico">
-            <p className="home-cierre__para-casos-especiales">PARA CASOS ESPECIALES</p>
+            <p className="home-cierre__para-casos-especiales">Para casos especiales</p>
             <p className="home-cierre__algo-mas-especifico-2">Algo más específico</p>
             <p className="home-cierre__una-materia-de-tu-carrera-un">Una materia de tu carrera, un grupo nuevo o varias materias a la vez: lo coordina secretaría.</p>
             <div className="home-cierre__espacio-2" />
             <Boton tipo="secundario" className="home-cierre__boton-2">Escribir por WhatsApp</Boton>
           </div>
           <div className="home-cierre__pasa-por-la-sede">
-            <p className="home-cierre__para-conocernos">PARA CONOCERNOS</p>
+            <p className="home-cierre__para-conocernos">Para conocernos</p>
             <p className="home-cierre__pasa-por-la-sede-2">Pasá por la sede</p>
             <p className="home-cierre__fotos-del-lugar-horarios-y-co">Fotos del lugar, horarios y cómo llegar. Antes de reservar, si querés verlo.</p>
             <div className="home-cierre__espacio-3" />
             <Boton tipo="primario" className="home-cierre__boton-3">Ver la sede</Boton>
           </div>
         </div>
-        <p className="home-cierre__proximo-paso-2">PRÓXIMO PASO</p>
+        <p className="home-cierre__proximo-paso-2">Próximo paso</p>
         <div className="home-cierre__l-2">
           <p className="home-cierre__tres-formas-de-2">Tres formas de</p>
           <div className="home-cierre__resaltador-2">
@@ -2400,7 +2401,7 @@ export default function Inicio() {
           </div>
         </div>
         <div className="home-cierre__reserva-una-clase-3">
-          <p className="home-cierre__para-empezar-ya-2">PARA EMPEZAR YA</p>
+          <p className="home-cierre__para-empezar-ya-2">Para empezar ya</p>
           <p className="home-cierre__reserva-una-clase-4">Reservá una clase</p>
           <p className="home-cierre__elegis-materia-y-horario-paga-2">Elegís materia y horario, pagás la seña y listo.</p>
           <div className="home-cierre__pildora-2">
@@ -2410,13 +2411,13 @@ export default function Inicio() {
           <Boton tipo="primario" className="home-cierre__boton-4" href="/reservar">Reservar una clase</Boton>
         </div>
         <div className="home-cierre__algo-mas-especifico-3">
-          <p className="home-cierre__para-casos-especiales-2">PARA CASOS ESPECIALES</p>
+          <p className="home-cierre__para-casos-especiales-2">Para casos especiales</p>
           <p className="home-cierre__algo-mas-especifico-4">Algo más específico</p>
           <p className="home-cierre__una-materia-de-tu-carrera-un-2">Una materia de tu carrera, un grupo nuevo o varias materias a la vez: lo coordina secretaría.</p>
           <Boton tipo="secundario" className="home-cierre__boton-5">Escribir por WhatsApp</Boton>
         </div>
         <div className="home-cierre__pasa-por-la-sede-3">
-          <p className="home-cierre__para-conocernos-2">PARA CONOCERNOS</p>
+          <p className="home-cierre__para-conocernos-2">Para conocernos</p>
           <p className="home-cierre__pasa-por-la-sede-4">Pasá por la sede</p>
           <p className="home-cierre__fotos-del-lugar-horarios-y-co-2">Fotos del lugar, horarios y cómo llegar. Antes de reservar, si querés verlo.</p>
           <Boton tipo="primario" className="home-cierre__boton-6">Ver la sede</Boton>

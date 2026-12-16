@@ -73,7 +73,7 @@ export default function AgendaDocente() {
                 <div className="d-pantalla__arriba">
                   <p className="d-pantalla__n17-30-18-30">17:30–18:30</p>
                 </div>
-                <p className="d-pantalla__matematica-3-ano">Matemática · 3.º año</p>
+                <p className="d-pantalla__matematica-3-ano">Matemática, 3.º año</p>
                 <div className="d-pantalla__alumnos">
                   <div className="d-pantalla__alumno-nico-f">
                     <div className="d-pantalla__punto" />
@@ -105,7 +105,7 @@ export default function AgendaDocente() {
                 <div className="d-pantalla__arriba-2">
                   <p className="d-pantalla__n17-00-18-00">17:00–18:00</p>
                 </div>
-                <p className="d-pantalla__matematica-2-ano">Matemática · 2.º año</p>
+                <p className="d-pantalla__matematica-2-ano">Matemática, 2.º año</p>
                 <div className="d-pantalla__alumnos-2">
                   <div className="d-pantalla__alumno-juli-r">
                     <div className="d-pantalla__punto-7" />
@@ -135,7 +135,7 @@ export default function AgendaDocente() {
                 <div className="d-pantalla__arriba-3">
                   <p className="d-pantalla__n18-30-19-30">18:30–19:30</p>
                 </div>
-                <p className="d-pantalla__fisica-5-ano">Física · 5.º año</p>
+                <p className="d-pantalla__fisica-5-ano">Física, 5.º año</p>
                 <div className="d-pantalla__alumnos-3">
                   <div className="d-pantalla__alumno-lucia-g">
                     <div className="d-pantalla__punto-13" />
@@ -148,7 +148,7 @@ export default function AgendaDocente() {
                 <div className="d-pantalla__arriba-4">
                   <p className="d-pantalla__n17-00-18-00-2">17:00–18:00</p>
                 </div>
-                <p className="d-pantalla__matematica-1-ano">Matemática · 1.º año</p>
+                <p className="d-pantalla__matematica-1-ano">Matemática, 1.º año</p>
                 <div className="d-pantalla__alumnos-4">
                   <div className="d-pantalla__alumno-lu-p">
                     <div className="d-pantalla__punto-14" />
@@ -182,9 +182,9 @@ export default function AgendaDocente() {
             </div>
             <div className="d-pantalla__turno-elegido">
               <div className="d-pantalla__cinta-5" />
-              <p className="d-pantalla__martes-14-17-00-a-18-00-presencial">MARTES 14 · 17:00 A 18:00 · PRESENCIAL</p>
-              <p className="d-pantalla__matematica-2-ano-2">Matemática · 2.º año</p>
-              <p className="d-pantalla__n3-de-6-lugares-ocupados-grupo">3 de 6 lugares ocupados · grupo</p>
+              <p className="d-pantalla__martes-14-17-00-a-18-00-presencial">MARTES 14, 17:00 A 18:00, PRESENCIAL</p>
+              <p className="d-pantalla__matematica-2-ano-2">Matemática, 2.º año</p>
+              <p className="d-pantalla__n3-de-6-lugares-ocupados-grupo">3 de 6 lugares ocupados, grupo</p>
               <div className="d-pantalla__alumnos-5">
                 <div className="d-pantalla__juli-rios">
                   <div className="d-pantalla__punto-20" />
@@ -253,7 +253,7 @@ export default function AgendaDocente() {
             <Logo className="d-pantalla__marca-logo" />
             <div className="d-pantalla__t-7">
               <p className="d-pantalla__el-tintero">El Tintero</p>
-              <p className="d-pantalla__panel">PANEL</p>
+              <p className="d-pantalla__panel">Panel</p>
             </div>
           </div>
           <div className="d-pantalla__item-mi-agenda">
@@ -332,7 +332,7 @@ export default function AgendaDocente() {
               <div className="d-pantalla__arriba-5">
                 <p className="d-pantalla__n17-00-18-00-3">17:00–18:00</p>
               </div>
-              <p className="d-pantalla__matematica-2-ano-3">Matemática · 2.º año</p>
+              <p className="d-pantalla__matematica-2-ano-3">Matemática, 2.º año</p>
               <div className="d-pantalla__alumnos-6">
                 <div className="d-pantalla__alumno-juli-r-2">
                   <div className="d-pantalla__punto-30" />
@@ -362,7 +362,7 @@ export default function AgendaDocente() {
               <div className="d-pantalla__arriba-6">
                 <p className="d-pantalla__n18-30-19-30-2">18:30–19:30</p>
               </div>
-              <p className="d-pantalla__fisica-5-ano-2">Física · 5.º año</p>
+              <p className="d-pantalla__fisica-5-ano-2">Física, 5.º año</p>
               <div className="d-pantalla__alumnos-7">
                 <div className="d-pantalla__alumno-lucia-g-2">
                   <div className="d-pantalla__punto-36" />

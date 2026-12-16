@@ -1,5 +1,6 @@
 // Generado desde Figma (p4). Los cambios de diseño se hacen en Figma y se vuelve a generar.
 import "./Modalidades.css";
+import Icono from "../componentes/Icono.jsx";
 
 export default function Modalidades() {
   return (
@@ -72,7 +73,7 @@ export default function Modalidades() {
                 <p className="p4-section__en-la-sede">En la sede</p>
               </div>
               <div className="p4-section__heading-3">
-                <p className="p4-section__presencial">Presencial</p>
+                <p className="p4-section__presencial"><Icono nombre="presencial" className="icono--titulo" />Presencial</p>
               </div>
               <div className="p4-section__container-5">
                 <p className="p4-section__clases-en-la-sede-de-el-tintero-en-tandil-con-mesa-compartida-pizarron-y-el-material-a-mano"><span className="solo-escritorio">Clases en la sede de El Tintero, en Tandil, con mesa compartida,<br />pizarrón y el material a mano.</span><span className="solo-celular">Clases en la sede de El Tintero, en<br />Tandil, con mesa compartida, pizarrón y<br />el material a mano.</span></p>
@@ -94,7 +95,7 @@ export default function Modalidades() {
               <div className="p4-section__horizontalborder">
                 <div className="p4-section__container-6">
                   <div className="p4-section__container-7">
-                    <p className="p4-section__donde">Dónde</p>
+                    <p className="p4-section__donde"><Icono nombre="ubicacion" />Dónde</p>
                   </div>
                   <div className="p4-section__container-8">
                     <p className="p4-section__chacabuco-1180-tandil"><span className="solo-escritorio">Chacabuco 1180, Tandil</span><span className="solo-celular">Chacabuco 1180,<br />Tandil</span></p>
@@ -102,7 +103,7 @@ export default function Modalidades() {
                 </div>
                 <div className="p4-section__container-9">
                   <div className="p4-section__container-10">
-                    <p className="p4-section__recibis">Recibís</p>
+                    <p className="p4-section__recibis"><Icono nombre="mensaje" />Recibís</p>
                   </div>
                   <div className="p4-section__container-11">
                     <p className="p4-section__direccion-e-indicaciones">Dirección e<br />indicaciones</p>
@@ -110,7 +111,7 @@ export default function Modalidades() {
                 </div>
                 <div className="p4-section__container-12">
                   <div className="p4-section__container-13">
-                    <p className="p4-section__ideal-para">Ideal para</p>
+                    <p className="p4-section__ideal-para"><Icono nombre="nivel" />Ideal para</p>
                   </div>
                   <div className="p4-section__container-14">
                     <p className="p4-section__primaria-y-quien-estudia-mejor-acompanado">Primaria y quien<br />estudia mejor<br />acompañado</p>
@@ -126,7 +127,7 @@ export default function Modalidades() {
                 <p className="p4-section__por-videollamada">Por videollamada</p>
               </div>
               <div className="p4-section__heading-3-2">
-                <p className="p4-section__online">Online</p>
+                <p className="p4-section__online"><Icono nombre="online" className="icono--titulo" />Online</p>
               </div>
               <div className="p4-section__container-16">
                 <p className="p4-section__la-clase-se-da-por-videollamada-con-pantalla-y-pizarra-compartidas-mismo-docente-y-misma-duracion-que-en-la-sede"><span className="solo-escritorio">La clase se da por videollamada, con pantalla y pizarra compartidas.<br />Mismo docente y misma duración que en la sede.</span><span className="solo-celular">La clase se da por videollamada, con<br />pantalla y pizarra compartidas. Mismo<br />docente y misma duración que en la<br />sede.</span></p>
@@ -148,7 +149,7 @@ export default function Modalidades() {
               <div className="p4-section__horizontalborder-2">
                 <div className="p4-section__container-17">
                   <div className="p4-section__container-18">
-                    <p className="p4-section__donde-2">Dónde</p>
+                    <p className="p4-section__donde-2"><Icono nombre="ubicacion" />Dónde</p>
                   </div>
                   <div className="p4-section__container-19">
                     <p className="p4-section__desde-donde-estes"><span className="solo-escritorio">Desde donde estés</span><span className="solo-celular">Desde donde<br />estés</span></p>
@@ -156,7 +157,7 @@ export default function Modalidades() {
                 </div>
                 <div className="p4-section__container-20">
                   <div className="p4-section__container-21">
-                    <p className="p4-section__recibis-2">Recibís</p>
+                    <p className="p4-section__recibis-2"><Icono nombre="mensaje" />Recibís</p>
                   </div>
                   <div className="p4-section__container-22">
                     <p className="p4-section__enlace-de-la-videollamada">Enlace de la<br />videollamada</p>
@@ -164,7 +165,7 @@ export default function Modalidades() {
                 </div>
                 <div className="p4-section__container-23">
                   <div className="p4-section__container-24">
-                    <p className="p4-section__ideal-para-2">Ideal para</p>
+                    <p className="p4-section__ideal-para-2"><Icono nombre="nivel" />Ideal para</p>
                   </div>
                   <div className="p4-section__container-25">
                     <p className="p4-section__secundaria-terciario-e-ingreso"><span className="solo-escritorio">Secundaria, terciario<br />e ingreso</span><span className="solo-celular">Secundaria,<br />terciario e ingreso</span></p>

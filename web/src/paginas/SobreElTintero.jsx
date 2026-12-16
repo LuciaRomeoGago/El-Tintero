@@ -9,7 +9,7 @@ export default function SobreElTintero() {
         <div className="p3-hero__renglones" />
         <div className="p3-hero__margen" />
         <div className="p3-hero__texto">
-          <p className="p3-hero__sobre-el-tintero">SOBRE EL TINTERO</p>
+          <p className="p3-hero__sobre-el-tintero">Sobre El Tintero</p>
           <h1 className="p3-hero__titulo">
             <span className="p3-hero__desde-2001">Desde 2001,</span>
             <span className="p3-hero__l2">
@@ -40,7 +40,7 @@ export default function SobreElTintero() {
       <section className="p3-pila">
         <div className="p3-pila__recorrido">
           <div className="p3-pila__encabezado">
-            <p className="p3-pila__el-recorrido">EL RECORRIDO</p>
+            <p className="p3-pila__el-recorrido">El recorrido</p>
             <p className="p3-pila__tres-direcciones-y-una-pausa">Tres direcciones y una pausa.</p>
           </div>
           <div className="p3-pila__linea-de-tiempo">
@@ -94,7 +94,7 @@ export default function SobreElTintero() {
         <div className="p3-pila__las-clases-de-antes">
           <div className="p3-pila__renglones" />
           <div className="p3-pila__encabezado-2">
-            <p className="p3-pila__las-clases-de-antes-2">LAS CLASES DE ANTES</p>
+            <p className="p3-pila__las-clases-de-antes-2">Las clases de antes</p>
             <p className="p3-pila__mesas-largas-carpetas-abierta">Mesas largas, carpetas abiertas.</p>
             <p className="p3-pila__algunas-fotos-de-las-clases-en">Algunas fotos de las clases de esos años, con los grupos de siempre.</p>
           </div>
@@ -152,7 +152,7 @@ export default function SobreElTintero() {
       <section className="p3-equipo">
         <div className="p3-equipo__encabezado">
           <div className="p3-equipo__t">
-            <p className="p3-equipo__equipo">EQUIPO</p>
+            <p className="p3-equipo__equipo">Equipo</p>
             <p className="p3-equipo__quienes-ensenan">El equipo de la vuelta.</p>
           </div>
           <p className="p3-equipo__docentes-de-cada-area-coordin">Docentes de cada área, coordinados desde el instituto. Cada uno da las materias que conoce de verdad.</p>
@@ -168,13 +168,13 @@ export default function SobreElTintero() {
             <div className="p3-equipo__foto-2" />
             <div className="p3-equipo__frame-2" />
             <p className="p3-equipo__docente-de-matematica-y-fisica">Laura M.</p>
-            <p className="p3-equipo__secundaria-terciario-e-ingres">Primaria · todas las materias</p>
+            <p className="p3-equipo__secundaria-terciario-e-ingres">Primaria, todas las materias</p>
           </div>
           <div className="p3-equipo__fausto-i">
             <div className="p3-equipo__foto-3" />
             <div className="p3-equipo__frame-3" />
             <p className="p3-equipo__docente-de-matematica-y-fisica-2">Fausto I.</p>
-            <p className="p3-equipo__secundaria-terciario-e-ingres-2">Primaria · 1.º a 3.º grado</p>
+            <p className="p3-equipo__secundaria-terciario-e-ingres-2">Primaria, 1.º a 3.º grado</p>
           </div>
           <div className="p3-equipo__pollo-s">
             <div className="p3-equipo__foto-4" />
@@ -205,7 +205,7 @@ export default function SobreElTintero() {
       <section className="p3-pila-2">
         <div className="p3-pila-2__los-de-antes">
           <div className="p3-pila-2__texto">
-            <p className="p3-pila-2__los-que-pasaron">LOS QUE PASARON</p>
+            <p className="p3-pila-2__los-que-pasaron">Los que pasaron</p>
             <p className="p3-pila-2__docentes-que-hicieron-el-tinte">Docentes que hicieron El Tintero.</p>
             <p className="p3-pila-2__profesoras-y-profesores-de-his">Profesoras y profesores de historia, inglés, lengua, matemática y ciencias que enseñaron acá durante todos estos años. Gracias por cada clase.</p>
           </div>
@@ -227,7 +227,7 @@ export default function SobreElTintero() {
         </div>
         <div className="p3-pila-2__cierre">
           <div className="p3-pila-2__t">
-            <p className="p3-pila-2__proximo-paso">PRÓXIMO PASO</p>
+            <p className="p3-pila-2__proximo-paso">Próximo paso</p>
             <p className="p3-pila-2__reserva-una-clase-o-escribinos">Reservá una clase o escribinos.</p>
             <p className="p3-pila-2__que-no-te-quede-nada-en-el-ti">¡Que no te quede nada en el tintero!</p>
           </div>

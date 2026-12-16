@@ -16,7 +16,7 @@ export default function ReservaCancelada() {
         <p className="t3-cuerpo__el-lugar-de-juli-esta-confirma">La reserva de Juli quedó cancelada.</p>
         <p className="t3-cuerpo__te-mandamos-el-detalle-por-wha">Te devolvemos los $ 20.000 por Mercado Pago en los próximos días. Te mandamos el comprobante por WhatsApp.</p>
         <div className="t3-cuerpo__linea-de-tiempo">
-          <p className="t3-cuerpo__la-devolucion">LA DEVOLUCIÓN</p>
+          <p className="t3-cuerpo__la-devolucion">La devolución</p>
           <div className="t3-cuerpo__esp" />
           <div className="t3-cuerpo__paso-reservaste-el-lugar">
             <div className="t3-cuerpo__marca">
@@ -25,7 +25,7 @@ export default function ReservaCancelada() {
             </div>
             <div className="t3-cuerpo__t">
               <p className="t3-cuerpo__reservaste-el-lugar">Reservaste el lugar</p>
-              <p className="t3-cuerpo__sab-11-10-10-42">Sáb 11/10 · 10:42</p>
+              <p className="t3-cuerpo__sab-11-10-10-42">Sáb 11/10, 10:42</p>
             </div>
           </div>
           <div className="t3-cuerpo__paso-sena-aprobada-20-000">
@@ -34,8 +34,8 @@ export default function ReservaCancelada() {
               <div className="t3-cuerpo__rectangle-2" />
             </div>
             <div className="t3-cuerpo__t-2">
-              <p className="t3-cuerpo__sena-aprobada-20-000">Seña aprobada · $ 20.000</p>
-              <p className="t3-cuerpo__sab-11-10-10-47">Sáb 11/10 · 10:47</p>
+              <p className="t3-cuerpo__sena-aprobada-20-000">Seña aprobada, $ 20.000</p>
+              <p className="t3-cuerpo__sab-11-10-10-47">Sáb 11/10, 10:47</p>
             </div>
           </div>
           <div className="t3-cuerpo__paso-cancelaste-la-reserva">
@@ -45,7 +45,7 @@ export default function ReservaCancelada() {
             </div>
             <div className="t3-cuerpo__t-3">
               <p className="t3-cuerpo__cancelaste-la-reserva">Cancelaste la reserva</p>
-              <p className="t3-cuerpo__sab-11-10-18-20-faltaban-70-h">Sáb 11/10 · 18:20 · faltaban 70 h</p>
+              <p className="t3-cuerpo__sab-11-10-18-20-faltaban-70-h">Sáb 11/10, 18:20, faltaban 70 h</p>
             </div>
           </div>
           <div className="t3-cuerpo__paso-devolucion-pedida-a-mercado-pago">
@@ -55,7 +55,7 @@ export default function ReservaCancelada() {
             </div>
             <div className="t3-cuerpo__t-4">
               <p className="t3-cuerpo__devolucion-pedida-a-mercado-pago">Devolución pedida a Mercado Pago</p>
-              <p className="t3-cuerpo__sab-11-10-18-20">Sáb 11/10 · 18:20</p>
+              <p className="t3-cuerpo__sab-11-10-18-20">Sáb 11/10, 18:20</p>
             </div>
           </div>
           <div className="t3-cuerpo__paso-devolucion-acreditada">

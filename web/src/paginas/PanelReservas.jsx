@@ -41,7 +41,7 @@ export default function PanelReservas() {
               <p className="a5-pantalla__todas">Todas</p>
             </div>
             <div className="a5-pantalla__filtro-esperando-pago-2">
-              <p className="a5-pantalla__esperando-pago-2">Esperando pago · 2</p>
+              <p className="a5-pantalla__esperando-pago-2">Esperando pago, 2</p>
             </div>
             <div className="a5-pantalla__filtro-confirmadas">
               <p className="a5-pantalla__confirmadas">Confirmadas</p>
@@ -60,19 +60,19 @@ export default function PanelReservas() {
           <div className="a5-pantalla__tabla">
             <div className="a5-pantalla__encabezado-de-tabla">
               <div className="a5-pantalla__celda">
-                <p className="a5-pantalla__estudiante">ESTUDIANTE</p>
+                <p className="a5-pantalla__estudiante">Estudiante</p>
               </div>
               <div className="a5-pantalla__celda-2">
-                <p className="a5-pantalla__clase">CLASE</p>
+                <p className="a5-pantalla__clase">Clase</p>
               </div>
               <div className="a5-pantalla__celda-3">
-                <p className="a5-pantalla__sena">SEÑA</p>
+                <p className="a5-pantalla__sena">Seña</p>
               </div>
               <div className="a5-pantalla__celda-4">
-                <p className="a5-pantalla__saldo">SALDO</p>
+                <p className="a5-pantalla__saldo">Saldo</p>
               </div>
               <div className="a5-pantalla__celda-5">
-                <p className="a5-pantalla__reserva">RESERVA</p>
+                <p className="a5-pantalla__reserva">Reserva</p>
               </div>
               <div className="a5-pantalla__celda-6" />
             </div>
@@ -83,11 +83,11 @@ export default function PanelReservas() {
             <div className="a5-pantalla__fila">
               <div className="a5-pantalla__celda-7">
                 <p className="a5-pantalla__sol-ibarra">Sol Ibarra</p>
-                <p className="a5-pantalla__gabriela-ibarra-whatsapp">Gabriela Ibarra · WhatsApp</p>
+                <p className="a5-pantalla__gabriela-ibarra-whatsapp">Gabriela Ibarra, WhatsApp</p>
               </div>
               <div className="a5-pantalla__celda-8">
-                <p className="a5-pantalla__tareas-y-carpetas-4-grado">Tareas y carpetas · 4.º grado</p>
-                <p className="a5-pantalla__mar-14-10-16-00">Mar 14/10 · 16:00</p>
+                <p className="a5-pantalla__tareas-y-carpetas-4-grado">Tareas y carpetas, 4.º grado</p>
+                <p className="a5-pantalla__mar-14-10-16-00">Mar 14/10, 16:00</p>
               </div>
               <div className="a5-pantalla__celda-9">
                 <div className="a5-pantalla__estado-aprobada">
@@ -112,11 +112,11 @@ export default function PanelReservas() {
             <div className="a5-pantalla__fila-2">
               <div className="a5-pantalla__celda-13">
                 <p className="a5-pantalla__juli-rios">Juli Ríos</p>
-                <p className="a5-pantalla__ana-rios-whatsapp">Ana Ríos · WhatsApp</p>
+                <p className="a5-pantalla__ana-rios-whatsapp">Ana Ríos, WhatsApp</p>
               </div>
               <div className="a5-pantalla__celda-14">
-                <p className="a5-pantalla__matematica-2-ano">Matemática · 2.º año</p>
-                <p className="a5-pantalla__mar-14-10-17-00">Mar 14/10 · 17:00</p>
+                <p className="a5-pantalla__matematica-2-ano">Matemática, 2.º año</p>
+                <p className="a5-pantalla__mar-14-10-17-00">Mar 14/10, 17:00</p>
               </div>
               <div className="a5-pantalla__celda-15">
                 <div className="a5-pantalla__estado-aprobada-2">
@@ -141,11 +141,11 @@ export default function PanelReservas() {
             <div className="a5-pantalla__fila-3">
               <div className="a5-pantalla__celda-19">
                 <p className="a5-pantalla__lucia-gomez">Lucía Gómez</p>
-                <p className="a5-pantalla__lucia-gomez-whatsapp">Lucía Gómez · WhatsApp</p>
+                <p className="a5-pantalla__lucia-gomez-whatsapp">Lucía Gómez, WhatsApp</p>
               </div>
               <div className="a5-pantalla__celda-20">
-                <p className="a5-pantalla__fisica-5-ano">Física · 5.º año</p>
-                <p className="a5-pantalla__mar-14-10-18-30">Mar 14/10 · 18:30</p>
+                <p className="a5-pantalla__fisica-5-ano">Física, 5.º año</p>
+                <p className="a5-pantalla__mar-14-10-18-30">Mar 14/10, 18:30</p>
               </div>
               <div className="a5-pantalla__celda-21">
                 <div className="a5-pantalla__estado-aprobada-3">
@@ -174,11 +174,11 @@ export default function PanelReservas() {
             <div className="a5-pantalla__fila-4">
               <div className="a5-pantalla__celda-25">
                 <p className="a5-pantalla__mateo-perez">Mateo Pérez</p>
-                <p className="a5-pantalla__carla-perez-whatsapp">Carla Pérez · WhatsApp</p>
+                <p className="a5-pantalla__carla-perez-whatsapp">Carla Pérez, WhatsApp</p>
               </div>
               <div className="a5-pantalla__celda-26">
-                <p className="a5-pantalla__practicas-del-lenguaje-5-grado">Prácticas del lenguaje · 5.º grado</p>
-                <p className="a5-pantalla__mie-15-10-16-00">Mié 15/10 · 16:00</p>
+                <p className="a5-pantalla__practicas-del-lenguaje-5-grado">Prácticas del lenguaje, 5.º grado</p>
+                <p className="a5-pantalla__mie-15-10-16-00">Mié 15/10, 16:00</p>
               </div>
               <div className="a5-pantalla__celda-27">
                 <div className="a5-pantalla__estado-a-devolver">
@@ -204,11 +204,11 @@ export default function PanelReservas() {
             <div className="a5-pantalla__fila-5">
               <div className="a5-pantalla__celda-31">
                 <p className="a5-pantalla__bruno-sosa">Bruno Sosa</p>
-                <p className="a5-pantalla__bruno-sosa-whatsapp">Bruno Sosa · WhatsApp</p>
+                <p className="a5-pantalla__bruno-sosa-whatsapp">Bruno Sosa, WhatsApp</p>
               </div>
               <div className="a5-pantalla__celda-32">
-                <p className="a5-pantalla__biologia-ingreso-a-veterinaria">Biología · Ingreso a Veterinaria</p>
-                <p className="a5-pantalla__jue-16-10-18-30">Jue 16/10 · 18:30</p>
+                <p className="a5-pantalla__biologia-ingreso-a-veterinaria">Biología, Ingreso a Veterinaria</p>
+                <p className="a5-pantalla__jue-16-10-18-30">Jue 16/10, 18:30</p>
               </div>
               <div className="a5-pantalla__celda-33">
                 <div className="a5-pantalla__estado-pendiente">
@@ -234,11 +234,11 @@ export default function PanelReservas() {
             <div className="a5-pantalla__fila-6">
               <div className="a5-pantalla__celda-37">
                 <p className="a5-pantalla__juan-medina">Juan Medina</p>
-                <p className="a5-pantalla__juan-medina-whatsapp">Juan Medina · WhatsApp</p>
+                <p className="a5-pantalla__juan-medina-whatsapp">Juan Medina, WhatsApp</p>
               </div>
               <div className="a5-pantalla__celda-38">
-                <p className="a5-pantalla__quimica-4-ano">Química · 4.º año</p>
-                <p className="a5-pantalla__vie-17-10-17-30">Vie 17/10 · 17:30</p>
+                <p className="a5-pantalla__quimica-4-ano">Química, 4.º año</p>
+                <p className="a5-pantalla__vie-17-10-17-30">Vie 17/10, 17:30</p>
               </div>
               <div className="a5-pantalla__celda-39">
                 <div className="a5-pantalla__estado-rechazada">
@@ -265,7 +265,7 @@ export default function PanelReservas() {
             <Logo className="a5-pantalla__marca-logo" />
             <div className="a5-pantalla__t-2">
               <p className="a5-pantalla__el-tintero">El Tintero</p>
-              <p className="a5-pantalla__panel">PANEL</p>
+              <p className="a5-pantalla__panel">Panel</p>
             </div>
           </div>
           <A className="a5-pantalla__item-agenda" href="/panel/agenda">

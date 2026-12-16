@@ -2,6 +2,7 @@
 import Boton from "../componentes/Boton.jsx";
 import EnlaceFlecha from "../componentes/EnlaceFlecha.jsx";
 import "./ReservaPendiente.css";
+import Icono from "../componentes/Icono.jsx";
 
 export default function ReservaPendiente() {
   return (
@@ -10,7 +11,7 @@ export default function ReservaPendiente() {
       <section className="r7-margen" />
       <section className="r7-cuerpo">
         <div className="r7-cuerpo__texto">
-          <p className="r7-cuerpo__pago-en-revision">PAGO EN REVISIÓN</p>
+          <p className="r7-cuerpo__pago-en-revision">Pago en revisión</p>
           <p className="r7-cuerpo__todavia-no-se-acredito-el-pago">Todavía no se acreditó el pago.</p>
           <p className="r7-cuerpo__mercado-pago-lo-esta-revisando">Mercado Pago lo está revisando. El lugar de Juli sigue guardado y te avisamos por WhatsApp apenas se confirme. No hace falta pagar de nuevo.</p>
           <div className="r7-cuerpo__aviso">
@@ -30,15 +31,15 @@ export default function ReservaPendiente() {
         <div className="r7-cuerpo__resumen">
           <div className="r7-cuerpo__resumen-de-la-reserva">
             <div className="r7-cuerpo__arriba">
-              <p className="r7-cuerpo__tu-reserva">TU RESERVA</p>
+              <p className="r7-cuerpo__tu-reserva">Tu reserva</p>
               <div className="r7-cuerpo__insignia">
                 <div className="r7-cuerpo__punto" />
                 <p className="r7-cuerpo__pendiente-de-pago">Pendiente de pago</p>
               </div>
             </div>
             <div className="r7-cuerpo__clase">
-              <p className="r7-cuerpo__matematica-2-ano">Matemática · 2.º año</p>
-              <p className="r7-cuerpo__mar-14-oct-17-00-presencia">MAR 14 OCT · 17:00 · PRESENCIAL · CAROLINA T.</p>
+              <p className="r7-cuerpo__matematica-2-ano">Matemática, 2.º año</p>
+              <ul className="datos-reserva"><li><Icono nombre="calendario" />Martes 14 de octubre, 17:00</li><li><Icono nombre="presencial" />Presencial, Chacabuco 1180</li><li><Icono nombre="docente" />Carolina T.</li></ul>
             </div>
             <div className="r7-cuerpo__rectangle" />
             <div className="r7-cuerpo__montos">
@@ -58,7 +59,7 @@ export default function ReservaPendiente() {
             <p className="r7-cuerpo__mercado-pago-todavia-no-confir">Mercado Pago todavía no confirmó el pago. El lugar sigue guardado y te avisamos apenas se acredite.</p>
           </div>
         </div>
-        <p className="r7-cuerpo__pago-en-revision-2">PAGO EN REVISIÓN</p>
+        <p className="r7-cuerpo__pago-en-revision-2">Pago en revisión</p>
         <p className="r7-cuerpo__todavia-no-se-acredito-el-pago-2">Todavía no se acreditó el pago.</p>
         <p className="r7-cuerpo__el-lugar-de-juli-sigue-guardad">El lugar de Juli sigue guardado. Te avisamos por WhatsApp apenas se confirme.</p>
         <div className="r7-cuerpo__aviso-2">
@@ -72,15 +73,15 @@ export default function ReservaPendiente() {
         </div>
         <div className="r7-cuerpo__resumen-de-la-reserva-2">
           <div className="r7-cuerpo__arriba-2">
-            <p className="r7-cuerpo__tu-reserva-2">TU RESERVA</p>
+            <p className="r7-cuerpo__tu-reserva-2">Tu reserva</p>
             <div className="r7-cuerpo__insignia-2">
               <div className="r7-cuerpo__punto-2" />
               <p className="r7-cuerpo__pendiente-de-pago-2">Pendiente de pago</p>
             </div>
           </div>
           <div className="r7-cuerpo__clase-2">
-            <p className="r7-cuerpo__matematica-2-ano-2">Matemática · 2.º año</p>
-            <p className="r7-cuerpo__mar-14-oct-17-00-presencia-2">MAR 14 OCT · 17:00 · PRESENCIAL · CAROLINA T.</p>
+            <p className="r7-cuerpo__matematica-2-ano-2">Matemática, 2.º año</p>
+            <ul className="datos-reserva"><li><Icono nombre="calendario" />Martes 14 de octubre, 17:00</li><li><Icono nombre="presencial" />Presencial, Chacabuco 1180</li><li><Icono nombre="docente" />Carolina T.</li></ul>
           </div>
           <div className="r7-cuerpo__rectangle-2" />
           <div className="r7-cuerpo__montos-2">

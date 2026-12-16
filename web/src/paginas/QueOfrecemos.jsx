@@ -1,3 +1,4 @@
+import Trazo from "../componentes/Trazo.jsx";
 // Generado desde Figma (p1). Los cambios de diseño se hacen en Figma y se vuelve a generar.
 import Boton from "../componentes/Boton.jsx";
 import "./QueOfrecemos.css";
@@ -9,7 +10,7 @@ export default function QueOfrecemos() {
         <div className="p1-hero__renglones" />
         <div className="p1-hero__margen" />
         <div className="p1-hero__texto">
-          <p className="p1-hero__que-ofrecemos">QUÉ OFRECEMOS</p>
+          <p className="p1-hero__que-ofrecemos">Qué ofrecemos</p>
           <h1 className="p1-hero__titulo">
             <span className="p1-hero__clases-que-se-adaptan">Clases que se adaptan</span>
             <span className="p1-hero__l2">
@@ -47,7 +48,7 @@ export default function QueOfrecemos() {
       <section className="p1-pila">
         <div className="p1-pila__como-es-una-clase">
           <div className="p1-pila__encabezado">
-            <p className="p1-pila__como-es-una-clase-2">CÓMO ES UNA CLASE</p>
+            <p className="p1-pila__como-es-una-clase-2">Cómo es una clase</p>
             <p className="p1-pila__tres-momentos-siempre-los-mis">Tres momentos, siempre los mismos.</p>
             <p className="p1-pila__asi-trabajamos-en-cualquier-ni">Así trabajamos en cualquier nivel y materia, para que cada clase deje algo resuelto.</p>
           </div>
@@ -83,7 +84,7 @@ export default function QueOfrecemos() {
                 <p className="p1-pila__salir-con-un-plan-2">Salir con un plan</p>
               </div>
               <p className="p1-pila__te-llevas-que-repasar-en-casa">Te llevás qué repasar en casa y qué traer a la próxima clase.</p>
-              <p className="p1-pila__y-con-la-nota">y con la nota ✓</p>
+              <p className="p1-pila__y-con-la-nota">y con la nota <Trazo forma="tilde" className="tilde-texto" /></p>
             </div>
           </div>
         </div>
@@ -91,7 +92,7 @@ export default function QueOfrecemos() {
           <div className="p1-pila__renglones-4" />
           <div className="p1-pila__margen" />
           <div className="p1-pila__encabezado-2">
-            <p className="p1-pila__materias-y-docentes-2">MATERIAS Y DOCENTES</p>
+            <p className="p1-pila__materias-y-docentes-2">Materias y docentes</p>
             <p className="p1-pila__cada-materia-con-quien-la-sab">Cada materia, con quien la sabe enseñar.</p>
             <p className="p1-pila__estas-son-las-materias-de-la-r">Estas son las materias de la reapertura. Si la tuya no está, escribinos: la coordina secretaría con otro docente.</p>
           </div>
@@ -219,7 +220,7 @@ export default function QueOfrecemos() {
           </div>
         </div>
         <div className="p1-pila__encabezado-3">
-          <p className="p1-pila__como-es-una-clase-3">CÓMO ES UNA CLASE</p>
+          <p className="p1-pila__como-es-una-clase-3">Cómo es una clase</p>
           <p className="p1-pila__tres-momentos-siempre-los-mis-2">Tres momentos, siempre los mismos.</p>
           <p className="p1-pila__asi-trabajamos-en-cualquier-ni-2">Así trabajamos en cualquier nivel y materia, para que cada clase deje algo resuelto.</p>
         </div>
@@ -255,14 +256,14 @@ export default function QueOfrecemos() {
               <p className="p1-pila__salir-con-un-plan-4">Salir con un plan</p>
             </div>
             <p className="p1-pila__te-llevas-que-repasar-en-casa-2">Te llevás qué repasar en casa y qué traer a la próxima clase.</p>
-            <p className="p1-pila__y-con-la-nota-2">y con la nota ✓</p>
+            <p className="p1-pila__y-con-la-nota-2">y con la nota <Trazo forma="tilde" className="tilde-texto" /></p>
           </div>
         </div>
       </section>
       <section className="p1-pila-2">
         <div className="p1-pila-2__precios">
           <div className="p1-pila-2__texto">
-            <p className="p1-pila-2__precios-2">PRECIOS</p>
+            <p className="p1-pila-2__precios-2">Precios</p>
             <p className="p1-pila-2__un-solo-precio-sin-sorpresas">Un solo precio, sin sorpresas.</p>
             <p className="p1-pila-2__la-hora-de-clase-cuesta-lo-mis">La hora de clase cuesta lo mismo en grupo o individual, presencial u online. Para reservar pagás la mitad; el resto, en el instituto el día de la clase.</p>
           </div>
@@ -291,7 +292,7 @@ export default function QueOfrecemos() {
               <p className="p1-pila-2__texto-2">Grupos de hasta 6, del mismo nivel.</p>
               <div className="p1-pila-2__pie">
                 <p className="p1-pila-2__aviso-nov">GRUPOS</p>
-                <p className="p1-pila-2__reserva">✓</p>
+                <p className="p1-pila-2__reserva"><Trazo forma="tilde" className="tilde-texto" /></p>
               </div>
               <div className="p1-pila-2__chinche" />
             </div>
@@ -300,7 +301,7 @@ export default function QueOfrecemos() {
         <div className="p1-pila-2__modalidades">
           <div className="p1-pila-2__renglones" />
           <div className="p1-pila-2__encabezado">
-            <p className="p1-pila-2__modalidades-2">MODALIDADES</p>
+            <p className="p1-pila-2__modalidades-2">Modalidades</p>
             <p className="p1-pila-2__en-el-instituto-o-desde-tu-cas">En el instituto o desde tu casa.</p>
           </div>
           <div className="p1-pila-2__grilla">
@@ -348,7 +349,7 @@ export default function QueOfrecemos() {
         </div>
         <div className="p1-pila-2__cierre">
           <div className="p1-pila-2__t-3">
-            <p className="p1-pila-2__proximo-paso">PRÓXIMO PASO</p>
+            <p className="p1-pila-2__proximo-paso">Próximo paso</p>
             <p className="p1-pila-2__reserva-una-clase-o-escribinos">Reservá una clase o escribinos.</p>
             <p className="p1-pila-2__que-no-te-quede-nada-en-el-ti">¡Que no te quede nada en el tintero!</p>
           </div>
@@ -360,7 +361,7 @@ export default function QueOfrecemos() {
       </section>
       <section className="p1-materias-y-docentes">
         <div className="p1-materias-y-docentes__encabezado">
-          <p className="p1-materias-y-docentes__materias-y-docentes">MATERIAS Y DOCENTES</p>
+          <p className="p1-materias-y-docentes__materias-y-docentes">Materias y docentes</p>
           <p className="p1-materias-y-docentes__cada-materia-con-quien-la-sab">Cada materia, con quien la sabe enseñar.</p>
           <p className="p1-materias-y-docentes__estas-son-las-materias-de-la-r">Estas son las materias de la reapertura. Si la tuya no está, escribinos: la coordina secretaría con otro docente.</p>
         </div>

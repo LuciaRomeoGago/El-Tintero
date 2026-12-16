@@ -17,7 +17,7 @@ export default function PanelIngreso() {
             <p className="a1-pantalla__ingreso">secretaría.</p>
           </div>
           <p className="a1-pantalla__clases-reservas-saldos-y-docentes-en-un-solo-lugar">Clases, reservas, saldos y docentes en un solo lugar.</p>
-          <p className="a1-pantalla__panel-interno-solo-administracion-y-docentes">Panel interno · solo administración y docentes</p>
+          <p className="a1-pantalla__panel-interno-solo-administracion-y-docentes">Panel interno, solo administración y docentes</p>
         </div>
         <div className="a1-pantalla__ingreso-2">
           <div className="a1-pantalla__formulario">

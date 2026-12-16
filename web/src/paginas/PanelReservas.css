@@ -45,7 +45,7 @@
 .a5-pantalla__t {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
   align-items: flex-start;
   box-sizing: border-box;
   overflow: hidden;
@@ -73,7 +73,7 @@
 
 .a5-pantalla__dia-o-semana {
   display: flex;
-  padding: 3px 3px 3px 3px;
+  padding: 4px 4px 4px 4px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -84,7 +84,7 @@
 
 .a5-pantalla__dia {
   display: flex;
-  padding: 7px 16px 7px 16px;
+  padding: 8px 16px 8px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   border-radius: 999px;
@@ -103,7 +103,7 @@
 
 .a5-pantalla__semana {
   display: flex;
-  padding: 7px 16px 7px 16px;
+  padding: 8px 16px 8px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-tinta);
@@ -123,7 +123,7 @@
 
 .a5-pantalla__navegacion {
   display: flex;
-  gap: 6px;
+  gap: 8px;
   align-items: center;
   box-sizing: border-box;
   overflow: hidden;
@@ -131,7 +131,7 @@
 
 .a5-pantalla__x {
   display: flex;
-  padding: 7px 12px 7px 12px;
+  padding: 8px 12px 8px 12px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -162,7 +162,7 @@
 
 .a5-pantalla__x-3 {
   display: flex;
-  padding: 7px 12px 7px 12px;
+  padding: 8px 12px 8px 12px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -183,7 +183,7 @@
 
 .a5-pantalla__hoy {
   display: flex;
-  padding: 7px 12px 7px 12px;
+  padding: 8px 12px 8px 12px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -213,7 +213,7 @@
 
 .a5-pantalla__filtro-todas {
   display: flex;
-  padding: 8px 14px 8px 14px;
+  padding: 8px 16px 8px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-tinta);
@@ -234,7 +234,7 @@
 
 .a5-pantalla__filtro-esperando-pago-2 {
   display: flex;
-  padding: 8px 14px 8px 14px;
+  padding: 8px 16px 8px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -255,7 +255,7 @@
 
 .a5-pantalla__filtro-confirmadas {
   display: flex;
-  padding: 8px 14px 8px 14px;
+  padding: 8px 16px 8px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -276,7 +276,7 @@
 
 .a5-pantalla__filtro-canceladas {
   display: flex;
-  padding: 8px 14px 8px 14px;
+  padding: 8px 16px 8px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -297,7 +297,7 @@
 
 .a5-pantalla__filtro-vencidas {
   display: flex;
-  padding: 8px 14px 8px 14px;
+  padding: 8px 16px 8px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -332,7 +332,7 @@
   min-width: 0;
   display: flex;
   gap: 8px;
-  padding: 10px 14px 10px 14px;
+  padding: 8px 16px 8px 16px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-hoja);
@@ -388,13 +388,12 @@
 
 .a5-pantalla__estudiante {
   align-self: stretch;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
   white-space: nowrap;
 }
@@ -412,13 +411,12 @@
 
 .a5-pantalla__clase {
   align-self: stretch;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
   white-space: nowrap;
 }
@@ -437,13 +435,12 @@
 
 .a5-pantalla__sena {
   align-self: stretch;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
   white-space: nowrap;
 }
@@ -462,13 +459,12 @@
 
 .a5-pantalla__saldo {
   align-self: stretch;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
   white-space: nowrap;
 }
@@ -487,13 +483,12 @@
 
 .a5-pantalla__reserva {
   align-self: stretch;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
   white-space: nowrap;
 }
@@ -514,8 +509,8 @@
 .a5-pantalla__dia-martes-14 {
   align-self: stretch;
   display: flex;
-  gap: 10px;
-  padding: 16px 20px 6px 20px;
+  gap: 8px;
+  padding: 16px 20px 8px 20px;
   align-items: baseline;
   box-sizing: border-box;
   overflow: hidden;
@@ -545,7 +540,7 @@
   align-self: stretch;
   display: flex;
   gap: 16px;
-  padding: 14px 20px 14px 20px;
+  padding: 16px 20px 16px 20px;
   align-items: center;
   box-sizing: border-box;
   border-bottom: 1px solid var(--borde-suave);
@@ -632,7 +627,7 @@
 
 .a5-pantalla__estado-aprobada {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--estado-disponible-fondo);
@@ -664,7 +659,7 @@
 
 .a5-pantalla__estado-cobrado {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--estado-disponible-fondo);
@@ -696,8 +691,8 @@
 
 .a5-pantalla__insignia {
   display: flex;
-  gap: 6px;
-  padding: 5px 11px 5px 11px;
+  gap: 8px;
+  padding: 4px 12px 4px 12px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--estado-disponible-fondo);
@@ -751,7 +746,7 @@
   align-self: stretch;
   display: flex;
   gap: 16px;
-  padding: 14px 20px 14px 20px;
+  padding: 16px 20px 16px 20px;
   align-items: center;
   box-sizing: border-box;
   border-bottom: 1px solid var(--borde-suave);
@@ -838,7 +833,7 @@
 
 .a5-pantalla__estado-aprobada-2 {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--estado-disponible-fondo);
@@ -870,7 +865,7 @@
 
 .a5-pantalla__estado-por-cobrar {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--estado-pendiente-fondo);
@@ -902,8 +897,8 @@
 
 .a5-pantalla__insignia-2 {
   display: flex;
-  gap: 6px;
-  padding: 5px 11px 5px 11px;
+  gap: 8px;
+  padding: 4px 12px 4px 12px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--estado-disponible-fondo);
@@ -957,7 +952,7 @@
   align-self: stretch;
   display: flex;
   gap: 16px;
-  padding: 14px 20px 14px 20px;
+  padding: 16px 20px 16px 20px;
   align-items: center;
   box-sizing: border-box;
   border-bottom: 1px solid var(--borde-suave);
@@ -1044,7 +1039,7 @@
 
 .a5-pantalla__estado-aprobada-3 {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--estado-disponible-fondo);
@@ -1076,7 +1071,7 @@
 
 .a5-pantalla__estado-alias {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -1108,8 +1103,8 @@
 
 .a5-pantalla__insignia-3 {
   display: flex;
-  gap: 6px;
-  padding: 5px 11px 5px 11px;
+  gap: 8px;
+  padding: 4px 12px 4px 12px;
   align-items: center;
   box-sizing: border-box;
   background-color: var(--estado-disponible-fondo);
@@ -1162,8 +1157,8 @@
 .a5-pantalla__dia-miercoles-15 {
   align-self: stretch;
   display: flex;
-  gap: 10px;
-  padding: 16px 20px 6px 20px;
+  gap: 8px;
+  padding: 16px 20px 8px 20px;
   align-items: baseline;
   box-sizing: border-box;
   overflow: hidden;
@@ -1193,7 +1188,7 @@
   align-self: stretch;
   display: flex;
   gap: 16px;
-  padding: 14px 20px 14px 20px;
+  padding: 16px 20px 16px 20px;
   align-items: center;
   box-sizing: border-box;
   border-bottom: 1px solid var(--borde-suave);
@@ -1280,7 +1275,7 @@
 
 .a5-pantalla__estado-a-devolver {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--estado-error-fondo);
@@ -1335,7 +1330,7 @@
 
 .a5-pantalla__estado-cancelada {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -1379,8 +1374,8 @@
 .a5-pantalla__dia-jueves-16 {
   align-self: stretch;
   display: flex;
-  gap: 10px;
-  padding: 16px 20px 6px 20px;
+  gap: 8px;
+  padding: 16px 20px 8px 20px;
   align-items: baseline;
   box-sizing: border-box;
   overflow: hidden;
@@ -1410,7 +1405,7 @@
   align-self: stretch;
   display: flex;
   gap: 16px;
-  padding: 14px 20px 14px 20px;
+  padding: 16px 20px 16px 20px;
   align-items: center;
   box-sizing: border-box;
   border-bottom: 1px solid var(--borde-suave);
@@ -1497,7 +1492,7 @@
 
 .a5-pantalla__estado-pendiente {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--estado-pendiente-fondo);
@@ -1552,7 +1547,7 @@
 
 .a5-pantalla__estado-vence-en-12-min {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--estado-pendiente-fondo);
@@ -1596,8 +1591,8 @@
 .a5-pantalla__dia-viernes-17 {
   align-self: stretch;
   display: flex;
-  gap: 10px;
-  padding: 16px 20px 6px 20px;
+  gap: 8px;
+  padding: 16px 20px 8px 20px;
   align-items: baseline;
   box-sizing: border-box;
   overflow: hidden;
@@ -1627,7 +1622,7 @@
   align-self: stretch;
   display: flex;
   gap: 16px;
-  padding: 14px 20px 14px 20px;
+  padding: 16px 20px 16px 20px;
   align-items: center;
   box-sizing: border-box;
   border-bottom: 1px solid var(--borde-suave);
@@ -1714,7 +1709,7 @@
 
 .a5-pantalla__estado-rechazada {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--estado-error-fondo);
@@ -1769,7 +1764,7 @@
 
 .a5-pantalla__estado-cancelada-2 {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--base-papel);
@@ -1839,7 +1834,7 @@
 
 .a5-pantalla__marca {
   display: flex;
-  gap: 10px;
+  gap: 8px;
   padding: 0px 0px 24px 0px;
   align-items: center;
   box-sizing: border-box;
@@ -1875,13 +1870,12 @@
 
 .a5-pantalla__panel {
   white-space: nowrap;
-  font-family: "Lexend Mega";
+  font-family: "Public Sans";
   font-weight: 500;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.3;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: var(--texto-secundario);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -1889,7 +1883,7 @@
   align-self: stretch;
   display: flex;
   gap: 8px;
-  padding: 10px 12px 10px 12px;
+  padding: 8px 12px 8px 12px;
   justify-content: space-between;
   align-items: center;
   box-sizing: border-box;
@@ -1911,7 +1905,7 @@
   align-self: stretch;
   display: flex;
   gap: 8px;
-  padding: 10px 12px 10px 12px;
+  padding: 8px 12px 8px 12px;
   justify-content: space-between;
   align-items: center;
   box-sizing: border-box;
@@ -1933,7 +1927,7 @@
   align-self: stretch;
   display: flex;
   gap: 8px;
-  padding: 10px 12px 10px 12px;
+  padding: 8px 12px 8px 12px;
   justify-content: space-between;
   align-items: center;
   box-sizing: border-box;
@@ -1954,7 +1948,7 @@
 
 .a5-pantalla__estado-2 {
   display: flex;
-  padding: 4px 10px 4px 10px;
+  padding: 4px 8px 4px 8px;
   align-items: flex-start;
   box-sizing: border-box;
   background-color: var(--estado-pendiente-fondo);
@@ -1976,7 +1970,7 @@
   align-self: stretch;
   display: flex;
   gap: 8px;
-  padding: 10px 12px 10px 12px;
+  padding: 8px 12px 8px 12px;
   justify-content: space-between;
   align-items: center;
   box-sizing: border-box;
